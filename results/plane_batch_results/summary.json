@@ -1,11 +1,11 @@
 {
- "tasks": 59,
+ "tasks": 66,
  "selected": 72,
  "solver": "plane",
  "modes": [
   "perp"
  ],
- "selected_seconds": 4956.175,
+ "selected_seconds": 4024.709,
  "records": [
   {
    "id": "p1",
@@ -185,7 +185,7 @@
   {
    "id": "p26",
    "status": "timeout",
-   "seconds": 2400.026,
+   "seconds": 2400.033,
    "returncode": -15
   },
   {
@@ -212,7 +212,7 @@
   {
    "id": "p30",
    "status": "timeout",
-   "seconds": 2400.038,
+   "seconds": 2400.023,
    "returncode": -15
   },
   {
@@ -288,7 +288,7 @@
   {
    "id": "p41",
    "status": "timeout",
-   "seconds": 2400.035,
+   "seconds": 2400.031,
    "returncode": -15
   },
   {
@@ -329,7 +329,7 @@
   {
    "id": "p47",
    "status": "timeout",
-   "seconds": 2400.03,
+   "seconds": 2400.022,
    "returncode": -15
   },
   {
@@ -341,13 +341,10 @@
   },
   {
    "id": "p49",
-   "status": "completed",
-   "seconds": 2089.692,
-   "returncode": 0,
+   "status": "existing",
    "proofs": 0,
    "templates": 72,
-   "successful_templates": 0,
-   "solver_seconds": 2088.815
+   "successful_templates": 0
   },
   {
    "id": "p50",
@@ -372,73 +369,110 @@
   },
   {
    "id": "p53",
+   "status": "existing",
+   "proofs": 2,
+   "templates": 56,
+   "successful_templates": 2
+  },
+  {
+   "id": "p54",
+   "status": "existing",
+   "proofs": 0,
+   "templates": 56,
+   "successful_templates": 0
+  },
+  {
+   "id": "p55",
+   "status": "existing",
+   "proofs": 8,
+   "templates": 72,
+   "successful_templates": 6
+  },
+  {
+   "id": "p56",
+   "status": "existing",
+   "proofs": 8,
+   "templates": 56,
+   "successful_templates": 8
+  },
+  {
+   "id": "p57",
+   "status": "existing",
+   "proofs": 6,
+   "templates": 72,
+   "successful_templates": 6
+  },
+  {
+   "id": "p58",
+   "status": "existing",
+   "proofs": 0,
+   "templates": 72,
+   "successful_templates": 0
+  },
+  {
+   "id": "p59",
+   "status": "existing",
+   "proofs": 4,
+   "templates": 72,
+   "successful_templates": 4
+  },
+  {
+   "id": "p60",
+   "status": "existing",
+   "proofs": 0,
+   "templates": 72,
+   "successful_templates": 0
+  },
+  {
+   "id": "p61",
+   "status": "existing",
+   "proofs": 4,
+   "templates": 56,
+   "successful_templates": 4
+  },
+  {
+   "id": "p62",
+   "status": "existing",
+   "proofs": 2,
+   "templates": 56,
+   "successful_templates": 2
+  },
+  {
+   "id": "p65",
+   "status": "existing",
+   "proofs": 0,
+   "templates": 56,
+   "successful_templates": 0
+  },
+  {
+   "id": "p66",
    "status": "completed",
-   "seconds": 907.964,
+   "seconds": 907.095,
    "returncode": 0,
    "proofs": 2,
    "templates": 56,
    "successful_templates": 2,
-   "solver_seconds": 907.197
+   "solver_seconds": 906.313
   },
   {
-   "id": "p54",
+   "id": "p67",
    "status": "completed",
-   "seconds": 872.881,
+   "seconds": 1072.177,
    "returncode": 0,
-   "proofs": 0,
+   "proofs": 2,
    "templates": 56,
-   "successful_templates": 0,
-   "solver_seconds": 872.01
+   "successful_templates": 2,
+   "solver_seconds": 1071.389
   },
   {
-   "id": "p55",
+   "id": "p69",
    "status": "completed",
-   "seconds": 1466.067,
-   "returncode": 0,
-   "proofs": 8,
-   "templates": 72,
-   "successful_templates": 6,
-   "solver_seconds": 1465.103
-  },
-  {
-   "id": "p56",
-   "status": "completed",
-   "seconds": 913.772,
-   "returncode": 0,
-   "proofs": 8,
-   "templates": 56,
-   "successful_templates": 8,
-   "solver_seconds": 912.881
-  },
-  {
-   "id": "p57",
-   "status": "completed",
-   "seconds": 932.862,
+   "seconds": 552.483,
    "returncode": 0,
    "proofs": 6,
-   "templates": 72,
+   "templates": 56,
    "successful_templates": 6,
-   "solver_seconds": 931.946
-  },
-  {
-   "id": "p58",
-   "status": "completed",
-   "seconds": 1090.054,
-   "returncode": 0,
-   "proofs": 0,
-   "templates": 72,
-   "successful_templates": 0,
-   "solver_seconds": 1089.118
-  },
-  {
-   "id": "p60",
-   "status": "completed",
-   "seconds": 665.812,
-   "returncode": 0,
-   "proofs": 0,
-   "templates": 72,
-   "successful_templates": 0,
-   "solver_seconds": 665.019
+   "solver_seconds": 551.659
   }
  ]
 }

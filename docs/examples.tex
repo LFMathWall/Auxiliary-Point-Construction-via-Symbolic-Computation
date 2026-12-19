@@ -1,0 +1,328 @@
+% !TEX program = xelatex
+\documentclass[UTF8,11pt,a4paper]{ctexart}
+\usepackage{amsmath,amssymb}
+\usepackage{geometry}
+\geometry{margin=2.35cm}
+\usepackage{booktabs,array}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{calc}
+\usepackage[colorlinks=true,linkcolor=blue,urlcolor=blue]{hyperref}
+\setmonofont{Menlo}
+\allowdisplaybreaks
+\setlength{\parskip}{0.35em}
+\setlength{\emergencystretch}{2em}
+\definecolor{proofblue}{RGB}{35,92,150}
+\definecolor{auxred}{RGB}{175,55,45}
+\tikzset{
+  oldpoint/.style={circle,fill=black,inner sep=1.25pt},
+  newpoint/.style={circle,fill=auxred,inner sep=1.55pt},
+  construction/.style={gray!65,thin},
+  proofline/.style={proofblue,thick},
+  auxline/.style={auxred,thick,dashed}
+}
+\title{统一 \texttt{multi} 求解器的三个辅助点构造案例}
+\author{}
+\date{2026年12月19日}
+\begin{document}
+\maketitle
+\tableofcontents
+\clearpage
+
+\section*{阅读说明}
+\addcontentsline{toc}{section}{阅读说明}
+
+本文选取三个已经由统一 \texttt{multi} 求解器得到、并经独立重放的案例：垂直题 p15 使用两个顺序辅助点，等角题 a4 来自 72 个有序锚点模板的枚举，共圆题 c4 使用二参数平面模板恢复一个旋转构造。三个案例分别展示顺序多点构造、锚点枚举和平面模板中的共圆证明，不代表任意题目上的盲解率。
+
+记 $\mathrm i$ 为虚数单位。对非零方向复数 $X-Y$ 与 $U-V$，令
+\[
+  \frac{XY}{UV}:=\arg\frac{X-Y}{U-V}\pmod{\pi}.
+\]
+这里的斜杠表示模 $\pi$ 的有向角，不是长度之比。共圆结论先转化为相应的有向角等式，同时要求目标四点中任意三点不恒共线。
+
+为突出证明结构，题干和配图只保留目标或所抽取证明实际使用的点；完整顺序定义见 \href{../data/tasks.json}{\texttt{data/tasks.json}}。红色点为真正新增的辅助点，蓝色线为目标或证明链中的主要直线。所有耗时均只对应仓库中保存的那一次运行。
+
+\section{垂直题 p15：两个顺序辅助点}
+
+\subsection{选取理由与化简题干}
+
+p15 的代表性在于：求解器不是只恢复一个中点，而是在同一参数环中联合求出两个顺序构造点，并找到三步证明。取 $A=0$，$B=b\in\mathbb R$，复平面点 $C$ 为自由点。原题中与本证明有关的部分为
+\begin{align*}
+D&=A+\mathrm i(C-A), & E&=C+B-D,\\
+F&=D-\mathrm i(B-D), & G&=D+C-A.
+\end{align*}
+求证
+\[
+  \boxed{EG\perp FG}.
+\]
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=0.95]
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (2,0);
+  \coordinate (C) at (2,1);
+  \coordinate (D) at (-1,2);
+  \coordinate (E) at (5,-1);
+  \coordinate (F) at (-3,-1);
+  \coordinate (G) at (1,3);
+  \coordinate (I) at (1,0);
+  \coordinate (J) at (-4,4);
+  \draw[construction] (A)--(B) (A)--(C) (A)--(D) (C)--(G) (D)--(G) (B)--(D) (D)--(F);
+  \draw[proofline] (E)--(G)--(F);
+  \draw[auxline] (D)--(I) (A)--(J) (D)--(J);
+  \node[oldpoint,label={below left:$A$}] at (A) {};
+  \node[oldpoint,label={below right:$B$}] at (B) {};
+  \node[oldpoint,label={above right:$C$}] at (C) {};
+  \node[oldpoint,label={above left:$D$}] at (D) {};
+  \node[oldpoint,label={below right:$E$}] at (E) {};
+  \node[oldpoint,label={below left:$F$}] at (F) {};
+  \node[oldpoint,label={above right:$G$}] at (G) {};
+  \node[newpoint,label={below:$I$}] at (I) {};
+  \node[newpoint,label={above left:$J$}] at (J) {};
+\end{tikzpicture}
+\caption{p15 示意图。图中坐标取 $A=0$、$B=2$、$C=2+\mathrm i$；$I,J$ 为新增辅助点，$H$ 未进入目标或证明，故省略。}
+\end{figure}
+
+\subsection{\texttt{multi} 运行记录}
+
+保存的结果为 \href{../results/multi_p15.json}{\texttt{results/multi\_p15.json}}，统一汇总见 \href{../results/multi_audit.json}{\texttt{results/multi\_audit.json}}。
+
+\begin{center}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.35\linewidth}>{\raggedright\arraybackslash}p{0.56\linewidth}}
+\toprule
+项目 & 日志记录 \\
+\midrule
+构造模板 & $I=A+t_0(B-A)$，$J=D+t_1\mathrm i(F-D)$ \\
+后端与预算 & Singular 精确有理数后端；每步最多展开 3 个点定义 \\
+角度图 & 535 个可行顶点，77,331 条直接边 \\
+恢复参数 & $(t_0,t_1)=(\frac12,-1)$ \\
+独立重放 & 1 份证书，3 条证明边 \\
+本次耗时 & 21.247 秒；SymPy 重跑为 33.834 秒且证明相同 \\
+未分解分支 & 4 个正维分支，不能据此排除其中可能隐藏的其他孤立构造 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+因此，本例是\textbf{已知顺序双点模板内的精确恢复}，不是任意辅助点语法下的全集求解。
+
+\subsection{辅助点构造与可读证明}
+
+求解器新增
+\[
+  \boxed{I=A+\frac12(B-A)},\qquad
+  \boxed{J=D-\mathrm i(F-D)}.
+\]
+其中 $I$ 是 $AB$ 的中点，$J$ 由 $D,F$ 经旋转模板确定。日志给出的证明路径及局部支撑为
+\[
+  \frac{EG}{FG}\longrightarrow\frac{DI}{FG}
+  \longrightarrow\frac{AJ}{FG}\longrightarrow90^\circ,
+\]
+三步局部支撑依次为 $EGI$、$FIJ$、$DGJ$。
+
+下面用更直接的复数恒等式解释这条路径。由 $A=0$ 可得
+\[
+D=\mathrm iC,\qquad G=(1+\mathrm i)C,\qquad I=\frac B2,\qquad J=2\mathrm iC-B.
+\]
+于是
+\[
+\boxed{G-E=2(D-I)=J-A=2\mathrm iC-B}.
+\]
+这说明 $EG\parallel DI\parallel AJ$，正好对应路径的前两步。
+
+另一方面，$E=C+B-\mathrm iC$，而
+\[
+F=D-\mathrm i(B-D)=(\mathrm i-1)C-\mathrm iB.
+\]
+所以
+\[
+F-G=-2C-\mathrm iB=\mathrm i(2\mathrm iC-B)=\mathrm i(J-A).
+\]
+乘以 $\mathrm i$ 相当于旋转 $90^\circ$，故 $FG\perp AJ$。结合 $EG\parallel AJ$，立得
+\[
+\boxed{EG\perp FG}.
+\]
+这份可读证明解释了辅助点为何有效；独立多项式重放则另外核验程序、路径、局部支撑和非退化条件。
+
+\clearpage
+\section{等角题 a4：从 72 个锚点模板中恢复构造}
+
+\subsection{选取理由与化简题干}
+
+a4 展示的是锚点枚举，而不是只核验一对预先给定的锚点。取 $A=0$，$B=1$，并令
+\begin{align*}
+D&=-\frac12\mathrm i, & E&=\mathrm i, & F&=\frac{B+D}{2},\\
+G&=2C-E, & I&=\frac{G}{2}. &&
+\end{align*}
+求证
+\[
+  \boxed{\frac{AC}{BF}=\frac{DI}{BD}}\pmod{\pi}.
+\]
+原题中的 $H$ 不进入目标或所展示路径，故在化简题干与图中省略。
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=1.45]
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (1,0);
+  \coordinate (C) at (2,1.5);
+  \coordinate (D) at (0,-0.5);
+  \coordinate (E) at (0,1);
+  \coordinate (F) at (0.5,-0.25);
+  \coordinate (G) at (4,2);
+  \coordinate (I) at (2,1);
+  \coordinate (J) at (0,-1);
+  \draw[construction] (A)--(B) (A)--(E) (E)--(G) (A)--(G) (B)--(D);
+  \draw[proofline] (A)--(C) (B)--(D) (D)--(I);
+  \draw[auxline] (G)--(J) (A)--(J);
+  \node[oldpoint,label={below left:$A$}] at (A) {};
+  \node[oldpoint,label={below right:$B$}] at (B) {};
+  \node[oldpoint,label={above right:$C$}] at (C) {};
+  \node[oldpoint,label={right:$D$}] at (D) {};
+  \node[oldpoint,label={above left:$E$}] at (E) {};
+  \node[oldpoint,label={below right:$F$}] at (F) {};
+  \node[oldpoint,label={above right:$G$}] at (G) {};
+  \node[oldpoint,label={below right:$I$}] at (I) {};
+  \node[newpoint,label={below left:$J$}] at (J) {};
+\end{tikzpicture}
+\caption{a4 示意图。图中取 $C=2+\frac32\mathrm i$；$J$ 为新增辅助点，$BF$ 与 $BD$ 共线，$AC,GJ,DI$ 三线平行。}
+\end{figure}
+
+\subsection{\texttt{multi} 运行记录}
+
+本例使用 \href{../results/multi_a4_all.json}{\texttt{results/multi\_a4\_all.json}} 及 \href{../results/multi_a4_all_audit.json}{\texttt{results/multi\_a4\_all\_audit.json}}。求解器对单平面点模板
+\[
+P=X_i+(u+v\mathrm i)(X_j-X_i)
+\]
+枚举全部 72 个合法有序锚点对，使用 Singular 精确后端。6 个模板各恢复一份构造，共 6 份证书、18 条独立重放边；求解后差分恢复了全部 3 个旧锚点反转等价类，没有新增等价类。两进程墙钟时间为 733.242 秒，各模板求解时间合计 1,451.098 秒。
+
+本文展示锚点 $(A,B)$ 的结果：该模板的角度图有 436 个顶点、20,495 条直接边，得到 $(u,v)=(0,-1)$，本次该模板求解用时 13.025 秒，没有未分解正维分支。上述数字描述该模板族内的恢复，不外推为其他题目或任意构造语言的结论。
+
+\subsection{辅助点构造与可读证明}
+
+在所展示的模板中，求解器新增
+\[
+\boxed{J=A-\mathrm i(B-A)}.
+\]
+日志中的证明路径为
+\[
+\frac{AC}{BF}\longrightarrow\frac{AC}{BD}
+\longrightarrow\frac{GJ}{BD}\longrightarrow\frac{DI}{BD},
+\]
+局部支撑依次为 $F$、$EGJ$、$DIJ$。
+
+这三步可以直接化为一组平行关系。首先，$F=(B+D)/2$，故
+\[
+F-B=\frac{D-B}{2},
+\]
+即 $BF\parallel BD$。其次，在 $A=0,B=1$ 的归一化下，$J=-\mathrm i=-E$，所以
+\[
+G-J=(2C-E)+E=2C=2(C-A),
+\]
+即 $GJ\parallel AC$。最后，$D=-\mathrm i/2$ 且 $I=G/2=C-\mathrm i/2$，因此
+\[
+I-D=C=C-A,
+\]
+即 $DI\parallel AC$。更直接地，$G-J=2(I-D)$，故 $GJ\parallel DI$。
+
+依次替换等角关系中的分母和分子，得到
+\[
+\frac{AC}{BF}=\frac{AC}{BD}
+=\frac{GJ}{BD}=\frac{DI}{BD}\pmod{\pi},
+\]
+即原题结论。证明只使用平行线的有向角替换，构造 $J$ 的作用是把 $AC$ 平移到与 $G$ 相连的直线。
+
+\clearpage
+\section{共圆题 c4：平面模板中的旋转构造}
+
+\subsection{选取理由与化简题干}
+
+c4 使用含两个参数的平面模板，恢复出一个旋转构造，并给出三步有向角证明。它同时展示了一个重要边界：求得并验证一份证书，不等于恢复旧参考中的全部构造。将原题平移到 $B=0$，令 $C=c=x+\mathrm i y$，其中 $x,y\in\mathbb R$。与目标及路径有关的点化为
+\[
+D=-\mathrm i c,\qquad F=\bar c,\qquad
+H=-(1+\mathrm i)c,\qquad I=(1+\mathrm i)\bar c.
+\]
+求证 $F,D,H,I$ 共圆，即
+\[
+\boxed{\frac{FI}{DF}=\frac{HI}{DH}}\pmod{\pi}.
+\]
+原题中的 $A,E,G$ 不进入目标或本文证明，故省略。
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=0.86]
+  \coordinate (B) at (0,0);
+  \coordinate (C) at (1,3);
+  \coordinate (D) at (3,-1);
+  \coordinate (F) at (1,-3);
+  \coordinate (H) at (2,-4);
+  \coordinate (I) at (4,-2);
+  \coordinate (J) at (-1,-3);
+  \draw[construction] (2.5,-2.5) circle (1.581139);
+  \draw[construction] (C)--(J) (B)--(D) (H)--(J) (B)--(F);
+  \draw[proofline] (F)--(I) (D)--(F) (C)--(F) (C)--(D) (H)--(I) (D)--(H);
+  \draw[auxline] (F)--(J) (D)--(J) (B)--(J);
+  \node[oldpoint,label={above left:$B$}] at (B) {};
+  \node[oldpoint,label={above left:$C$}] at (C) {};
+  \node[oldpoint,label={above right:$D$}] at (D) {};
+  \node[oldpoint,label={below left:$F$}] at (F) {};
+  \node[oldpoint,label={below:$H$}] at (H) {};
+  \node[oldpoint,label={above right:$I$}] at (I) {};
+  \node[newpoint,label={below left:$J$}] at (J) {};
+\end{tikzpicture}
+\caption{c4 示意图。取 $B=0$、$C=1+3\mathrm i$，其余点按归一化定义计算；圆经过 $F,D,H,I$，$J$ 为新增辅助点，$B,D,H,J$ 构成正方形。}
+\end{figure}
+
+\subsection{\texttt{multi} 运行记录}
+
+结果保存于 \href{../results/multi_c4_plane.json}{\texttt{multi\_c4\_plane.json}}，差分摘要见 \href{../results/multi_c4_plane_audit.json}{\texttt{multi\_c4\_plane\_audit.json}}。固定平面模板为
+\[
+J=B+(u+v\mathrm i)(D-B),
+\]
+没有输入 $u,v$ 的数值或证明路径。精确有理数 \texttt{Ring} 后端得到
+\[
+\boxed{(u,v)=(0,-1)},\qquad \boxed{J=B-\mathrm i(D-B)}.
+\]
+在 $B=0$ 的归一化下，这就是 $J=-\mathrm iD=-c$。因此 $B$ 是 $CJ$ 的中点，并且 $B,D,H,J$ 是正方形。
+
+日志记录 469 个可行顶点、21,567 条直接边、1 份构造、3 条独立重放边、0 个未分解正维分支，本次求解耗时 27.404 秒。旧参考有 2 种构造，本次恢复 1 种，仍有 1 种未恢复；没有新增锚点反转等价类。因此本例应表述为\textbf{指定平面模板内的一份有效恢复}，不能声称完全覆盖旧参考。
+
+\subsection{可读证明：四个复数比共享同一因子}
+
+新路径为
+\[
+\frac{FI}{DF}\longrightarrow\frac{CF}{CD}
+\longrightarrow\frac{FJ}{DJ}\longrightarrow\frac{HI}{DH},
+\]
+局部支撑依次为 $DFI$、$DFJ$、$HIJ$。
+
+对每个有向角选取方向 $s,t$，计算 $Z=s\bar t$。代入 $C=c=x+\mathrm i y$、$F=\bar c$ 以及辅助点 $J=-c$，直接展开得到
+\begin{align*}
+Z_{FI/DF}&=(1+\mathrm i)(x-y)\bar c,\\
+Z_{CF/CD}&=2y(1+\mathrm i)\bar c,\\
+Z_{FJ/DJ}&=2x(1+\mathrm i)\bar c,\\
+Z_{HI/DH}&=-2x(1+\mathrm i)\bar c.
+\end{align*}
+例如，第一式来自
+\[
+(F-I)\overline{(D-F)}
+=(-\mathrm i\bar c)\overline{(-\mathrm i c-\bar c)}
+=\bar c(\bar c+\mathrm i c)
+=(1+\mathrm i)(x-y)\bar c,
+\]
+其余三式同样只是复数乘法。
+
+四个 $Z$ 都是 $(1+\mathrm i)\bar c$ 的实数倍；最后一个负号只使方向改变 $\pi$，在模 $\pi$ 的有向角中没有影响。精确非退化检查排除了使相关方向为零的情形，包括 $x-y=0$、$y=0$ 和 $x=0$ 所对应的退化位置。于是
+\[
+\frac{FI}{DF}=\frac{CF}{CD}
+=\frac{FJ}{DJ}=\frac{HI}{DH}\pmod{\pi},
+\]
+所以 $F,D,H,I$ 共圆。该恒等式论证验证了一般位置的结论，图中坐标仅用于展示。
+
+\section{三个案例共同说明什么}
+
+三个案例都把辅助点参数保留到符号传播结束，再从目标参数集合中抽取构造和路径；独立重放器随后检查局部恒等式、定义预算与非退化条件。它们的搜索范围并不相同：p15 和 c4 是固定模板恢复，a4 是指定平面模板下的锚点枚举。必须分别报告，不能合并成任意题目上的统一成功率。
+
+同时，构造恢复与路径恢复是两个不同问题。c4 的旧参考差分说明，一份有效证书不等于覆盖全部旧参考构造；p15 的未分解正维分支则说明，即使得到一份有效证书，也不能据此声称已经排除模板中的全部其他构造。
+
+\end{document}

@@ -31,7 +31,8 @@ def coefficient(u, v, denominator=1):
     if not u:
         return f'{imaginary}i'
     sign = '+' if v > 0 else '-'
-    return f'({real or "1"}{sign}{rational(abs(v), denominator)}i)'
+    real_part = '-1' if real == '-' else real or '1'
+    return f'({real_part}{sign}{rational(abs(v), denominator)}i)'
 
 
 def affine_text(index, i, j, c):

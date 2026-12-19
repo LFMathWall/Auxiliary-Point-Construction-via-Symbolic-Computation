@@ -1,97 +1,116 @@
 {
- "tasks": 9,
+ "tasks": 14,
  "selected": 36,
  "solver": "multi",
  "modes": [
   "angle"
  ],
- "selected_seconds": 5150.969,
+ "selected_seconds": 5151.422,
  "records": [
   {
    "id": "a1",
-   "status": "completed",
-   "seconds": 952.421,
-   "returncode": 0,
+   "status": "existing",
    "proofs": 0,
    "templates": 56,
-   "successful_templates": 0,
-   "solver_seconds": 951.568
+   "successful_templates": 0
   },
   {
    "id": "a2",
-   "status": "completed",
-   "seconds": 693.909,
-   "returncode": 0,
+   "status": "existing",
    "proofs": 0,
    "templates": 56,
-   "successful_templates": 0,
-   "solver_seconds": 693.234
+   "successful_templates": 0
   },
   {
    "id": "a3",
-   "status": "completed",
-   "seconds": 600.208,
-   "returncode": 0,
+   "status": "existing",
    "proofs": 0,
    "templates": 56,
-   "successful_templates": 0,
-   "solver_seconds": 599.458
+   "successful_templates": 0
   },
   {
    "id": "a4",
-   "status": "completed",
-   "seconds": 1346.292,
-   "returncode": 0,
+   "status": "existing",
    "proofs": 6,
    "templates": 72,
-   "successful_templates": 6,
-   "solver_seconds": 1345.328
+   "successful_templates": 6
   },
   {
    "id": "a5",
+   "status": "existing",
+   "proofs": 0,
+   "templates": 72,
+   "successful_templates": 0
+  },
+  {
+   "id": "a6",
    "status": "completed",
-   "seconds": 1543.832,
+   "seconds": 2309.073,
+   "returncode": 0,
+   "proofs": 4,
+   "templates": 72,
+   "successful_templates": 4,
+   "solver_seconds": 2308.007
+  },
+  {
+   "id": "a7",
+   "status": "existing",
+   "proofs": 0,
+   "templates": 56,
+   "successful_templates": 0
+  },
+  {
+   "id": "a8",
+   "status": "existing",
+   "proofs": 0,
+   "templates": 56,
+   "successful_templates": 0
+  },
+  {
+   "id": "a9",
+   "status": "existing",
+   "proofs": 0,
+   "templates": 56,
+   "successful_templates": 0
+  },
+  {
+   "id": "a10",
+   "status": "timeout",
+   "seconds": 2400.013,
+   "returncode": -15
+  },
+  {
+   "id": "a11",
+   "status": "existing",
+   "proofs": 0,
+   "templates": 72,
+   "successful_templates": 0
+  },
+  {
+   "id": "a12",
+   "status": "completed",
+   "seconds": 1156.967,
    "returncode": 0,
    "proofs": 0,
    "templates": 72,
    "successful_templates": 0,
-   "solver_seconds": 1542.879
+   "solver_seconds": 1156.061
   },
   {
-   "id": "a6",
+   "id": "a13",
    "status": "timeout",
-   "seconds": 2400.019,
+   "seconds": 2400.026,
    "returncode": -15
   },
   {
-   "id": "a7",
+   "id": "a14",
    "status": "completed",
-   "seconds": 1068.391,
+   "seconds": 1685.377,
    "returncode": 0,
    "proofs": 0,
    "templates": 56,
    "successful_templates": 0,
-   "solver_seconds": 1067.597
-  },
-  {
-   "id": "a8",
-   "status": "completed",
-   "seconds": 912.751,
-   "returncode": 0,
-   "proofs": 0,
-   "templates": 56,
-   "successful_templates": 0,
-   "solver_seconds": 912.047
-  },
-  {
-   "id": "a9",
-   "status": "completed",
-   "seconds": 452.233,
-   "returncode": 0,
-   "proofs": 0,
-   "templates": 56,
-   "successful_templates": 0,
-   "solver_seconds": 451.608
+   "solver_seconds": 1684.36
   }
  ]
 }

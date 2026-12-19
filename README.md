@@ -7,7 +7,7 @@
 - 支持直线、旋转和平面参数模板，以及按顺序引用前面新点的多辅助点模板。
 - 支持垂直、一般有向角相等和共圆目标；局部定义预算、非退化条件和证明路径都会写入结果。
 - 固定模板实验只给定锚点和模板类型，不预先给定参数、局部支撑或证明路径。
-- 全锚点实验只枚举模板锚点，不代表搜索了任意辅助点语法。
+- 锚点枚举实验只枚举模板锚点，不代表搜索了任意辅助点语法。
 - 稀疏仿射实验可以不提供锚点、系数和证明路径，但当前结论仍受指定题目、构造空间和零维有理抽取范围限制。
 - 未分解正维分支会保留为 `unresolved_branches`；零证明、超时和未运行是不同状态，不能相互替代。
 
@@ -27,7 +27,7 @@ python3 multi.py --id a4 --point 0 1 rot
 python3 multi.py --id c4 --point 1 3 rot
 ```
 
-使用 Singular 的全锚点示例：
+使用 Singular 的锚点枚举示例：
 
 ```sh
 cd symbolic
@@ -36,6 +36,8 @@ python3 audit_plane.py ../results/plane_p4_all.json
 ```
 
 数学原理的中文排版文档见 [《基于符号计算的几何辅助点构造：数学原理》PDF](docs/math_principle.pdf)。
+
+三个统一 `multi` 求解器案例的题干、运行记录、可读证明和示意图见 [《统一 multi 求解器的三个辅助点构造案例》PDF](docs/examples.pdf)。
 
 更多算法说明、实验定义、复现命令和限制见 [docs/experiments.md](docs/experiments.md)。
 
