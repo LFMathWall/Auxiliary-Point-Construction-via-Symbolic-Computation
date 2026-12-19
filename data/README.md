@@ -6,7 +6,7 @@
 
 | 文件或目录 | 内容与来源 |
 | --- | --- |
-| `tasks.json` | 主合成题快照，共 180 题：72 道垂直题 `p1...p72`、36 道等角题 `a1...a36`、72 道共圆题 `c1...c72`。来自旧 AGTP 项目的 `angular/model.py` 与 `angular/extra.py`；本目录的 `generate_synthetic.py` 合并了这两个原始生成入口，并可逐字节重建当前文件。 |
+| `tasks.json` | 主合成题快照，共 180 题：72 道垂直题 `p1...p72`、36 道等角题 `a1...a36`、72 道共圆题 `c1...c72`。原始生成入口为 `angular/model.py` 与 `angular/extra.py`；本目录的 `generate_synthetic.py` 合并了这两个生成入口，并可逐字节重建当前文件。 |
 | `proofs.json` | 旧单辅助点固定指令实验的参考证书，按 180 个题目 ID 组织；空列表表示该旧实验没有证书，不是当前批次的结果。 |
 | `lines.json`、`extra_lines.jsonl` | 旧单辅助点直线/旋转模板搜索记录。`symbolic/audit.py` 只在求解后读取它们，与当前结果逐项比较。 |
 | `two/fresh.json` | 旧 Joint 双点实验的 144 道自生成变体，垂直、等角、共圆各 48 题，ID 前缀为 `vp`、`va`、`vc`；原生成入口为 `joint/fresh.py`，固定种子 `812304`，全部取 $k=3$。 |
