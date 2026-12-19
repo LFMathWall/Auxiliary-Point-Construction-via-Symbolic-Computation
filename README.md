@@ -54,6 +54,8 @@ python3 audit_plane.py ../results/plane_p4_all.json
 
 更多算法说明、实验定义、复现命令和限制见 [docs/experiments.md](docs/experiments.md)。
 
+题目来源、旧实验参考数据的角色、合成题生成方法与 JSON 编码见 [data/README.md](data/README.md)。
+
 ## 独立核验与可读证明
 
 ```sh
