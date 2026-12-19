@@ -15,7 +15,7 @@
 
 ## 环境与快速开始
 
-需要 Python 3.9 以上。单点求解器只使用标准库；多变量求解和测试需要 SymPy，Singular 是可选的精确有理数后端。
+需要 Python 3.9 以上。单点求解器只使用标准库；多变量求解和测试需要 SymPy，Singular 是可选的符号计算后端。
 
 ```sh
 python3 -m pip install -r symbolic/requirements.txt
