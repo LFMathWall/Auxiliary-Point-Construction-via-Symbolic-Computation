@@ -1,0 +1,3567 @@
+% !TEX program = xelatex
+\documentclass[UTF8,11pt,a4paper]{ctexart}
+\usepackage{amsmath,amssymb}
+\usepackage{geometry}
+\geometry{margin=2.5cm}
+\usepackage{longtable,array,booktabs}
+\usepackage[colorlinks=true,linkcolor=blue,urlcolor=blue]{hyperref}
+\setmonofont{Menlo}
+\allowdisplaybreaks
+\setlength{\parskip}{0.35em}
+\setlength{\emergencystretch}{2em}
+\title{基于符号计算的几何辅助点构造：数学原理}
+\author{}
+\date{2026年12月19日}
+\begin{document}
+\maketitle
+\tableofcontents
+\clearpage
+\pagestyle{plain}
+
+\subsection*{摘要}
+
+平面几何自动推理中的一个核心困难，是如何发现能够使证明进行下去的辅助点。即使一个几何命题在欧氏平面中成立，给定的推理规则也可能无法利用已有几何对象完成证明。引入适当的辅助点，可以产生新的线段、角和局部几何关系，使原来的证明得以分解。
+
+
+本项目将辅助点构造表述为一个精确的符号计算问题。其基本思想是保留辅助点定义中的未知参数，将每一步几何推理转化为关于这些参数的代数约束，再通过参数集合的交与并，在证明图上传播所有可能的推理结果。最终从目标命题对应的参数集合中反求辅助点的构造公式，并提取可以独立核验的几何证明。
+
+
+该方法结合了有向角几何、多项式理想、Gröbner 基、图上的可达性以及逻辑不动点计算。在给定的构造语言和受限推理系统内，可以避免对连续参数进行逐值枚举，也不需要预先指定完整的证明路径。
+
+
+本文介绍这一方法的数学动机、基本定义、算法原理、正确性依据及其适用范围。
+
+
+\par\medskip\hrule\medskip
+
+\section*{1. 问题与动机}
+\addcontentsline{toc}{section}{1. 问题与动机}
+
+\subsection*{1.1 几何命题的成立与可证性}
+
+设一个几何问题由以下三个部分组成。
+
+
+\begin{itemize}
+\item 几何假设集合 \(H\)；
+\item 待证结论 \(G\)；
+\item 允许使用的推理规则集合 \(R\)。
+\end{itemize}
+
+考虑两个不同的数学概念。
+
+
+首先，几何命题在欧氏平面中成立，记为
+
+
+\[
+H\models_{\mathbb R^2}G.
+\]
+
+它表示对于所有满足几何假设及相应非退化条件的平面构型，结论 \(G\) 都成立。
+
+
+其次，命题可以通过给定规则库证明，记为
+
+
+\[
+H\vdash_R G.
+\]
+
+它表示存在一条有限的推理过程，能够从 \(H\) 出发，仅使用 \(R\) 中允许的规则得到 \(G\)。
+
+
+如果规则库中的每条规则都是可靠的，那么
+
+
+\[
+H\vdash_R G
+\quad\Longrightarrow\quad
+H\models_{\mathbb R^2}G.
+\]
+
+反过来的蕴含一般不成立。
+
+
+当推理规则、允许调用的前提数量以及能够使用的中间几何对象受到限制时，可能出现
+
+
+\[
+H\models_{\mathbb R^2}G,
+\qquad
+H\nvdash_R G.
+\]
+
+这正是辅助点问题产生的原因之一。
+
+
+\subsection*{1.2 辅助点如何改变可证性}
+
+设 \(P\) 是一个新引入的几何点，其定义记为
+
+
+\[
+\operatorname{Def}(P).
+\]
+
+一个合法辅助点需要能够在研究的几何构型上按定义构造出来，并满足所需的非退化条件。
+
+
+引入辅助点后，可能出现
+
+
+\[
+H\nvdash_R G,
+\]
+
+但
+
+
+\[
+H\cup\operatorname{Def}(P)\vdash_R G.
+\]
+
+辅助点产生了原有几何语言中无法直接表达的中间对象。例如，加入点 \(P\) 后，可以构造新的线段
+
+
+\[
+AP,\ BP,\ CP,
+\]
+
+以及新的角
+
+
+\[
+\angle APB,\quad
+\angle BPC,\quad
+\angle PAC.
+\]
+
+这些对象使推理器能够建立新的局部关系，并通过等角、平行、垂直等关系的传递完成证明。
+
+
+从证明结构的角度，可以将这一过程示意为
+
+
+\begin{verbatim}
+引入辅助点之前
+
+   起始命题                         目标命题
+      ●────●────●              ●────●
+                │              │
+                ●              ●
+
+
+引入辅助点之后
+
+   起始命题                         目标命题
+      ●────●────●              ●────●
+                │              │
+                ●────◆────◆────●
+
+                  新的中间命题
+\end{verbatim}
+
+图中的新顶点表示辅助点参与构造的几何对象。
+
+
+因此，辅助点构造问题可以表述为寻找一个合法的辅助点集合 \(A\)，使得
+
+
+\[
+\boxed{
+H\cup\operatorname{Def}(A)\vdash_R G.
+}
+\]
+
+如果进一步限制辅助点的数量，就可以研究最少需要多少个辅助点才能完成证明。
+
+
+\subsection*{1.3 辅助点构造与消元的反问题}
+
+考虑一个简单的代数系统
+
+
+\[
+\begin{cases}
+y=x^2+1,\\
+z=y^2.
+\end{cases}
+\]
+
+消去中间变量 \(y\)，可以得到
+
+
+\[
+z=x^4+2x^2+1.
+\]
+
+这是一个典型的消元问题。
+
+
+反过来，假设给定
+
+
+\[
+z=x^4+2x^2+1,
+\]
+
+希望自动发现一个中间变量 \(y\)，将原来的四次关系分解为两个简单的二次关系。
+
+
+可以将这一过程理解为消元的反问题。
+
+
+几何辅助点具有类似的作用。一个需要同时使用多个几何条件才能证明的恒等式，在引入适当的中间对象后，可能分解为若干仅需少量几何定义的局部恒等式。
+
+
+从理想理论的角度，设
+
+
+\[
+A=K[x_1,\ldots,x_n],
+\]
+
+原始几何假设生成理想
+
+
+\[
+I_H\subseteq A.
+\]
+
+引入辅助变量 \(y_1,\ldots,y_m\)，得到扩张环
+
+
+\[
+B=A[y_1,\ldots,y_m].
+\]
+
+寻找扩张理想
+
+
+\[
+J\subseteq B
+\]
+
+使得
+
+
+\[
+J\cap A=I_H,
+\]
+
+并希望扩张后的系统具有更加简单的证明分解。
+
+
+这里需要注意，单独的消元条件不足以刻画有效辅助点。例如，对于任意多项式 \(f(x)\)，都有
+
+
+\[
+\left(I_H+\langle y-f(x)\rangle\right)\cap A=I_H.
+\]
+
+因此，消元后恢复原理想这一条件允许大量与证明无关的辅助变量。
+
+
+本项目进一步要求，辅助点能够在指定推理规则和局部定义预算下实现原有命题的证明，并且满足几何构造的存在性与非退化条件。
+
+
+这使逆消元问题具有了明确的证明论目标。
+
+
+\subsection*{1.4 从全局代数证书到局部证明分解}
+
+设几何假设为
+
+
+\[
+h_1=0,\ldots,h_r=0,
+\]
+
+目标为
+
+
+\[
+g=0.
+\]
+
+一种经典代数证明方法是寻找恒等式
+
+
+\[
+g=\sum_{i=1}^r a_i h_i,
+\]
+
+或者通过引入新变量 \(z\)，寻找
+
+
+\[
+1=a_0(zg-1)+\sum_{i=1}^r a_i h_i.
+\]
+
+这些恒等式可以作为目标成立的代数证书。
+
+
+然而，最终的全局代数证书可能丢失证明过程中的中间结构。
+
+
+假设存在两个局部恒等式
+
+
+\[
+\begin{aligned}
+g_1&=a_1h_1+a_2h_2+b\,p,\\
+g_2&=a_3h_3+a_4h_4-b\,p,
+\end{aligned}
+\]
+
+其中 \(p=0\) 是辅助点的定义关系。
+
+
+将两个恒等式相加，得到
+
+
+\[
+g_1+g_2
+=
+a_1h_1+a_2h_2+a_3h_3+a_4h_4.
+\]
+
+辅助点定义在最终表达式中完全消失，但它曾经参与两个局部步骤的证明。
+
+
+这说明辅助点的价值可以体现在证书的分解结构中。
+
+
+本项目重点研究这种局部分解，特别是每一步需要调用多少个点的定义，以及能否利用已命名的几何对象将各个局部步骤连接起来。
+
+
+\par\medskip\hrule\medskip
+
+\section*{2. 有向角的代数化}
+\addcontentsline{toc}{section}{2. 有向角的代数化}
+
+\subsection*{2.1 平面点的复数表示}
+
+将欧氏平面中的点
+
+
+\[
+P=(x_P,y_P)
+\]
+
+表示为复数
+
+
+\[
+P=x_P+\mathrm i y_P,
+\qquad \mathrm i^2=-1.
+\]
+
+对于两个点 \(A,B\)，定义相应的有向线段复形式为
+
+
+\[
+AB=A-B.
+\]
+
+复数表示使平面中的平移、旋转和伸缩可以统一写成代数运算。
+
+
+例如，设
+
+
+\[
+s=a+\mathrm i b,
+\]
+
+则
+
+
+\[
+\mathrm i s=-b+\mathrm i a
+\]
+
+对应将向量 \(s\) 逆时针旋转 \(90^\circ\)。
+
+
+复共轭为
+
+
+\[
+\overline{s}=a-\mathrm i b.
+\]
+
+两个向量 \(s,t\) 的内积与有向面积都可以通过复乘法表示。
+
+
+设
+
+
+\[
+s=a+\mathrm i b,\qquad
+t=c+\mathrm i d.
+\]
+
+则
+
+
+\[
+s\overline{t}
+=
+(ac+bd)+\mathrm i(bc-ad).
+\]
+
+于是
+
+
+\[
+\operatorname{Re}(s\overline{t})=ac+bd,
+\]
+
+\[
+\operatorname{Im}(s\overline{t})=bc-ad.
+\]
+
+前者是两个向量的内积，后者与二维行列式相差一个符号。
+
+
+\subsection*{2.2 平行与垂直}
+
+对于两个非零线段复形式 \(s,t\)，平行关系等价于
+
+
+\[
+\boxed{
+s\parallel t
+\iff
+\operatorname{Im}(s\overline t)=0.
+}
+\]
+
+垂直关系等价于
+
+
+\[
+\boxed{
+s\perp t
+\iff
+\operatorname{Re}(s\overline t)=0.
+}
+\]
+
+这两个条件都可以写成关于端点坐标的实系数多项式方程。
+
+
+例如，证明
+
+
+\[
+AB\perp CD
+\]
+
+可以转化为验证
+
+
+\[
+\operatorname{Re}
+\left((A-B)\overline{(C-D)}\right)=0.
+\]
+
+展开后即为熟悉的点积公式
+
+
+\[
+(x_A-x_B)(x_C-x_D)
++
+(y_A-y_B)(y_C-y_D)=0.
+\]
+
+\subsection*{2.3 有向角模 \(\pi\)}
+
+对于非零复数线段 \(s,t\)，定义
+
+
+\[
+Q(s,t)=\arg\left(\frac{s}{t}\right)\pmod{\pi}.
+\]
+
+采用模 \(\pi\) 的有向角，可以忽略线段方向反转带来的差异。
+
+
+例如
+
+
+\[
+Q(-s,t)=Q(s,t)\pmod{\pi}.
+\]
+
+两个有向角相等意味着
+
+
+\[
+Q(s,t)=Q(u,v).
+\]
+
+根据定义，这等价于
+
+
+\[
+\frac{s/t}{u/v}\in\mathbb R\setminus\{0\}.
+\]
+
+在所有参与线段均非零的条件下，乘以正实数
+
+
+\[
+|t|^2|u|^2
+\]
+
+得到
+
+
+\[
+\boxed{
+Q(s,t)=Q(u,v)
+\iff
+\operatorname{Im}
+\left(
+s\overline t\,\overline u v
+\right)=0.
+}
+\]
+
+因此，等角关系可以转化为多项式恒等式。
+
+
+这一表达也使平行、垂直关系能够纳入统一的有向角推理框架。
+
+
+\[
+s\parallel t
+\iff Q(s,t)=0,
+\]
+
+\[
+s\perp t
+\iff Q(s,t)=\frac{\pi}{2}.
+\]
+
+\subsection*{2.4 共圆关系}
+
+设 \(A,B,C,D\) 是互异的平面点，且满足相应的非共线条件。
+
+
+根据同弦所对圆周角相等的性质及其逆命题，四点共圆可以表示为
+
+
+\[
+\angle ACB=\angle ADB\pmod{\pi}.
+\]
+
+采用上述复数记号，得到
+
+
+\[
+Q(A-C,B-C)=Q(A-D,B-D).
+\]
+
+相应的多项式条件为
+
+
+\[
+\boxed{
+\operatorname{Im}
+\left(
+(A-C)\overline{(B-C)}
+\overline{(A-D)}(B-D)
+\right)=0.
+}
+\]
+
+这使共圆目标能够转化为有向角证明图中的等角目标。
+
+
+必须同时处理非退化条件。共线点也可能满足上述多项式等式，而通常的几何共圆命题要求存在非退化圆。
+
+
+\subsection*{2.5 几何关系的统一表达}
+
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.280\linewidth}>{\raggedright\arraybackslash}p{0.660\linewidth}@{}}
+\toprule
+几何关系 & 代数条件 \\
+\midrule
+\endfirsthead
+\toprule
+几何关系 & 代数条件 \\
+\midrule
+\endhead
+\midrule
+\endfoot
+\bottomrule
+\endlastfoot
+两条线段平行 & \(\operatorname{Im}(s\overline t)=0\) \\
+\addlinespace
+两条线段垂直 & \(\operatorname{Re}(s\overline t)=0\) \\
+\addlinespace
+两条线段等长 & \(s\overline s-t\overline t=0\) \\
+\addlinespace
+两个有向角相等 & \(\operatorname{Im}(s\overline t\,\overline u v)=0\) \\
+\addlinespace
+四点共圆 & 同弦所对有向角相等，并满足非退化条件 \\
+\addlinespace
+\end{longtable}
+
+这些关系都可以通过精确的多项式运算处理。
+
+
+当前统一求解器的主要目标类型包括垂直、一般等角和共圆。
+
+
+\par\medskip\hrule\medskip
+
+\section*{3. 辅助点的参数化表示}
+\addcontentsline{toc}{section}{3. 辅助点的参数化表示}
+
+\subsection*{3.1 为什么保留未知参数}
+
+一种直接的辅助点构造方法是给出一批候选，例如：
+
+
+\begin{itemize}
+\item 两点的中点；
+\item 关于某点的对称点；
+\item 某条线段的三等分点；
+\item 旋转 \(90^\circ\) 后得到的点。
+\end{itemize}
+
+如果辅助点为
+
+
+\[
+P=A+t(B-A),
+\]
+
+这种方法可能依次尝试
+
+
+\[
+t=\frac12,\quad
+t=2,\quad
+t=-1,\quad
+t=\frac13,\ldots
+\]
+
+然而，真正需要的参数可能不在预先给出的候选集合中。
+
+
+符号计算允许我们直接将 \(t\) 视为未知量，建立关于 \(t\) 的代数方程，求出能够使证明成立的参数集合。
+
+
+这样，辅助点的位置就由几何推理所要求的代数条件决定。
+
+
+\subsection*{3.2 三类基本参数模板}
+
+设 \(X_i,X_j\) 是两个已经存在且不同的点，并令
+
+
+\[
+d=X_j-X_i.
+\]
+
+\subsubsection*{直线模板 \texttt{line}}
+
+\[
+\boxed{
+P=X_i+t(X_j-X_i).
+}
+\]
+
+其中
+
+
+\[
+t\in\mathbb R.
+\]
+
+该模板表示经过 \(X_i,X_j\) 的直线上的点。
+
+
+一些特殊参数具有熟悉的几何意义。
+
+
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.280\linewidth}>{\raggedright\arraybackslash}p{0.660\linewidth}@{}}
+\toprule
+参数 & 几何意义 \\
+\midrule
+\endfirsthead
+\toprule
+参数 & 几何意义 \\
+\midrule
+\endhead
+\midrule
+\endfoot
+\bottomrule
+\endlastfoot
+\(t=0\) & \(P=X_i\) \\
+\addlinespace
+\(t=1\) & \(P=X_j\) \\
+\addlinespace
+\(t=\frac12\) & \(P\) 是中点 \\
+\addlinespace
+\(t=2\) & \(P\) 是 \(X_i\) 关于 \(X_j\) 的对称点 \\
+\addlinespace
+\(t=-1\) & \(P\) 是 \(X_j\) 关于 \(X_i\) 的对称点 \\
+\addlinespace
+\end{longtable}
+
+当要求辅助点不同于所有已有点时，需要排除相应的重合参数。
+
+
+\subsubsection*{旋转模板 \texttt{rot}}
+
+\[
+\boxed{
+P=X_i+t\mathrm i(X_j-X_i).
+}
+\]
+
+该模板表示经过 \(X_i\) 且垂直于 \(X_iX_j\) 的直线上的点。
+
+
+当 \(t=1\) 时，向量 \(P-X_i\) 由 \(X_j-X_i\) 逆时针旋转 \(90^\circ\) 得到。
+
+
+当 \(t=-1\) 时，旋转方向相反。
+
+
+\subsubsection*{平面模板 \texttt{plane}}
+
+\[
+\boxed{
+P=X_i+(u+v\mathrm i)(X_j-X_i).
+}
+\]
+
+其中
+
+
+\[
+u,v\in\mathbb R.
+\]
+
+将其展开，可以得到
+
+
+\[
+P=X_i+u(X_j-X_i)+v\mathrm i(X_j-X_i).
+\]
+
+由于
+
+
+\[
+X_j-X_i,\qquad \mathrm i(X_j-X_i)
+\]
+
+是两个相互垂直的非零向量，对于固定的非重合锚点，这两个方向张成整个平面。
+
+
+因此，平面模板能够描述以 \(X_i\) 为原点、以 \(X_j-X_i\) 为基准方向的任意实系数平面位置。
+
+
+不过在符号几何问题中，\(u,v\) 通常作为对整个构型统一有效的构造参数。能够在某一个具体数值构型中表示任意位置，并不意味着常数参数模板能表达所有依赖原始几何数据的构造函数。
+
+
+\subsection*{3.3 模板之间的关系}
+
+三类模板可以统一写成
+
+
+\[
+P=X_i+w(X_j-X_i),
+\qquad w\in\mathbb C.
+\]
+
+其中：
+
+
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.280\linewidth}>{\raggedright\arraybackslash}p{0.660\linewidth}@{}}
+\toprule
+模板 & 复系数 \(w\) \\
+\midrule
+\endfirsthead
+\toprule
+模板 & 复系数 \(w\) \\
+\midrule
+\endhead
+\midrule
+\endfoot
+\bottomrule
+\endlastfoot
+\texttt{line} & \(t\) \\
+\addlinespace
+\texttt{rot} & \(t\mathrm i\) \\
+\addlinespace
+\texttt{plane} & \(u+v\mathrm i\) \\
+\addlinespace
+\end{longtable}
+
+因此，直线模板和旋转模板都是平面模板的特殊情形。
+
+
+平面模板具有更高的表达能力，同时引入了更多未知参数，增加了后续多项式理想运算的复杂度。
+
+
+\subsection*{3.4 多个辅助点的顺序构造}
+
+对于多个辅助点，允许后面的点引用前面已经构造出的点。
+
+
+例如
+
+
+\[
+P=A+u(B-A),
+\]
+
+\[
+Q=C+v\mathrm i(P-C).
+\]
+
+将第一个定义代入第二个定义，得到
+
+
+\[
+Q=C+v\mathrm i(A-C)
++uv\mathrm i(B-A).
+\]
+
+可以看到，辅助点之间的依赖会产生参数乘积 \(uv\)。
+
+
+更一般地，设辅助点按顺序定义为
+
+
+\[
+P_1=F_1(X;\lambda),
+\]
+
+\[
+P_2=F_2(X,P_1;\lambda),
+\]
+
+\[
+\cdots
+\]
+
+\[
+P_m=F_m(X,P_1,\ldots,P_{m-1};\lambda).
+\]
+
+所有未知参数共同组成向量
+
+
+\[
+\lambda=(\lambda_1,\ldots,\lambda_N).
+\]
+
+整个证明过程中使用同一个参数环
+
+
+\[
+\boxed{
+K[\lambda_1,\ldots,\lambda_N],
+\qquad K=\mathbb Q.
+}
+\]
+
+这种共享参数表示是后续符号传播的基础。
+
+
+同一个辅助点即使出现在证明的不同步骤中，也始终具有相同的定义和参数。
+
+
+\subsection*{3.5 区分构造问题的不同层次}
+
+辅助点的发现可以分为以下几个层次。
+
+
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.280\linewidth}>{\raggedright\arraybackslash}p{0.660\linewidth}@{}}
+\toprule
+层次 & 需要确定的内容 \\
+\midrule
+\endfirsthead
+\toprule
+层次 & 需要确定的内容 \\
+\midrule
+\endhead
+\midrule
+\endfoot
+\bottomrule
+\endlastfoot
+构造锚点 & 辅助点依赖哪些已有点 \\
+\addlinespace
+构造类型 & 使用直线、旋转还是平面模板 \\
+\addlinespace
+构造参数 & 比例系数或旋转伸缩系数 \\
+\addlinespace
+证明结构 & 需要经过哪些中间几何对象 \\
+\addlinespace
+局部支撑 & 每一步使用哪些点的定义 \\
+\addlinespace
+\end{longtable}
+
+固定模板实验已经给定锚点和构造类型，求解器负责计算其他层次的信息。
+
+
+全锚点实验进一步遍历允许的锚点组合。
+
+
+一般参数化实验则尝试将锚点选择本身也转化为代数条件。
+
+
+这三种任务具有不同的先验信息和计算难度，在分析实验结果时需要分别讨论。
+
+
+\par\medskip\hrule\medskip
+
+\section*{4. 受限几何推理与局部代数证书}
+\addcontentsline{toc}{section}{4. 受限几何推理与局部代数证书}
+
+\subsection*{4.1 为什么需要限制局部推理}
+
+考虑一个按顺序构造的几何系统。每个非自由点 \(X_i\) 具有一个定义
+
+
+\[
+X_i=F_i(X_1,\ldots,X_{i-1}).
+\]
+
+定义其残差为
+
+
+\[
+h_i=X_i-F_i(X_1,\ldots,X_{i-1}).
+\]
+
+当构造定义成立时，
+
+
+\[
+h_i=0.
+\]
+
+如果允许每一步任意调用所有定义，那么许多几何命题可以直接通过全局展开验证。
+
+
+为了研究辅助点对证明分解的作用，本项目考虑具有局部定义预算的推理系统。
+
+
+设每一步至多允许使用 \(k\) 个点的定义。
+
+
+如果某一步使用的定义集合为
+
+
+\[
+S=\{i_1,\ldots,i_l\},
+\]
+
+则要求
+
+
+\[
+|S|=l\leq k.
+\]
+
+称 \(S\) 为这一步证明的\textbf{局部支撑}。
+
+
+一个点的定义通常包含两个实坐标方程，在这里整体计为一个定义。
+
+
+局部定义预算具有明确的几何含义。它限制了单次推理能够同时利用的作图信息。
+
+
+\subsection*{4.2 局部恒等式}
+
+设要证明的两个角为
+
+
+\[
+Q(s,t),\qquad Q(u,v).
+\]
+
+对应的多项式为
+
+
+\[
+F=\operatorname{Im}(s\overline t\,\overline u v).
+\]
+
+对于给定的局部支撑 \(S\)，只允许使用 \(S\) 中所包含的定义。
+
+
+所有未调用定义的点保留为自由坐标，或通过等价的独立残差表示处理。
+
+
+完成局部代入后，得到一个关于自由坐标 \(x\) 和辅助点参数 \(\lambda\) 的多项式
+
+
+\[
+F_S(x;\lambda).
+\]
+
+为了使该推理对允许的自由坐标普遍成立，需要满足
+
+
+\[
+F_S(x;\lambda)\equiv0.
+\]
+
+将其按照自由坐标的单项式展开：
+
+
+\[
+F_S(x;\lambda)
+=
+\sum_{\alpha}
+c_\alpha(\lambda)x^\alpha.
+\]
+
+根据多项式恒等原理，
+
+
+\[
+F_S(x;\lambda)\equiv0
+\iff
+c_\alpha(\lambda)=0
+\quad\text{对所有 }\alpha.
+\]
+
+于是得到关于构造参数的多项式方程组
+
+
+\[
+\boxed{
+c_{\alpha_1}(\lambda)=0,\quad
+\ldots,\quad
+c_{\alpha_r}(\lambda)=0.
+}
+\]
+
+这一步完成了从几何推理到参数约束的转换。
+
+
+\subsection*{4.3 一个简单的系数比较例子}
+
+假设某一步几何关系经过代数化后得到
+
+
+\[
+F(x,y;t)
+=
+(2t-1)x^2+(4t-2)xy.
+\]
+
+希望对任意 \(x,y\) 都有
+
+
+\[
+F(x,y;t)=0.
+\]
+
+因此必须有
+
+
+\[
+\begin{cases}
+2t-1=0,\\
+4t-2=0.
+\end{cases}
+\]
+
+求解得到
+
+
+\[
+t=\frac12.
+\]
+
+如果辅助点的模板为
+
+
+\[
+P=A+t(B-A),
+\]
+
+那么可以直接得到
+
+
+\[
+P=\frac{A+B}{2}.
+\]
+
+这个简单例子说明了几何推理条件如何自动决定辅助点的构造参数。
+
+
+系数比较利用的是精确多项式恒等式，不需要通过随机选取若干几何构型来判断一个候选是否成立。
+
+
+\subsection*{4.4 证明宽度}
+
+设一条证明路径为
+
+
+\[
+\pi:
+q_0\xrightarrow{S_1}q_1
+\xrightarrow{S_2}\cdots
+\xrightarrow{S_m}q_m.
+\]
+
+定义这条证明的宽度
+
+
+\[
+W(\pi)=\max_{1\le j\le m}|S_j|.
+\]
+
+宽度衡量的是整条证明中最困难的局部步骤需要调用多少个点定义。
+
+
+对所有允许的证明路径取最小值，得到
+
+
+\[
+\boxed{
+W(H,G)=\min_\pi W(\pi).
+}
+\]
+
+若不存在合法证明，则约定
+
+
+\[
+W(H,G)=+\infty.
+\]
+
+对于项目中的局部定义预算模型，给定预算 \(k\)，命题可证等价于存在一条宽度不超过 \(k\) 的证明路径。
+
+
+\[
+\boxed{
+H\vdash_{R_k}G
+\iff
+W(H,G)\leq k.
+}
+\]
+
+辅助点可能通过增加中间几何对象，使最小证明宽度降低。
+
+
+例如，某个直接证明需要同时使用四个定义，而引入辅助点后可以按照三个局部步骤完成证明，每一步只使用三个定义，那么证明宽度就可以从四降低到三。
+
+
+\par\medskip\hrule\medskip
+
+\section*{5. 参数标签与证明图}
+\addcontentsline{toc}{section}{5. 参数标签与证明图}
+
+\subsection*{5.1 有向角证明图}
+
+给定原始几何对象以及若干尚未确定参数的辅助点，建立一个证明图
+
+
+\[
+\mathcal G=(V,E).
+\]
+
+其中：
+
+
+\begin{itemize}
+\item 顶点表示允许命名的有向角或常角；
+\item 边表示两个角之间可以直接建立的等角关系；
+\item 每条边附带一个关于构造参数的可行集合。
+\end{itemize}
+
+例如，某个证明结构可以写成
+
+
+\[
+Q_0=Q_1=Q_2=Q_3.
+\]
+
+对应的证明图为
+
+
+\begin{verbatim}
+ Q₀ ───────── Q₁ ───────── Q₂ ───────── Q₃
+       L₁           L₂           L₃
+\end{verbatim}
+
+其中 \(L_1,L_2,L_3\) 分别表示相应证明步骤成立所需要的参数条件。
+
+
+即使具体辅助点尚未确定，我们仍然可以建立这样的证明图。
+
+
+\subsection*{5.2 参数标签的定义}
+
+设合法参数域为
+
+
+\[
+\Omega\subseteq\mathbb R^N.
+\]
+
+对于一条局部证明边 \(e\)，定义参数标签
+
+
+\[
+\boxed{
+L_e=
+\{\lambda\in\Omega:
+\text{在参数 }\lambda\text{ 下，边 }e
+\text{ 可以按给定预算证明}\}.
+}
+\]
+
+对于固定支撑 \(S\)，由系数比较得到理想
+
+
+\[
+I_{e,S}
+=
+\langle
+c_{\alpha_1}(\lambda),
+\ldots,
+c_{\alpha_r}(\lambda)
+\rangle.
+\]
+
+在满足非退化条件的前提下，其对应的参数集合为
+
+
+\[
+L_{e,S}=
+\Omega\cap V(I_{e,S}).
+\]
+
+同一条边可能存在多种不同的合法支撑，因此
+
+
+\[
+\boxed{
+L_e=
+\bigcup_{\substack{S\\|S|\leq k}}L_{e,S}.
+}
+\]
+
+不同的支撑代表不同的局部证明方式，只要其中一种成立，就能够使用这条证明边。
+
+
+实际计算中，可以利用角度因子匹配、残差结构和符号约化等方法直接构造这些集合，避免重复处理等价的局部关系。
+
+
+\subsection*{5.3 为什么沿证明路径取交集}
+
+假设一条证明路径由三条边组成，
+
+
+\[
+\pi=(e_1,e_2,e_3).
+\]
+
+每条边分别具有以下参数标签：
+
+
+\[
+L_{e_1}=\{1,2,3\},
+\]
+
+\[
+L_{e_2}=\{2,3,4\},
+\]
+
+\[
+L_{e_3}=\{3,4,5\}.
+\]
+
+为了使整条证明成立，同一组辅助点必须同时满足三个局部条件。
+
+
+因此
+
+
+\[
+L_\pi
+=
+L_{e_1}\cap L_{e_2}\cap L_{e_3}
+=
+\{3\}.
+\]
+
+一般地，
+
+
+\[
+\boxed{
+L_\pi=\bigcap_{e\in\pi}L_e.
+}
+\]
+
+这里的交集具有重要的逻辑意义。
+
+
+设 \(P_e(\lambda)\) 表示参数 \(\lambda\) 能够使边 \(e\) 成立。
+
+
+一条合法证明需要满足
+
+
+\[
+\exists\lambda\;
+\bigwedge_{e\in\pi}P_e(\lambda).
+\]
+
+如果分别求解每条边，只能得到
+
+
+\[
+\bigwedge_{e\in\pi}
+\exists\lambda_e\;P_e(\lambda_e).
+\]
+
+后一个条件允许每一步使用不同的辅助点参数，无法保证整条证明可以由同一个几何构型实现。
+
+
+例如
+
+
+\[
+L_{e_1}=\{0\},
+\qquad
+L_{e_2}=\{1\}.
+\]
+
+两条边各自存在解，但
+
+
+\[
+L_{e_1}\cap L_{e_2}=\varnothing.
+\]
+
+说明它们无法组成使用同一组辅助点的证明。
+
+
+参数集合的交运算精确地表达了这种全局一致性要求。
+
+
+\subsection*{5.4 为什么不同证明路径取并集}
+
+设目标角之间存在两条可能的证明路径
+
+
+\[
+\pi_1,\qquad \pi_2.
+\]
+
+对应的参数集合分别为
+
+
+\[
+L_{\pi_1},\qquad L_{\pi_2}.
+\]
+
+只要其中一条路径成立，目标就可以得到证明。
+
+
+因此目标的可行参数集合为
+
+
+\[
+L_{\pi_1}\cup L_{\pi_2}.
+\]
+
+对所有可能的证明路径，有
+
+
+\[
+\boxed{
+\mathcal A_G=
+\bigcup_{\pi:s\leadsto t}
+\bigcap_{e\in\pi}L_e.
+}
+\]
+
+其中 \(s,t\) 分别表示目标等角关系的两个端点。
+
+
+这是整个项目最核心的数学公式之一。
+
+
+它把辅助点构造问题归结为两种基本运算：
+
+
+\begin{itemize}
+\item 同一条证明路径中的条件取交；
+\item 不同证明路径所代表的选择取并。
+\end{itemize}
+
+\par\medskip\hrule\medskip
+
+\section*{6. 符号可达性与不动点传播}
+\addcontentsline{toc}{section}{6. 符号可达性与不动点传播}
+
+\subsection*{6.1 从路径枚举到集合传播}
+
+直接计算
+
+
+\[
+\bigcup_{\pi:s\leadsto t}
+\bigcap_{e\in\pi}L_e
+\]
+
+似乎需要事先枚举所有可能的证明路径。
+
+
+然而，路径数量可能随顶点数迅速增长，而且证明图中还可能出现环。
+
+
+可以利用集合运算的分配律，在图上递推计算可达参数集合，避免显式列出每一条完整路径。
+
+
+\subsection*{6.2 单源符号可达性}
+
+固定起始顶点 \(s\)。
+
+
+对于任意顶点 \(q\)，定义
+
+
+\[
+X_q^{(m)}
+=
+\{\lambda\in\Omega:
+\text{使用至多 }m\text{ 步可以从 }s\text{ 到达 }q\}.
+\]
+
+初始化为
+
+
+\[
+X_s^{(0)}=\Omega,
+\]
+
+\[
+X_q^{(0)}=\varnothing,
+\qquad q\ne s.
+\]
+
+设从顶点 \(p\) 到顶点 \(q\) 的边标签为 \(L_{pq}\)。
+
+
+如果参数 \(\lambda\) 已经使 \(p\) 可达，并且能够使边 \(p\to q\) 成立，那么 \(\lambda\) 也应当使 \(q\) 可达。
+
+
+因此得到递推公式
+
+
+\[
+\boxed{
+X_q^{(m+1)}
+=
+X_q^{(m)}
+\cup
+\bigcup_{p\to q}
+\left(
+X_p^{(m)}\cap L_{pq}
+\right).
+}
+\]
+
+不断进行上述更新，直至所有集合不再变化。
+
+
+最终目标集合为
+
+
+\[
+\mathcal A_G=X_t^{(\infty)}.
+\]
+
+\subsection*{6.3 符号传播的正确性}
+
+\textbf{定理 1　单源符号可达性定理}
+
+
+设证明图有限，所有边的参数标签均被精确表示。对于任意顶点 \(q\)、任意参数 \(\lambda\in\Omega\)，有
+
+
+\[
+\lambda\in X_q^{(m)}
+\]
+
+当且仅当在参数 \(\lambda\) 对应的证明图中，存在一条从 \(s\) 到 \(q\)、长度不超过 \(m\) 的合法路径。
+
+
+\textbf{证明。}
+
+
+对 \(m\) 进行数学归纳。
+
+
+当 \(m=0\) 时，只有起始顶点能够通过零步到达，因此结论由初始化条件直接成立。
+
+
+假设结论对于 \(m\) 成立。
+
+
+根据递推公式，
+
+
+\[
+\lambda\in X_q^{(m+1)}
+\]
+
+意味着以下两种情况至少有一种成立。
+
+
+第一种情况为
+
+
+\[
+\lambda\in X_q^{(m)}.
+\]
+
+根据归纳假设，已经存在一条长度不超过 \(m\) 的路径。
+
+
+第二种情况为存在顶点 \(p\)，满足
+
+
+\[
+\lambda\in X_p^{(m)}
+\quad\text{且}\quad
+\lambda\in L_{pq}.
+\]
+
+根据归纳假设，存在一条长度不超过 \(m\) 的路径到达 \(p\)。再连接合法边 \(p\to q\)，就得到一条长度不超过 \(m+1\) 的路径。
+
+
+反过来，任意一条长度不超过 \(m+1\) 的路径，都可以按照是否需要最后一条边归入上述两种情况。
+
+
+因此结论成立。证毕。
+
+
+\textbf{推论。}
+
+
+若证明图共有 \(N\) 个顶点，则至多经过 \(N-1\) 轮同步传播，就可以得到全部可达参数集合。
+
+
+这是因为固定任意参数后，有限图中的可达路径可以删除重复经过顶点所形成的环，从而得到一条长度至多为 \(N-1\) 的简单路径。
+
+
+这个结论并不要求参数集合有限。
+
+
+即使参数可以取任意实数，传播过程仍然具有由证明图顶点数量决定的有限轮数上界。
+
+
+\subsection*{6.4 全点对符号传播}
+
+也可以采用类似 Floyd–Warshall 算法的形式，计算任意两个顶点之间的可达参数集合。
+
+
+令 \(X_{ij}\) 表示能够使顶点 \(i,j\) 连通的参数集合。
+
+
+初始化时，对于直接存在的边，取
+
+
+\[
+X_{ij}=L_{ij}.
+\]
+
+对于没有直接边的顶点对，取
+
+
+\[
+X_{ij}=\varnothing.
+\]
+
+同时令
+
+
+\[
+X_{ii}=\Omega.
+\]
+
+依次允许新的顶点 \(k\) 作为中间顶点，执行
+
+
+\[
+\boxed{
+X_{ij}\leftarrow
+X_{ij}\cup(X_{ik}\cap X_{kj}).
+}
+\]
+
+该公式同时考虑原有证明与经过顶点 \(k\) 的新证明。
+
+
+单源传播适合只关心一个目标起点的情形，全点对传播则可以同时获得大量中间几何关系的可行参数集合。
+
+
+\subsection*{6.5 推广到一般 Horn 规则}
+
+几何推理规则不一定都具有路径传递的形式。
+
+
+例如，一条规则可能要求同时满足多个前提
+
+
+\[
+p_1\land p_2\land\cdots\land p_r
+\longrightarrow q.
+\]
+
+这种具有若干正前提和一个结论的规则可以表示为正 Horn 规则。
+
+
+对于一条规则
+
+
+\[
+e:S_e\longrightarrow q,
+\]
+
+令 \(M_e\) 表示该规则适用的参数集合，\(S_e\) 表示前提集合。
+
+
+则符号传播公式可以推广为
+
+
+\[
+\boxed{
+X_q^{(m+1)}
+=
+X_q^{(m)}
+\cup
+\bigcup_{e:S_e\to q}
+\left(
+M_e\cap
+\bigcap_{p\in S_e}X_p^{(m)}
+\right).
+}
+\]
+
+其中：
+
+
+\begin{itemize}
+\item 前提之间取交，要求同时成立；
+\item 不同规则之间取并，允许采用不同证明方式；
+\item 与 \(M_e\) 取交，保证规则的适用条件成立。
+\end{itemize}
+
+从初始事实出发不断应用上述更新，得到最小不动点。
+
+
+对于有限实例化的正 Horn 规则系统，可以通过与定理 1 相同的逐参数归纳方法证明其正确性。
+
+
+本项目使用单源符号可达性与 Horn 闭包进行相互核对。这两种计算方式具有相同的逐参数逻辑语义。
+
+
+\par\medskip\hrule\medskip
+
+\section*{7. 参数集合的代数表示}
+\addcontentsline{toc}{section}{7. 参数集合的代数表示}
+
+\subsection*{7.1 一元参数的精确实根集合}
+
+当辅助点只有一个未知参数 \(t\) 时，局部几何条件可以转化为一元多项式方程组
+
+
+\[
+f_1(t)=0,\ldots,f_r(t)=0.
+\]
+
+若某个非零多项式参与约束，其实根集合是有限集。
+
+
+如果所有方程均为恒等式，则可能允许整个参数域，再排除导致构造退化的参数值。
+
+
+因此，一元参数标签通常可以表示为：
+
+
+\begin{itemize}
+\item 空集；
+\item 有限个精确实根；
+\item 全部合法参数；
+\item 排除特定退化值的参数集合。
+\end{itemize}
+
+例如
+
+
+\[
+f(t)=(t-1)(t-2),
+\]
+
+\[
+g(t)=(t-2)(t-3).
+\]
+
+对应的零点集合为
+
+
+\[
+V(f)=\{1,2\},
+\]
+
+\[
+V(g)=\{2,3\}.
+\]
+
+于是
+
+
+\[
+V(f)\cap V(g)=\{2\},
+\]
+
+\[
+V(f)\cup V(g)=\{1,2,3\}.
+\]
+
+在一元多项式环中，还可以利用
+
+
+\[
+V(f)\cap V(g)=V(\gcd(f,g)),
+\]
+
+\[
+V(f)\cup V(g)=V(\operatorname{lcm}(f,g)).
+\]
+
+对于实根计算，需要同时考虑不可约因子的实根情况。
+
+
+项目采用精确的代数表示保存一元标签，避免使用浮点数近似判断两个根是否相同。
+
+
+\subsection*{7.2 多项式理想}
+
+对于多个未知参数，设参数环为
+
+
+\[
+A=\mathbb Q[\lambda_1,\ldots,\lambda_N].
+\]
+
+给定多项式
+
+
+\[
+f_1,\ldots,f_r\in A,
+\]
+
+它们生成的理想定义为
+
+
+\[
+I=\langle f_1,\ldots,f_r\rangle
+=
+\left\{
+\sum_{j=1}^r a_jf_j:
+a_j\in A
+\right\}.
+\]
+
+直观地说，理想收集了由原方程通过多项式线性组合得到的所有方程。
+
+
+定义其零点集合
+
+
+\[
+V(I)=
+\{\lambda:
+f(\lambda)=0,\ \forall f\in I\}.
+\]
+
+因为生成元全部为零时，它们的任意多项式线性组合也为零，所以
+
+
+\[
+V(I)=
+\{\lambda:
+f_1(\lambda)=\cdots=f_r(\lambda)=0\}.
+\]
+
+需要区分参数的取值域。
+
+
+本项目中的多项式系数定义在有理数域 \(\mathbb Q\) 上，而几何参数通常取实数。代数计算过程中也会考察复数域上的零点和维数。
+
+
+必要时分别记为
+
+
+\[
+V_{\mathbb Q}(I),\qquad
+V_{\mathbb R}(I),\qquad
+V_{\mathbb C}(I).
+\]
+
+\subsection*{7.3 沿路径取交对应理想求和}
+
+设两个局部证明条件分别由理想
+
+
+\[
+I=\langle f_1,\ldots,f_r\rangle,
+\]
+
+\[
+J=\langle g_1,\ldots,g_s\rangle
+\]
+
+表示。
+
+
+定义理想和
+
+
+\[
+I+J=
+\langle
+f_1,\ldots,f_r,g_1,\ldots,g_s
+\rangle.
+\]
+
+显然有
+
+
+\[
+\boxed{
+V(I+J)=V(I)\cap V(J).
+}
+\]
+
+因此，如果一条证明路径上的边分别对应理想
+
+
+\[
+I_1,\ldots,I_m,
+\]
+
+并且暂时只考虑等式条件，那么整条路径对应的理想为
+
+
+\[
+\boxed{
+I_\pi=I_1+\cdots+I_m.
+}
+\]
+
+相应的参数集合为
+
+
+\[
+V(I_\pi)=\bigcap_{j=1}^m V(I_j).
+\]
+
+例如，两条证明边分别要求
+
+
+\[
+2u-1=0,
+\]
+
+\[
+u+v-1=0.
+\]
+
+于是
+
+
+\[
+I_\pi=
+\langle 2u-1,u+v-1\rangle.
+\]
+
+解得
+
+
+\[
+u=v=\frac12.
+\]
+
+两条局部推理共同确定了辅助点参数。
+
+
+\subsection*{7.4 不同路径取并对应理想求交}
+
+对于两个理想 \(I,J\)，有
+
+
+\[
+\boxed{
+V(I\cap J)=V(I)\cup V(J).
+}
+\]
+
+这一公式可以直接证明。
+
+
+如果某个点属于 \(V(I)\) 或 \(V(J)\)，则它必然使 \(I\cap J\) 中的所有多项式为零。
+
+
+反过来，假设某个点 \(\lambda\) 同时不属于 \(V(I)\) 和 \(V(J)\)。
+
+
+那么存在
+
+
+\[
+f\in I,\qquad g\in J,
+\]
+
+满足
+
+
+\[
+f(\lambda)\ne0,\qquad
+g(\lambda)\ne0.
+\]
+
+由于
+
+
+\[
+fg\in I\cap J,
+\]
+
+且
+
+
+\[
+f(\lambda)g(\lambda)\ne0,
+\]
+
+所以
+
+
+\[
+\lambda\notin V(I\cap J).
+\]
+
+因此结论成立。
+
+
+由此可以得到以下对应关系。
+
+
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.200\linewidth}>{\raggedright\arraybackslash}p{0.270\linewidth}>{\raggedright\arraybackslash}p{0.470\linewidth}@{}}
+\toprule
+逻辑含义 & 参数集合运算 & 闭代数集对应的理想运算 \\
+\midrule
+\endfirsthead
+\toprule
+逻辑含义 & 参数集合运算 & 闭代数集对应的理想运算 \\
+\midrule
+\endhead
+\midrule
+\endfoot
+\bottomrule
+\endlastfoot
+两个条件同时成立 & 交集 & 理想和 \\
+\addlinespace
+两种证明任选一种 & 并集 & 理想交 \\
+\addlinespace
+无附加约束 & 整个参数空间 & 零理想 \(\langle0\rangle\) \\
+\addlinespace
+条件矛盾 & 空集 & 单位理想 \(\langle1\rangle\) \\
+\addlinespace
+\end{longtable}
+
+需要注意，在实数域上，某些非单位理想也可能没有实零点。
+
+
+\subsection*{7.5 理想形式的符号传播}
+
+对纯等式条件，将集合传播公式
+
+
+\[
+X_{ij}\leftarrow
+X_{ij}\cup(X_{ik}\cap X_{kj})
+\]
+
+转换成理想运算，得到
+
+
+\[
+\boxed{
+I_{ij}\leftarrow
+I_{ij}\cap(I_{ik}+I_{kj}).
+}
+\]
+
+这条公式将图上的证明传递与多项式理想运算直接联系起来。
+
+
+类似地，对于一般 Horn 规则，若命题 \(q\) 的参数集合由 \(I_q\) 表示，规则适用条件由 \(J_e\) 表示，则相应的理想更新为
+
+
+\[
+\boxed{
+I_q^{(m+1)}
+=
+I_q^{(m)}
+\cap
+\bigcap_{e:S_e\to q}
+\left(
+J_e+\sum_{p\in S_e}I_p^{(m)}
+\right).
+}
+\]
+
+在实际几何问题中，还需要处理不等于零的条件，因此多元标签会进一步推广为可构造集。
+
+
+\par\medskip\hrule\medskip
+
+\section*{8. Gröbner 基、消元与非退化条件}
+\addcontentsline{toc}{section}{8. Gröbner 基、消元与非退化条件}
+
+\subsection*{8.1 Gröbner 基的作用}
+
+对于多元多项式理想
+
+
+\[
+I=\langle f_1,\ldots,f_r\rangle,
+\]
+
+同一个理想可以具有许多不同的生成元表示。
+
+
+某些表示便于理解几何来源，另一些表示更加适合进行消元、成员判定和求解。
+
+
+给定单项式序后，Gröbner 基为理想提供一种具有良好计算性质的生成元集合。
+
+
+例如
+
+
+\[
+I=\langle 2u-1,u+v-1\rangle.
+\]
+
+经过 Gröbner 基计算，可以得到
+
+
+\[
+G=
+\left\{
+u-\frac12,\,
+v-\frac12
+\right\}.
+\]
+
+由此可以直接读出参数解。
+
+
+若计算得到
+
+
+\[
+G=\{1\},
+\]
+
+则
+
+
+\[
+1\in I.
+\]
+
+这意味着原条件相互矛盾，在复数域上也不存在共同零点。
+
+
+因此，单位理想可以作为严格的不可实现性依据。
+
+
+\subsection*{8.2 使用消元计算理想交}
+
+理想和可以通过合并生成元直接构造，而理想交通常需要借助消元。
+
+
+设
+
+
+\[
+I,J\subseteq K[\lambda_1,\ldots,\lambda_N].
+\]
+
+引入新变量 \(z\)，构造
+
+
+\[
+L=zI+(1-z)J.
+\]
+
+则有
+
+
+\[
+\boxed{
+I\cap J=
+L\cap K[\lambda_1,\ldots,\lambda_N].
+}
+\]
+
+因此，只需在扩张环中计算适当消元序下的 Gröbner 基，再保留不含 \(z\) 的部分，就可以得到理想交的生成元。
+
+
+这一方法使不同证明路径的参数条件可以通过精确的多项式运算合并。
+
+
+\subsection*{8.3 为什么必须处理非退化条件}
+
+几何关系的多项式表达往往包含退化解。
+
+
+例如要证明
+
+
+\[
+s\perp t,
+\]
+
+相应的代数条件为
+
+
+\[
+\operatorname{Re}(s\overline t)=0.
+\]
+
+如果
+
+
+\[
+s=0,
+\]
+
+该多项式也会自动等于零，但此时原来的线段没有方向，垂直关系失去几何意义。
+
+
+类似地，求解器可能得到以下形式上满足多项式方程、却无法构成合法几何证明的结果：
+
+
+\begin{itemize}
+\item 辅助点与已有点重合；
+\item 两个辅助点相互重合；
+\item 用于定义有向角的线段长度为零；
+\item 共圆目标退化为共线构型；
+\item 推导过程中使用的分母为零。
+\end{itemize}
+
+所以代数方程的解集还需要与几何合法参数域相交。
+
+
+\subsection*{8.4 可构造集}
+
+定义
+
+
+\[
+D(h)=\{\lambda:h(\lambda)\ne0\}.
+\]
+
+将同时含有等式和非零条件的参数集合表示为
+
+
+\[
+\boxed{
+V(I)\cap D(h).
+}
+\]
+
+例如
+
+
+\[
+\begin{cases}
+uv=0,\\
+u\ne0
+\end{cases}
+\]
+
+对应
+
+
+\[
+V(\langle uv\rangle)\cap D(u).
+\]
+
+多个非零条件
+
+
+\[
+h_1\ne0,\ldots,h_m\ne0
+\]
+
+可以合并成
+
+
+\[
+h_1\cdots h_m\ne0.
+\]
+
+本项目中的多元参数标签采用有限个此类集合的并：
+
+
+\[
+\boxed{
+X=
+\bigcup_{\alpha=1}^{r}
+\left(
+V(I_\alpha)\cap D(h_\alpha)
+\right).
+}
+\]
+
+这种表示能够保留不同构造分支各自的非退化条件。
+
+
+对于两个分支，有
+
+
+\[
+\begin{aligned}
+&(V(I)\cap D(f))
+\cap
+(V(J)\cap D(g))\\
+&\qquad=
+V(I+J)\cap D(fg).
+\end{aligned}
+\]
+
+对于并运算，在非零条件相同的情况下，有
+
+
+\[
+\begin{aligned}
+&(V(I)\cap D(h))
+\cup
+(V(J)\cap D(h))\\
+&\qquad=
+V(I\cap J)\cap D(h).
+\end{aligned}
+\]
+
+若非零条件不同，则可以保留多个独立分支。
+
+
+\subsection*{8.5 饱和理想}
+
+设
+
+
+\[
+I\subseteq K[\lambda].
+\]
+
+定义 \(I\) 关于 \(h\) 的饱和理想为
+
+
+\[
+I:h^\infty
+=
+\{f:\exists m\geq0,\ h^mf\in I\}.
+\]
+
+饱和能够剔除完全包含在退化集合 \(V(h)\) 中的代数组分。
+
+
+可以利用辅助变量 \(z\) 计算
+
+
+\[
+\boxed{
+I:h^\infty
+=
+\left(
+I+\langle1-zh\rangle
+\right)\cap K[\lambda].
+}
+\]
+
+例如
+
+
+\[
+I=\langle uv\rangle.
+\]
+
+要求
+
+
+\[
+u\ne0.
+\]
+
+那么
+
+
+\[
+I:u^\infty=\langle v\rangle.
+\]
+
+原来方程
+
+
+\[
+uv=0
+\]
+
+所包含的整个分支 \(u=0\) 被剔除。
+
+
+但是
+
+
+\[
+V(\langle v\rangle)
+\]
+
+仍然包含原点 \((0,0)\)。
+
+
+因此，正确的参数集合应当保留为
+
+
+\[
+V(\langle v\rangle)\cap D(u).
+\]
+
+一般地，
+
+
+\[
+\boxed{
+V(I)\cap D(h)
+=
+V(I:h^\infty)\cap D(h).
+}
+\]
+
+饱和之后仍需保留相应的非零条件，才能避免消元或取闭包时重新引入边界上的退化点。
+
+
+\par\medskip\hrule\medskip
+
+\section*{9. 参数方程组的求解}
+\addcontentsline{toc}{section}{9. 参数方程组的求解}
+
+\subsection*{9.1 零维理想}
+
+对于一个非空的零维代数簇，其在代数闭域上的零点数量有限。
+
+
+例如
+
+
+\[
+I=\langle u^2-1,v-u\rangle.
+\]
+
+其解为
+
+
+\[
+(u,v)=(1,1),\qquad(-1,-1).
+\]
+
+对于零维分支，可以利用 Gröbner 基、消元、一元多项式因式分解等方法求解参数。
+
+
+本项目的多元后端能够从适用的零维分支中抽取有理解，并进一步进行几何合法性检查和证明重放。
+
+
+零维分支也可能包含非有理解。
+
+
+例如
+
+
+\[
+I=\langle u^2-2,v-u\rangle
+\]
+
+具有两个实代数解
+
+
+\[
+(\sqrt2,\sqrt2),
+\qquad
+(-\sqrt2,-\sqrt2),
+\]
+
+但不存在有理解。
+
+
+因此，未找到有理解与不存在实数辅助构造是两个不同的结论。
+
+
+\subsection*{9.2 正维理想}
+
+考虑
+
+
+\[
+I=\langle v+1\rangle
+\subseteq\mathbb Q[u,v].
+\]
+
+相应的解集为
+
+
+\[
+v=-1,
+\]
+
+变量 \(u\) 可以自由变化。
+
+
+这表示当前代数条件允许一族构造参数。
+
+
+若其中存在满足非退化条件的实参数或有理参数，并且相应证明通过独立核验，就可以得到合法的辅助点构造。
+
+
+但是，正维本身不能保证存在实数解。
+
+
+例如
+
+
+\[
+I=\langle u^2+v^2+1\rangle.
+\]
+
+这个理想在复数域上定义一维代数簇，但没有实数解。
+
+
+即使正维实解集非空，也不必然存在有理点。
+
+
+所以必须区分以下几个问题：
+
+
+\begin{enumerate}
+\item 理想是否为单位理想；
+\item 复代数簇是否非空；
+\item 是否存在实数参数；
+\item 是否存在有理参数；
+\item 参数是否满足几何非退化条件；
+\item 是否能够提取并核验合法的证明证书。
+\end{enumerate}
+
+这些问题之间具有不同的数学难度。
+
+
+\subsection*{9.3 混合维分支}
+
+实际参数方程组可能同时包含正维部分和零维部分。
+
+
+例如
+
+
+\[
+I=\langle u(u-1),uv\rangle.
+\]
+
+由
+
+
+\[
+u(u-1)=0
+\]
+
+得到两个分支。
+
+
+当 \(u=0\) 时，第二个方程恒成立，因此得到
+
+
+\[
+u=0,\qquad v\text{ 自由}.
+\]
+
+当 \(u=1\) 时，第二个方程给出
+
+
+\[
+v=0.
+\]
+
+于是整个解集为
+
+
+\[
+V(I)
+=
+V(\langle u\rangle)
+\cup
+V(\langle u-1,v\rangle).
+\]
+
+第一部分是一维直线，第二部分是孤立点
+
+
+\[
+(1,0).
+\]
+
+如果只根据整体维数判断，就可能遗漏容易求出的零维部分。
+
+
+为此，多元后端利用精确的有理因式分解进行分支处理。
+
+
+当某个理想中的多项式满足
+
+
+\[
+f=f_1f_2\cdots f_m,
+\]
+
+则
+
+
+\[
+\boxed{
+V(I)=
+\bigcup_{j=1}^{m}
+V(I+\langle f_j\rangle),
+\qquad f\in I.
+}
+\]
+
+对各个分支进一步约化，可以在部分混合维问题中提取零维子问题，并求出具体参数。
+
+
+这种方法不保证完成任意多项式理想的全部不可约分解。
+
+
+对于尚未解决的正维分支，项目保留为 \texttt{unresolved\_branches}，明确记录当前符号计算仍然留下的待处理部分。
+
+
+\par\medskip\hrule\medskip
+
+\section*{10. 独立证明证书与精确重放}
+\addcontentsline{toc}{section}{10. 独立证明证书与精确重放}
+
+\subsection*{10.1 为什么求得参数之后仍然需要验证}
+
+符号传播完成后，求解器可以得到一个或多个参数候选。
+
+
+然而，从参数方程组中得到一个解，只说明该解满足已经建立的代数约束。
+
+
+为了确认它真正构成几何证明，还需要检查从几何关系到代数约束的转换、参数解集的处理以及证明路径的恢复是否正确。
+
+
+因此，本项目采用独立的证明证书重放机制。
+
+
+\subsection*{10.2 一份证明证书包含什么}
+
+设一份证明证书为
+
+
+\[
+\mathcal C=
+(\mathcal D,\lambda,\pi,\mathcal S).
+\]
+
+其中：
+
+
+\begin{itemize}
+\item \(\mathcal D\) 是辅助点定义序列；
+\item \(\lambda\) 是已经确定的构造参数；
+\item \(\pi\) 是从起始目标到终止目标的证明路径；
+\item \(\mathcal S=(S_1,\ldots,S_m)\) 是各条证明边的局部支撑。
+\end{itemize}
+
+例如，某条证明路径可以表示为
+
+
+\[
+q_0\xrightarrow{S_1}
+q_1\xrightarrow{S_2}
+q_2\xrightarrow{S_3}
+q_3.
+\]
+
+证书需要明确指出每个中间角由哪些线段组成，以及每一步调用了哪些点定义。
+
+
+有了这些信息，独立验证器就可以脱离求解器内部的理想传播过程，重新检查整个证明。
+
+
+\subsection*{10.3 稀疏整数坐标多项式重放}
+
+对于有理参数，可以通过清除分母，将坐标关系转换成整数系数多项式。
+
+
+一个多项式
+
+
+\[
+p(x)=\sum_\alpha c_\alpha x^\alpha
+\]
+
+可以采用稀疏形式保存，只记录非零系数及其对应的单项式。
+
+
+例如
+
+
+\[
+p(x,y,z)=3x^2y-5xz+7
+\]
+
+可以表示为
+
+
+\[
+\left\{
+\begin{aligned}
+(2,1,0)&\longmapsto3,\\
+(1,0,1)&\longmapsto-5,\\
+(0,0,0)&\longmapsto7.
+\end{aligned}
+\right.
+\]
+
+通过精确的整数加法和乘法，可以重新展开局部证明所对应的几何多项式。
+
+
+如果所有单项式系数均为零，那么相应的多项式恒等式成立。
+
+
+该方法避免了浮点误差，也使最终结论能够通过不同于参数传播器的计算过程得到检查。
+
+
+\subsection*{10.4 独立核验的内容}
+
+一份被接受的证明证书需要通过以下检查。
+
+
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.280\linewidth}>{\raggedright\arraybackslash}p{0.660\linewidth}@{}}
+\toprule
+检查项 & 数学含义 \\
+\midrule
+\endfirsthead
+\toprule
+检查项 & 数学含义 \\
+\midrule
+\endhead
+\midrule
+\endfoot
+\bottomrule
+\endlastfoot
+构造定义 & 各辅助点按合法顺序定义 \\
+\addlinespace
+参数合法性 & 参数满足相应的代数条件和非零条件 \\
+\addlinespace
+目标恒等式 & 原始几何结论在给定构造下成立 \\
+\addlinespace
+路径端点 & 证明路径确实连接原目标的两个端点 \\
+\addlinespace
+局部证明 & 每条边对应的多项式恒等式成立 \\
+\addlinespace
+局部支撑 & 每一步只使用证书中明确列出的定义 \\
+\addlinespace
+定义预算 & 每个支撑满足 \(|S_j|\leq k\) \\
+\addlinespace
+非退化条件 & 排除点重合、零线段及相关退化构型 \\
+\addlinespace
+\end{longtable}
+
+尤其需要强调局部支撑的检查。
+
+
+如果验证器在每条边中都使用全部几何定义，那么即使目标整体成立，也无法确认该证明符合受限推理规则。
+
+
+局部重放必须保留未调用定义对应的自由度，才能核验每一步的实际证明能力。
+
+
+\subsection*{10.5 使用辅助点与辅助点必要性}
+
+假设重放得到的证明路径经过了一个新辅助点 \(P\)。
+
+
+这说明当前证明使用了 \(P\)，可以记录为 \texttt{through\_new}。
+
+
+但它不能直接推出
+
+
+\[
+H\nvdash_R G.
+\]
+
+原有几何对象之间可能还存在另一条不使用 \(P\) 的证明路径。
+
+
+因此，需要区分三个层次。
+
+
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.280\linewidth}>{\raggedright\arraybackslash}p{0.660\linewidth}@{}}
+\toprule
+性质 & 含义 \\
+\midrule
+\endfirsthead
+\toprule
+性质 & 含义 \\
+\midrule
+\endhead
+\midrule
+\endfoot
+\bottomrule
+\endlastfoot
+辅助点被使用 & 当前证书中的某些步骤经过该点 \\
+\addlinespace
+辅助点对当前证明必要 & 删除该点或相关定义后，原证明不能通过重放 \\
+\addlinespace
+辅助点对可证性必要 & 在指定规则和构造范围内，删除该点后不存在其他合法证明 \\
+\addlinespace
+\end{longtable}
+
+如果后续辅助点依赖于 \(P\)，删除 \(P\) 时还需要处理依赖它的构造后缀，保证剩余定义序列合法。
+
+
+对最后一种必要性结论，需要在删除相关构造后重新检查受限系统的可达性。
+
+
+独立重放和必要性审计解决的是不同的问题。
+
+
+\par\medskip\hrule\medskip
+
+\section*{11. 代表性例子：从证明条件反求辅助点}
+\addcontentsline{toc}{section}{11. 代表性例子：从证明条件反求辅助点}
+
+本节以实验题 \texttt{p4} 为例，说明一般参数化如何进一步减少预先指定的构造信息。
+
+
+\subsection*{11.1 从固定锚点推广到未知锚点}
+
+考虑一个垂直目标，原始构型中已有八个几何点
+
+
+\[
+X_1,\ldots,X_8.
+\]
+
+如果采用固定直线模板，需要预先选择两个锚点 \(X_i,X_j\)，再设
+
+
+\[
+P=X_i+t(X_j-X_i).
+\]
+
+这样，求解器只需要确定一个参数 \(t\)。
+
+
+然而，事先并不知道哪些点应当作为锚点。
+
+
+能否把锚点的选择也写成一个代数问题？
+
+
+为此，可以直接引入八个未知系数
+
+
+\[
+\lambda_1,\ldots,\lambda_8,
+\]
+
+并将辅助点表示为
+
+
+\[
+\boxed{
+P=\sum_{i=1}^{8}\lambda_iX_i.
+}
+\]
+
+\subsection*{11.2 仿射约束}
+
+为了使 \(P\) 的定义与坐标原点的选择相容，要求
+
+
+\[
+\sum_{i=1}^{8}\lambda_i=1.
+\]
+
+这一条件具有直接的几何意义。
+
+
+若所有点同时平移向量 \(a\)，那么
+
+
+\[
+\begin{aligned}
+P'
+&=\sum_{i=1}^{8}\lambda_i(X_i+a)\\
+&=\sum_{i=1}^{8}\lambda_iX_i
++\left(\sum_{i=1}^{8}\lambda_i\right)a\\
+&=P+a.
+\end{aligned}
+\]
+
+因此，所得构造是仿射组合。
+
+
+\subsection*{11.3 用多项式表达稀疏性}
+
+如果允许全部八个系数同时非零，那么辅助点定义可能依赖过多旧点。
+
+
+为使构造保持简单，要求
+
+
+\[
+\|\lambda\|_0\leq2,
+\]
+
+其中
+
+
+\[
+\|\lambda\|_0
+=
+\#\{i:\lambda_i\ne0\}
+\]
+
+表示非零系数数量。
+
+
+这一条件可以完全代数化。
+
+
+\textbf{命题 2　稀疏约束的多项式表示}
+
+
+对于域上的向量
+
+
+\[
+\lambda=(\lambda_1,\ldots,\lambda_n),
+\]
+
+有
+
+
+\[
+\|\lambda\|_0\leq2
+\]
+
+当且仅当
+
+
+\[
+\lambda_i\lambda_j\lambda_k=0,
+\qquad
+1\leq i<j<k\leq n.
+\]
+
+\textbf{证明。}
+
+
+如果至多有两个非零系数，那么任意三个不同系数中至少有一个为零，故所有三重乘积均为零。
+
+
+反过来，若存在三个非零系数
+
+
+\[
+\lambda_i,\lambda_j,\lambda_k,
+\]
+
+则
+
+
+\[
+\lambda_i\lambda_j\lambda_k\ne0,
+\]
+
+与约束矛盾。证毕。
+
+
+由此建立构造理想
+
+
+\[
+\boxed{
+C=
+\left\langle
+\sum_{i=1}^{8}\lambda_i-1,\
+\lambda_i\lambda_j\lambda_k
+\quad(i<j<k)
+\right\rangle.
+}
+\]
+
+这个理想统一描述了所有至多依赖两个旧点的仿射组合。
+
+
+对于八个未知系数，共有
+
+
+\[
+\binom83=56
+\]
+
+个三重乘积约束以及一个仿射约束。
+
+
+这些多项式同时编码了不同的锚点选择。
+
+
+\subsection*{11.4 从非零系数恢复锚点}
+
+若某个合法解只有两个非零系数
+
+
+\[
+\lambda_i,\lambda_j,
+\]
+
+则由仿射约束得到
+
+
+\[
+\lambda_i+\lambda_j=1.
+\]
+
+令
+
+
+\[
+t=\lambda_j,
+\]
+
+便有
+
+
+\[
+\begin{aligned}
+P
+&=(1-t)X_i+tX_j\\
+&=X_i+t(X_j-X_i).
+\end{aligned}
+\]
+
+因此：
+
+
+\begin{itemize}
+\item 非零系数所在的位置决定锚点；
+\item 系数的具体数值决定分点比例。
+\end{itemize}
+
+若只有一个非零系数，则该系数必须等于一，辅助点会与某个已有点重合，需要通过非退化条件排除。
+
+
+\subsection*{11.5 将构造理想与证明条件结合}
+
+建立一般参数化之后，几何证明图中的局部关系会产生关于
+
+
+\[
+\lambda_1,\ldots,\lambda_8
+\]
+
+的代数条件。
+
+
+设某一步的理想为 \(I_e\)，那么在稀疏仿射构造限制下，相应的条件由
+
+
+\[
+C+I_e
+\]
+
+给出，并附加必要的非退化约束。
+
+
+对于一条证明路径 \(\pi\)，要求同一组系数同时满足全部步骤，因此对应
+
+
+\[
+I_\pi=C+\sum_{e\in\pi}I_e.
+\]
+
+不同路径的解集通过并运算组合。
+
+
+从最终参数解中，就能够同时读取辅助点依赖的旧点以及具体构造系数。
+
+
+整个过程可以概括为
+
+
+\[
+\boxed{
+\begin{aligned}
+&\text{未知仿射辅助点}\\
+&\quad\downarrow\\
+&\text{仿射关系与稀疏约束}\\
+&\quad\downarrow\\
+&\text{局部几何条件的符号传播}\\
+&\quad\downarrow\\
+&\text{构造参数方程组}\\
+&\quad\downarrow\\
+&\text{锚点、构造系数与证明证书}.
+\end{aligned}
+}
+\]
+
+在 \texttt{p4} 的一般参数化实验中，输入没有提供辅助点的锚点、构造系数或证明路径。求解器恢复了两个构造，共有四条证明边通过独立重放。
+
+
+该实验的范围为一道垂直题、一个稀疏仿射辅助点以及零维有理解抽取。它展示了锚点选择可以被纳入符号计算的具体机制。
+
+
+\subsection*{11.6 与全锚点平面模板实验的区别}
+
+在另一项 \texttt{p4} 平面模板实验中，求解器处理了56个有序锚点模板，得到4份证明，共8条证明边通过重放。
+
+
+这些结果可以按照锚点反转归为两个等价类。
+
+
+原因在于平面模板
+
+
+\[
+P=X_i+w(X_j-X_i)
+\]
+
+满足
+
+
+\[
+P=X_j+(1-w)(X_i-X_j).
+\]
+
+交换两个锚点，并相应地将参数变换为
+
+
+\[
+w'=1-w,
+\]
+
+可以得到相同的几何点。
+
+
+因此，参数表示的数量、证明证书的数量与不同几何构造的数量并不总是相等。
+
+
+一般参数化实验中的56个三重乘积约束，与平面全锚点实验中的56个有序锚点模板具有不同含义。前者来自
+
+
+\[
+\binom83=56,
+\]
+
+后者来自
+
+
+\[
+8\times7=56.
+\]
+
+两者恰好具有相同的数量。
+
+
+同时，稀疏实仿射组合与复系数平面模板属于不同的构造语言，不能仅凭结果数量相近就断定它们的全部解集相同。
+
+
+\par\medskip\hrule\medskip
+
+\section*{12. 实验结果应当如何理解}
+\addcontentsline{toc}{section}{12. 实验结果应当如何理解}
+
+\subsection*{12.1 不同实验验证不同的数学问题}
+
+项目中的实验可以按照输入信息和验证目的分为若干类型。
+
+
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.200\linewidth}>{\raggedright\arraybackslash}p{0.270\linewidth}>{\raggedright\arraybackslash}p{0.470\linewidth}@{}}
+\toprule
+实验类型 & 已知信息 & 主要研究问题 \\
+\midrule
+\endfirsthead
+\toprule
+实验类型 & 已知信息 & 主要研究问题 \\
+\midrule
+\endhead
+\midrule
+\endfoot
+\bottomrule
+\endlastfoot
+固定模板实验 & 锚点与构造类型 & 能否符号恢复参数和证明 \\
+\addlinespace
+全锚点实验 & 构造类型及允许的锚点范围 & 能否在模板族中发现有效构造 \\
+\addlinespace
+一般参数化实验 & 构造的代数限制 & 能否同时恢复锚点与系数 \\
+\addlinespace
+独立证书重放 & 已得到的构造及证明路径 & 每一步是否真正满足几何规则 \\
+\addlinespace
+差分审计 & 求解结果和旧参考结果 & 不同实现或表示是否一致 \\
+\addlinespace
+必要性审计 & 已核验的辅助构造 & 删除相关构造后是否仍然可证 \\
+\addlinespace
+\end{longtable}
+
+这些实验的输入条件不同，因此结果需要在各自的范围内解释。
+
+
+\subsection*{12.2 已完成的代表性回归实验}
+
+以下结果展示了符号传播、参数恢复和独立核验机制在若干具体实验中的表现。
+
+
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.280\linewidth}>{\raggedright\arraybackslash}p{0.660\linewidth}@{}}
+\toprule
+实验 & 已完成的验证结果 \\
+\midrule
+\endfirsthead
+\toprule
+实验 & 已完成的验证结果 \\
+\midrule
+\endhead
+\midrule
+\endfoot
+\bottomrule
+\endlastfoot
+单辅助点模板回归 & 180道合成题、11,680个模板中，33题得到解，80份证明共243条边通过独立重放 \\
+\addlinespace
+双辅助点已知模板回归 & 20个去重模板组合中14个有解，14个同参考线程序均得到恢复 \\
+\addlinespace
+统一多目标审计 & 9个案例中8个整份证书精确匹配，共29条证明边通过重放 \\
+\addlinespace
+\texttt{p4} 平面全锚点实验 & 56个模板，4份证明，8条重放边，形成2个锚点反转等价类 \\
+\addlinespace
+\texttt{a4} 全锚点实验 & 72个模板，6份证明，18条重放边 \\
+\addlinespace
+\texttt{p4} 稀疏仿射一般参数化 & 恢复2个构造，4条证明边通过独立重放 \\
+\addlinespace
+\end{longtable}
+
+这些数据属于特定题目、构造语言及回归协议下的实验事实。
+
+
+其中，已知模板恢复检验的是参数与证明的符号计算能力。全锚点实验还包含对锚点组合的处理。一般参数化实验进一步研究如何使用代数约束表达构造结构。
+
+
+整份证书与旧参考精确匹配也是一种比数学有效性更强的比较要求。同一道几何题可能存在不同的合法证明路径或局部支撑，因此证书内容不同并不自动意味着数学证明错误。
+
+
+\subsection*{12.3 统一求解器与早期专用实现}
+
+统一求解器 \texttt{multi} 支持以下任务：
+
+
+\begin{itemize}
+\item 垂直目标；
+\item 一般有向角相等目标；
+\item 共圆目标；
+\item 多个按顺序定义的参数模板。
+\end{itemize}
+
+早期的 \texttt{plane} 专用接口面向垂直问题。
+
+
+这里需要区分 \texttt{plane} 作为一种构造模板的含义，以及它作为早期求解接口名称的含义。
+
+
+不同实现可能采用不同的中间几何语言、局部规则编译方法和验证范围。因此，它们的实验数据应当分别记录，不能直接合并为同一个实现的总体成功率。
+
+
+\par\medskip\hrule\medskip
+
+\section*{13. 算法的可靠性与适用范围}
+\addcontentsline{toc}{section}{13. 算法的可靠性与适用范围}
+
+\subsection*{13.1 可靠性来自哪些环节}
+
+本项目的可靠性可以分为四个层次。
+
+
+\subsubsection*{第一层：几何关系的代数化}
+
+在非退化条件下，等角、垂直和共圆关系可以转换为相应的多项式恒等式。
+
+
+这一层保证几何语义与代数表达之间的对应。
+
+
+\subsubsection*{第二层：局部推理条件}
+
+对于每条证明边，根据允许的定义支撑和局部预算生成参数条件。
+
+
+通过自由坐标的系数比较或等价的精确代数判据，判断局部关系何时恒等成立。
+
+
+这一层保证局部标签与受限推理规则相符。
+
+
+\subsubsection*{第三层：参数集合传播}
+
+沿证明路径取交、沿备选证明取并，保证同一组辅助点参数能够实现完整的推理过程。
+
+
+逐参数的可达性定理给出了这种传播方式的正确性依据。
+
+
+\subsubsection*{第四层：独立证明重放}
+
+对已经提取的构造与证明进行独立的坐标多项式展开，检查每一步推理、定义预算和非退化条件。
+
+
+只有通过相应核验，才能接受为有效的几何证明证书。
+
+
+旧参考结果只在求解完成后的差分审计中读取。数值采样、浮点零判断和预先知道的正确答案均不参与构造的接受或排除。
+
+
+\subsection*{13.2 正确性与完备性的区别}
+
+设求解器输出了一组辅助点和相应的证明证书，并且证书通过了独立重放。
+
+
+这说明在当前几何模型与规则系统下，
+
+
+\[
+H\cup\operatorname{Def}(A)\vdash_R G.
+\]
+
+这是一个关于已获得证明的可靠性结论。
+
+
+更强的问题是，求解器是否能够找出所有可能的辅助点构造。
+
+
+这涉及若干不同层次的完备性。
+
+
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.280\linewidth}>{\raggedright\arraybackslash}p{0.660\linewidth}@{}}
+\toprule
+完备性层次 & 含义 \\
+\midrule
+\endfirsthead
+\toprule
+完备性层次 & 含义 \\
+\midrule
+\endhead
+\midrule
+\endfoot
+\bottomrule
+\endlastfoot
+局部条件完备性 & 是否精确刻画了每条允许证明边的全部参数 \\
+\addlinespace
+路径传播完备性 & 是否覆盖给定证明图中的所有合法路径 \\
+\addlinespace
+参数表示完备性 & 是否完整保留各分支对应的参数集合 \\
+\addlinespace
+参数抽取完备性 & 是否能够从所有非空分支中取得所需类型的参数 \\
+\addlinespace
+构造语言完备性 & 所允许的模板是否覆盖所有值得考虑的辅助点构造 \\
+\addlinespace
+\end{longtable}
+
+有限证明图上的精确集合传播具有明确的数学完备性。
+
+
+但如果参数抽取过程保留了尚未解决的正维分支，或者构造语言没有包含某种有用的作图方式，就不能据此断言已经找到了所有几何辅助点。
+
+
+\subsection*{13.3 不同类型的无解结论}
+
+在实际研究中，应当严格区分下列情况。
+
+
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.280\linewidth}>{\raggedright\arraybackslash}p{0.660\linewidth}@{}}
+\toprule
+计算结果 & 可以得到的结论 \\
+\midrule
+\endfirsthead
+\toprule
+计算结果 & 可以得到的结论 \\
+\midrule
+\endhead
+\midrule
+\endfoot
+\bottomrule
+\endlastfoot
+局部条件产生单位理想 & 当前局部代数条件不存在共同复零点 \\
+\addlinespace
+目标参数集合严格为空 & 在当前精确表示的规则与参数范围内不存在可行构造 \\
+\addlinespace
+零维分支没有有理解 & 该分支在有理参数范围内无解，前提是有理抽取完整 \\
+\addlinespace
+仅存在非实复数解 & 无法直接得到实平面上的合法构造 \\
+\addlinespace
+存在未解决的正维分支 & 当前求解仍不完整 \\
+\addlinespace
+候选未通过独立重放 & 当前候选不能被接受为有效证书 \\
+\addlinespace
+给定模板没有找到解 & 不能自动排除其他构造模板存在解 \\
+\addlinespace
+\end{longtable}
+
+尤其是
+
+
+\[
+V_{\mathbb Q}(I)=\varnothing
+\]
+
+并不能推出
+
+
+\[
+V_{\mathbb R}(I)=\varnothing.
+\]
+
+同样，
+
+
+\[
+V_{\mathbb C}(I)\ne\varnothing
+\]
+
+也不能推出
+
+
+\[
+V_{\mathbb R}(I)\ne\varnothing.
+\]
+
+\subsection*{13.4 符号计算的复杂度}
+
+符号传播避免了对连续参数的逐值枚举，并且能够在有限图上统一处理不同证明路径。
+
+
+这并不意味着所有计算都具有较低的复杂度。
+
+
+主要计算开销包括：
+
+
+\begin{enumerate}
+\item 几何对象及局部证明关系的生成；
+\item 允许的局部定义支撑的处理；
+\item 多项式系数的展开与约化；
+\item Gröbner 基计算；
+\item 多元理想的求交与消元；
+\item 可构造集分支数量的增长；
+\item 高维参数系统的分解与求解。
+\end{enumerate}
+
+例如，当多个辅助点存在顺序依赖时，代入过程可能产生
+
+
+\[
+u_1u_2,\qquad
+u_1u_2u_3,\qquad\ldots
+\]
+
+这样的参数乘积。
+
+
+即使每个单独构造只涉及一个参数，整个联合系统的次数和代数复杂度仍然可能迅速增加。
+
+
+另外，虽然有限图上的可达性传播具有有限轮数上界，每一次更新涉及的理想运算本身可能非常昂贵。
+
+
+因此，图更新次数的上界不能直接解释为整个符号算法的计算时间上界。
+
+
+\subsection*{13.5 几何模型的限制}
+
+本项目研究的是指定几何语言、顺序构造方式和局部定义预算下的辅助点构造问题。
+
+
+目前的理论和实验结论具有以下边界。
+
+
+\begin{itemize}
+\item 几何对象需要能够在当前代数表示中表达。
+\item 辅助点需要满足规定的构造语言及参数依赖方式。
+\item 推理规则需要能够转化为可处理的局部代数条件。
+\item 证明图必须包含相应的中间几何对象。
+\item 正维实解集与有理点的判定可能需要进一步的代数算法。
+\item 退化条件必须根据具体几何语义单独处理。
+\item 一般参数化实验揭示了锚点选择代数化的可能性，目前的实验规模尚不足以建立一般性的构造完备性结论。
+\end{itemize}
+
+这些限制决定了符号传播结果的解释范围。
+
+
+\par\medskip\hrule\medskip
+
+\section*{14. 项目资料与数学论证的关系}
+\addcontentsline{toc}{section}{14. 项目资料与数学论证的关系}
+
+为便于区分原始问题、算法实现、计算结果和人类可读的证明，项目将相关资料分成若干部分。
+
+
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.280\linewidth}>{\raggedright\arraybackslash}p{0.660\linewidth}@{}}
+\toprule
+目录 & 内容 \\
+\midrule
+\endfirsthead
+\toprule
+目录 & 内容 \\
+\midrule
+\endhead
+\midrule
+\endfoot
+\bottomrule
+\endlastfoot
+\texttt{symbolic/} & 符号计算、参数传播、求解与验证算法 \\
+\addlinespace
+\texttt{data/} & 原始几何问题及参考数据 \\
+\addlinespace
+\texttt{results/} & 机器计算结果、证明证书与审计记录 \\
+\addlinespace
+\texttt{readable\_proofs/} & 中文几何题干和证明 \\
+\addlinespace
+\texttt{docs/} & 数学原理与实验研究文档 \\
+\addlinespace
+\end{longtable}
+
+其中，机器证明证书保存了辅助点定义、参数、证明路径和局部支撑等能够精确核验的信息。
+
+
+中文证明渲染器负责将这些信息翻译为便于阅读的几何表达，并核对证书相关内容。
+
+
+一份可读的几何证明应当能够追溯到对应的数学证书。渲染过程本身不能替代局部恒等式验证、非退化检查或辅助点必要性审计。
+
+
+\par\medskip\hrule\medskip
+
+\section*{15. 总结}
+\addcontentsline{toc}{section}{15. 总结}
+
+几何辅助点构造可以从三个相互联系的数学角度理解。
+
+
+\textbf{从几何推理的角度看，辅助点扩充了可以表达的中间对象。}
+
+
+原有点集可能无法形成一条符合规则预算的证明路径。引入适当的辅助点后，新的线段和角能够参与局部推理，使原命题获得新的证明分解。
+
+
+\textbf{从计算代数的角度看，辅助点构造是一类带有结构限制的逆消元问题。}
+
+
+希望引入具有明确几何意义的中间变量，使复杂的全局关系能够分解为低复杂度的局部恒等式。辅助点的定义、参数和非退化条件共同决定哪些扩张具有几何意义。
+
+
+\textbf{从符号计算的角度看，辅助点发现可以转化为参数集合的可达性问题。}
+
+
+对于每条局部证明边 \(e\)，建立其可行参数集合 \(L_e\)。沿证明路径取交，沿备选证明取并，最终得到
+
+
+\[
+\boxed{
+\mathcal A_G=
+\bigcup_{\pi:s\leadsto t}
+\bigcap_{e\in\pi}L_e.
+}
+\]
+
+在纯等式条件下，这些集合运算可以转化为多项式理想运算：
+
+
+\[
+\boxed{
+V(I+J)=V(I)\cap V(J),
+}
+\]
+
+\[
+\boxed{
+V(I\cap J)=V(I)\cup V(J).
+}
+\]
+
+进一步结合非零条件、饱和、消元和独立证明重放，就形成了本项目的基本数学框架。
+
+
+整个过程可以概括为
+
+
+\[
+\boxed{
+\begin{aligned}
+&\text{几何假设与待证结论}\\
+&\quad\downarrow\\
+&\text{未知参数的辅助点构造}\\
+&\quad\downarrow\\
+&\text{局部推理条件的代数化}\\
+&\quad\downarrow\\
+&\text{参数集合的符号传播}\\
+&\quad\downarrow\\
+&\text{目标可行参数集合}\\
+&\quad\downarrow\\
+&\text{辅助点构造与证明路径提取}\\
+&\quad\downarrow\\
+&\text{独立几何证书核验}.
+\end{aligned}
+}
+\]
+
+这一框架所追求的目标，是让辅助点的构造尽可能由几何命题本身、允许的推理规则以及相应的代数约束共同决定。
+
+
+当构造语言和证明规则给定后，我们希望能够通过精确符号运算回答一个具有明确数学意义的问题：
+
+
+\begin{quote}
+\textbf{哪些辅助点能够使原来的几何命题获得一条符合指定规则的证明？}
+\end{quote}
+\end{document}
