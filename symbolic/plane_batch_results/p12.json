@@ -1,0 +1,1968 @@
+{
+ "id": "p12",
+ "kind": "plane",
+ "parameters": [
+  "u",
+  "v"
+ ],
+ "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+ "records": [
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    0,
+    1
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 275,
+   "edges": 9518,
+   "closed": [
+    {
+     "zero": [
+      "v",
+      "u**2 - u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 6.387
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    0,
+    2
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 513,
+   "edges": 15134,
+   "closed": [
+    {
+     "zero": [
+      "2*v**2 + v",
+      "u*v",
+      "u**2 - u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 19.971
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    0,
+    3
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 513,
+   "edges": 18624,
+   "closed": [
+    {
+     "zero": [
+      "v**2 - 2*v",
+      "u*v",
+      "u**3 - u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 22.157
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    0,
+    4
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 345,
+   "edges": 9654,
+   "closed": [
+    {
+     "zero": [
+      "v",
+      "u**2 - u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 11.566
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    0,
+    5
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 513,
+   "edges": 10305,
+   "closed": [
+    {
+     "zero": [
+      "v",
+      "u**2 - u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 26.222
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    0,
+    6
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 513,
+   "edges": 10132,
+   "closed": [
+    {
+     "zero": [
+      "v",
+      "u**2 - u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 27.013
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    0,
+    7
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 513,
+   "edges": 14002,
+   "closed": [
+    {
+     "zero": [
+      "v",
+      "u**3 - u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 25.241
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    0,
+    8
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 345,
+   "edges": 9643,
+   "closed": [
+    {
+     "zero": [
+      "v",
+      "u**2 - u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 13.882
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    1,
+    0
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 275,
+   "edges": 9518,
+   "closed": [
+    {
+     "zero": [
+      "v",
+      "u**2 - u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 6.575
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    1,
+    2
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 323,
+   "edges": 13721,
+   "closed": [
+    {
+     "zero": [
+      "v",
+      "u**3 - u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 9.845
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    1,
+    3
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 203,
+   "edges": 9171,
+   "closed": [
+    {
+     "zero": [
+      "v",
+      "u**2 - u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 10.307
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    1,
+    4
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 323,
+   "edges": 12857,
+   "closed": [
+    {
+     "zero": [
+      "v",
+      "u**3 - u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 11.4
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    1,
+    5
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 205,
+   "edges": 8974,
+   "closed": [
+    {
+     "zero": [
+      "v",
+      "u**2 - u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 13.003
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    1,
+    6
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 195,
+   "edges": 8763,
+   "closed": [
+    {
+     "zero": [
+      "v",
+      "u**2 - u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 13.179
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    1,
+    7
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 211,
+   "edges": 8779,
+   "closed": [
+    {
+     "zero": [
+      "v",
+      "u**2 - u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 12.092
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    1,
+    8
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 207,
+   "edges": 8725,
+   "closed": [
+    {
+     "zero": [
+      "v",
+      "u**2 - u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 12.392
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    2,
+    0
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 513,
+   "edges": 15134,
+   "closed": [
+    {
+     "zero": [
+      "2*v**2 - v",
+      "u*v - v",
+      "u**2 - u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 20.824
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    2,
+    1
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 323,
+   "edges": 13721,
+   "closed": [
+    {
+     "zero": [
+      "v",
+      "u**3 - 3*u**2 + 2*u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 9.925
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    2,
+    3
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 513,
+   "edges": 23295,
+   "closed": [
+    {
+     "zero": [
+      "5*v**3 + 7*v**2 + 2*v",
+      "3*u*v - 4*v**2 - 4*v",
+      "5*u**3 - 15*u**2 + 10*u + 4*v**2 + 4*v"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 24.856
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    2,
+    4
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 323,
+   "edges": 13721,
+   "closed": [
+    {
+     "zero": [
+      "v",
+      "2*u**3 - 3*u**2 + u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 12.27
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    2,
+    5
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 513,
+   "edges": 14645,
+   "closed": [
+    {
+     "zero": [
+      "v**2 - v",
+      "u*v",
+      "u**2 - u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 27.3
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    2,
+    6
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 513,
+   "edges": 14235,
+   "closed": [
+    {
+     "zero": [
+      "v",
+      "2*u**3 - 3*u**2 + u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 28.903
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    2,
+    7
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 513,
+   "edges": 10389,
+   "closed": [
+    {
+     "zero": [
+      "v",
+      "u**2 - u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 29.377
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    2,
+    8
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 253,
+   "edges": 9733,
+   "closed": [
+    {
+     "zero": [
+      "v",
+      "u**2 - u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 10.139
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    3,
+    0
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 513,
+   "edges": 18624,
+   "closed": [
+    {
+     "zero": [
+      "v**2 + 2*v",
+      "u*v - v",
+      "u**3 - 3*u**2 + 2*u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 24.131
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    3,
+    1
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 203,
+   "edges": 9171,
+   "closed": [
+    {
+     "zero": [
+      "v",
+      "u**2 - u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 10.997
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    3,
+    2
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 513,
+   "edges": 23295,
+   "closed": [
+    {
+     "zero": [
+      "5*v**3 - 7*v**2 + 2*v",
+      "3*u*v - 4*v**2 + v",
+      "5*u**3 - 5*u - 4*v**2 + 4*v"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 26.204
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    3,
+    4
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 201,
+   "edges": 9173,
+   "closed": [
+    {
+     "zero": [
+      "v",
+      "u**2 - u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 14.008
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    3,
+    5
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 513,
+   "edges": 14665,
+   "closed": [
+    {
+     "zero": [
+      "2*v**2 + v",
+      "2*u*v - v",
+      "2*u**2 - 2*u - v"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 31.079
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    3,
+    6
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 513,
+   "edges": 13867,
+   "closed": [
+    {
+     "zero": [
+      "v",
+      "u**3 - u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 28.687
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    3,
+    7
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 513,
+   "edges": 13847,
+   "closed": [
+    {
+     "zero": [
+      "v",
+      "2*u**3 - 3*u**2 + u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 27.596
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    3,
+    8
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 199,
+   "edges": 9171,
+   "closed": [
+    {
+     "zero": [
+      "v",
+      "u**2 - u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 15.456
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    4,
+    0
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 345,
+   "edges": 9654,
+   "closed": [
+    {
+     "zero": [
+      "v",
+      "u**2 - u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 12.738
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    4,
+    1
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 323,
+   "edges": 12857,
+   "closed": [
+    {
+     "zero": [
+      "v",
+      "u**3 - 3*u**2 + 2*u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 12.453
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    4,
+    2
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 323,
+   "edges": 13721,
+   "closed": [
+    {
+     "zero": [
+      "v",
+      "2*u**3 - 3*u**2 + u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 13.249
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    4,
+    3
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 201,
+   "edges": 9173,
+   "closed": [
+    {
+     "zero": [
+      "v",
+      "u**2 - u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 14.531
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    4,
+    5
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 205,
+   "edges": 8974,
+   "closed": [
+    {
+     "zero": [
+      "v",
+      "u**2 - u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 16.267
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    4,
+    6
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 195,
+   "edges": 8763,
+   "closed": [
+    {
+     "zero": [
+      "v",
+      "u**2 - u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 14.338
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    4,
+    7
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 199,
+   "edges": 8775,
+   "closed": [
+    {
+     "zero": [
+      "v",
+      "u**2 - u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 15.966
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    4,
+    8
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 345,
+   "edges": 8904,
+   "closed": [
+    {
+     "zero": [
+      "v",
+      "u**2 - u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 16.914
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    5,
+    0
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 513,
+   "edges": 10305,
+   "closed": [
+    {
+     "zero": [
+      "v",
+      "u**2 - u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 29.005
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    5,
+    1
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 205,
+   "edges": 8974,
+   "closed": [
+    {
+     "zero": [
+      "v",
+      "u**2 - u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 14.246
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    5,
+    2
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 513,
+   "edges": 14645,
+   "closed": [
+    {
+     "zero": [
+      "v**2 + v",
+      "u*v - v",
+      "u**2 - u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 28.716
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    5,
+    3
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 513,
+   "edges": 14665,
+   "closed": [
+    {
+     "zero": [
+      "2*v**2 - v",
+      "2*u*v - v",
+      "2*u**2 - 2*u + v"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 31.746
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    5,
+    4
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 205,
+   "edges": 8974,
+   "closed": [
+    {
+     "zero": [
+      "v",
+      "u**2 - u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 17.169
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    5,
+    6
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 513,
+   "edges": 9638,
+   "closed": [
+    {
+     "zero": [
+      "v",
+      "u**2 - u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 38.955
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    5,
+    7
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 513,
+   "edges": 9628,
+   "closed": [
+    {
+     "zero": [
+      "v",
+      "u**2 - u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 37.223
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    5,
+    8
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 199,
+   "edges": 8962,
+   "closed": [
+    {
+     "zero": [
+      "v",
+      "u**2 - u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 17.511
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    6,
+    0
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 513,
+   "edges": 10132,
+   "closed": [
+    {
+     "zero": [
+      "v",
+      "u**2 - u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 31.631
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    6,
+    1
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 195,
+   "edges": 8763,
+   "closed": [
+    {
+     "zero": [
+      "v",
+      "u**2 - u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 15.238
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    6,
+    2
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 513,
+   "edges": 14235,
+   "closed": [
+    {
+     "zero": [
+      "v",
+      "2*u**3 - 3*u**2 + u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 32.494
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    6,
+    3
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 513,
+   "edges": 13867,
+   "closed": [
+    {
+     "zero": [
+      "v",
+      "u**3 - 3*u**2 + 2*u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 30.998
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    6,
+    4
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 195,
+   "edges": 8763,
+   "closed": [
+    {
+     "zero": [
+      "v",
+      "u**2 - u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 14.843
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    6,
+    5
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 513,
+   "edges": 9638,
+   "closed": [
+    {
+     "zero": [
+      "v",
+      "u**2 - u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 38.401
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    6,
+    7
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 513,
+   "edges": 9435,
+   "closed": [
+    {
+     "zero": [
+      "v",
+      "u**2 - u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 38.992
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    6,
+    8
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 197,
+   "edges": 8761,
+   "closed": [
+    {
+     "zero": [
+      "v",
+      "u**2 - u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 17.125
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    7,
+    0
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 513,
+   "edges": 14002,
+   "closed": [
+    {
+     "zero": [
+      "v",
+      "u**3 - 3*u**2 + 2*u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 29.686
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    7,
+    1
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 211,
+   "edges": 8779,
+   "closed": [
+    {
+     "zero": [
+      "v",
+      "u**2 - u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 13.68
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    7,
+    2
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 513,
+   "edges": 10389,
+   "closed": [
+    {
+     "zero": [
+      "v",
+      "u**2 - u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 31.687
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    7,
+    3
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 513,
+   "edges": 13847,
+   "closed": [
+    {
+     "zero": [
+      "v",
+      "2*u**3 - 3*u**2 + u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 29.649
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    7,
+    4
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 199,
+   "edges": 8775,
+   "closed": [
+    {
+     "zero": [
+      "v",
+      "u**2 - u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 16.465
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    7,
+    5
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 513,
+   "edges": 9628,
+   "closed": [
+    {
+     "zero": [
+      "v",
+      "u**2 - u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 36.588
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    7,
+    6
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 513,
+   "edges": 9435,
+   "closed": [
+    {
+     "zero": [
+      "v",
+      "u**2 - u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 38.278
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    7,
+    8
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 197,
+   "edges": 8773,
+   "closed": [
+    {
+     "zero": [
+      "v",
+      "u**2 - u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 14.15
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    8,
+    0
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 345,
+   "edges": 9643,
+   "closed": [
+    {
+     "zero": [
+      "v",
+      "u**2 - u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 15.972
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    8,
+    1
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 207,
+   "edges": 8725,
+   "closed": [
+    {
+     "zero": [
+      "v",
+      "u**2 - u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 13.953
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    8,
+    2
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 253,
+   "edges": 9733,
+   "closed": [
+    {
+     "zero": [
+      "v",
+      "u**2 - u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 11.224
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    8,
+    3
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 199,
+   "edges": 9171,
+   "closed": [
+    {
+     "zero": [
+      "v",
+      "u**2 - u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 16.69
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    8,
+    4
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 345,
+   "edges": 8904,
+   "closed": [
+    {
+     "zero": [
+      "v",
+      "u**2 - u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 17.673
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    8,
+    5
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 199,
+   "edges": 8962,
+   "closed": [
+    {
+     "zero": [
+      "v",
+      "u**2 - u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 16.745
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    8,
+    6
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 197,
+   "edges": 8761,
+   "closed": [
+    {
+     "zero": [
+      "v",
+      "u**2 - u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 16.538
+  },
+  {
+   "id": "p12",
+   "kind": "plane",
+   "anchors": [
+    8,
+    7
+   ],
+   "backend": "SingularRing",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 197,
+   "edges": 8773,
+   "closed": [
+    {
+     "zero": [
+      "v",
+      "u**2 - u"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "seconds": 14.282
+  }
+ ],
+ "proofs": 0,
+ "seconds": 1466.993,
+ "wall_seconds": 1467.16
+}

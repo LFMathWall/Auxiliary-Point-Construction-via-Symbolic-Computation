@@ -1,0 +1,7491 @@
+[
+ {
+  "id": "p1",
+  "line": [
+   4,
+   7,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 3,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p1",
+  "line": [
+   4,
+   7,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 0,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p2",
+  "line": [
+   1,
+   5,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 3,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p2",
+  "line": [
+   1,
+   5,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 1,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p3",
+  "line": [
+   1,
+   3,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 5,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p3",
+  "line": [
+   1,
+   3,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 8,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p4",
+  "line": [
+   3,
+   5,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 3,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p4",
+  "line": [
+   3,
+   5,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 1,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p5",
+  "line": [
+   3,
+   5,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 3,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p5",
+  "line": [
+   3,
+   5,
+   1
+  ],
+  "collisions": [
+   "0",
+   "1/2"
+  ],
+  "events": 5,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p6",
+  "line": [
+   0,
+   5,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1/7",
+   "2/7",
+   "4/7",
+   "1"
+  ],
+  "events": 34,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p6",
+  "line": [
+   0,
+   5,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 19,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p7",
+  "line": [
+   1,
+   4,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 0,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p7",
+  "line": [
+   1,
+   4,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 1,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p8",
+  "line": [
+   1,
+   3,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 15,
+  "all": false,
+  "solutions": {
+   "-1": [
+    "BG/DH",
+    "BG/CJ",
+    "BE/BC",
+    "theta"
+   ]
+  },
+  "primary": false,
+  "outside": []
+ },
+ {
+  "id": "p8",
+  "line": [
+   1,
+   6,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 14,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p8",
+  "line": [
+   1,
+   6,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 20,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p8",
+  "line": [
+   2,
+   3,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 12,
+  "all": false,
+  "solutions": {
+   "1/2": [
+    "BG/DH",
+    "BG/BJ",
+    "BE/BC",
+    "theta"
+   ]
+  },
+  "primary": false,
+  "outside": []
+ },
+ {
+  "id": "p9",
+  "line": [
+   3,
+   6,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 7,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p9",
+  "line": [
+   3,
+   6,
+   1
+  ],
+  "collisions": [
+   "0",
+   "2"
+  ],
+  "events": 9,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p10",
+  "line": [
+   3,
+   4,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 3,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p10",
+  "line": [
+   3,
+   4,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 2,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p11",
+  "line": [
+   0,
+   1,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 6,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p11",
+  "line": [
+   0,
+   1,
+   1
+  ],
+  "collisions": [
+   "-1/2",
+   "0"
+  ],
+  "events": 4,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p12",
+  "line": [
+   0,
+   5,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 28,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p12",
+  "line": [
+   0,
+   5,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 24,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p13",
+  "line": [
+   2,
+   4,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 3,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p13",
+  "line": [
+   2,
+   4,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 0,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p14",
+  "line": [
+   2,
+   4,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 8,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p14",
+  "line": [
+   2,
+   4,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 9,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p14",
+  "line": [
+   2,
+   5,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 11,
+  "all": false,
+  "solutions": {
+   "1/2": [
+    "CE/FG",
+    "CE/DJ",
+    "theta"
+   ]
+  },
+  "primary": false,
+  "outside": []
+ },
+ {
+  "id": "p14",
+  "line": [
+   3,
+   5,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 14,
+  "all": false,
+  "solutions": {
+   "-1": [
+    "CE/FG",
+    "CE/CJ",
+    "theta"
+   ]
+  },
+  "primary": false,
+  "outside": []
+ },
+ {
+  "id": "p15",
+  "line": [
+   4,
+   6,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 1,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p15",
+  "line": [
+   4,
+   6,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 2,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p16",
+  "line": [
+   1,
+   7,
+   0
+  ],
+  "collisions": [
+   "-1",
+   "0",
+   "1"
+  ],
+  "events": 2,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p16",
+  "line": [
+   1,
+   7,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 2,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p17",
+  "line": [
+   2,
+   4,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 1,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p17",
+  "line": [
+   2,
+   4,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 2,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p18",
+  "line": [
+   0,
+   2,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 2,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p18",
+  "line": [
+   0,
+   2,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 2,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p19",
+  "line": [
+   3,
+   4,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 14,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p19",
+  "line": [
+   3,
+   4,
+   1
+  ],
+  "collisions": [
+   "-4",
+   "-2",
+   "0",
+   "2"
+  ],
+  "events": 16,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p20",
+  "line": [
+   1,
+   6,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 2,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p20",
+  "line": [
+   1,
+   6,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 1,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p21",
+  "line": [
+   2,
+   6,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 2,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p21",
+  "line": [
+   2,
+   6,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 2,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p22",
+  "line": [
+   0,
+   1,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 10,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p22",
+  "line": [
+   0,
+   1,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 20,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p23",
+  "line": [
+   2,
+   3,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 7,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p23",
+  "line": [
+   2,
+   3,
+   1
+  ],
+  "collisions": [
+   "-1/2",
+   "0",
+   "1/2"
+  ],
+  "events": 8,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p24",
+  "line": [
+   1,
+   2,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 2,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p24",
+  "line": [
+   1,
+   2,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 2,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p25",
+  "line": [
+   0,
+   8,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 1,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p25",
+  "line": [
+   0,
+   8,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 0,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p26",
+  "line": [
+   1,
+   5,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1/7",
+   "4/7",
+   "1"
+  ],
+  "events": 34,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p26",
+  "line": [
+   1,
+   5,
+   1
+  ],
+  "collisions": [
+   "0",
+   "1/7",
+   "2/7"
+  ],
+  "events": 48,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p27",
+  "line": [
+   3,
+   4,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 1,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p27",
+  "line": [
+   3,
+   4,
+   1
+  ],
+  "collisions": [
+   "-1",
+   "0"
+  ],
+  "events": 3,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p28",
+  "line": [
+   1,
+   4,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 12,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p28",
+  "line": [
+   1,
+   4,
+   1
+  ],
+  "collisions": [
+   "-1",
+   "0"
+  ],
+  "events": 16,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p29",
+  "line": [
+   1,
+   3,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 2,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p29",
+  "line": [
+   1,
+   3,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 4,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p30",
+  "line": [
+   0,
+   4,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1/4",
+   "1"
+  ],
+  "events": 39,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p30",
+  "line": [
+   0,
+   4,
+   1
+  ],
+  "collisions": [
+   "-1/2",
+   "0"
+  ],
+  "events": 48,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p31",
+  "line": [
+   2,
+   7,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 13,
+  "all": false,
+  "solutions": {
+   "-1/2": [
+    "CH/HI",
+    "CH/BJ",
+    "theta"
+   ]
+  },
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p31",
+  "line": [
+   2,
+   7,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 12,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p32",
+  "line": [
+   2,
+   4,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 1,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p32",
+  "line": [
+   2,
+   4,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 0,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p33",
+  "line": [
+   4,
+   6,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1/3",
+   "1/2",
+   "1"
+  ],
+  "events": 5,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p33",
+  "line": [
+   4,
+   6,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 0,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p34",
+  "line": [
+   0,
+   1,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 1,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p34",
+  "line": [
+   0,
+   1,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 2,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p35",
+  "line": [
+   4,
+   6,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 1,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p35",
+  "line": [
+   4,
+   6,
+   1
+  ],
+  "collisions": [
+   "-1",
+   "0"
+  ],
+  "events": 4,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p36",
+  "line": [
+   0,
+   2,
+   1
+  ],
+  "collisions": [
+   "-1/2",
+   "0",
+   "1"
+  ],
+  "events": 8,
+  "all": false,
+  "solutions": {
+   "-1": [
+    "DI/EH",
+    "HJ/EH",
+    "theta"
+   ]
+  },
+  "primary": false,
+  "outside": []
+ },
+ {
+  "id": "p36",
+  "line": [
+   0,
+   7,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 6,
+  "all": false,
+  "solutions": {
+   "1": [
+    "DI/EH",
+    "DI/CJ",
+    "theta"
+   ]
+  },
+  "primary": false,
+  "outside": []
+ },
+ {
+  "id": "p36",
+  "line": [
+   3,
+   8,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 3,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p36",
+  "line": [
+   3,
+   8,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 3,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a1",
+  "line": [
+   0,
+   4,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 4,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a1",
+  "line": [
+   0,
+   4,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 10,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a2",
+  "line": [
+   1,
+   7,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 2,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a2",
+  "line": [
+   1,
+   7,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 4,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a3",
+  "line": [
+   0,
+   1,
+   0
+  ],
+  "collisions": [
+   "-1",
+   "0",
+   "1",
+   "2"
+  ],
+  "events": 9,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a3",
+  "line": [
+   0,
+   1,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 1,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a4",
+  "line": [
+   0,
+   1,
+   1
+  ],
+  "collisions": [
+   "-1/2",
+   "0",
+   "1"
+  ],
+  "events": 1,
+  "all": false,
+  "solutions": {
+   "-1": [
+    "AC/BF",
+    "AC/BD",
+    "GJ/BD",
+    "DI/BD"
+   ]
+  },
+  "primary": false,
+  "outside": []
+ },
+ {
+  "id": "a4",
+  "line": [
+   0,
+   2,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 0,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a4",
+  "line": [
+   0,
+   2,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 6,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a5",
+  "line": [
+   0,
+   2,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 1,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a5",
+  "line": [
+   0,
+   2,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 3,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a6",
+  "line": [
+   1,
+   8,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 2,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a6",
+  "line": [
+   1,
+   8,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 0,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a6",
+  "line": [
+   3,
+   8,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 4,
+  "all": false,
+  "solutions": {
+   "1/2": [
+    "BI/FG",
+    "BI/AB",
+    "FJ/DE",
+    "FH/DE"
+   ]
+  },
+  "primary": false,
+  "outside": []
+ },
+ {
+  "id": "a6",
+  "line": [
+   5,
+   8,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 5,
+  "all": false,
+  "solutions": {
+   "-1": [
+    "BI/FG",
+    "BI/AB",
+    "DJ/DE",
+    "FH/DE"
+   ]
+  },
+  "primary": false,
+  "outside": []
+ },
+ {
+  "id": "a7",
+  "line": [
+   1,
+   6,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 0,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a7",
+  "line": [
+   1,
+   6,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 0,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a8",
+  "line": [
+   0,
+   1,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 0,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a8",
+  "line": [
+   0,
+   1,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 5,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a9",
+  "line": [
+   0,
+   4,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1/2",
+   "1"
+  ],
+  "events": 3,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a9",
+  "line": [
+   0,
+   4,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 0,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a10",
+  "line": [
+   0,
+   7,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 0,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a10",
+  "line": [
+   0,
+   7,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 6,
+  "all": true,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a10",
+  "line": [
+   3,
+   8,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 6,
+  "all": true,
+  "solutions": {},
+  "primary": false,
+  "outside": []
+ },
+ {
+  "id": "a11",
+  "line": [
+   1,
+   7,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 1,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a11",
+  "line": [
+   1,
+   7,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 1,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a12",
+  "line": [
+   2,
+   8,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 0,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a12",
+  "line": [
+   2,
+   8,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 4,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a13",
+  "line": [
+   5,
+   6,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 2,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a13",
+  "line": [
+   5,
+   6,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 13,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a14",
+  "line": [
+   0,
+   4,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 0,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a14",
+  "line": [
+   0,
+   4,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 8,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a15",
+  "line": [
+   0,
+   7,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 0,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a15",
+  "line": [
+   0,
+   7,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 1,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a16",
+  "line": [
+   3,
+   8,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 7,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a16",
+  "line": [
+   3,
+   8,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 9,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a17",
+  "line": [
+   1,
+   4,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 0,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a17",
+  "line": [
+   1,
+   4,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 3,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a18",
+  "line": [
+   1,
+   2,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 2,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a18",
+  "line": [
+   1,
+   2,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 1,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a19",
+  "line": [
+   1,
+   7,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 1,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a19",
+  "line": [
+   1,
+   7,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 0,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a20",
+  "line": [
+   0,
+   7,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 1,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a20",
+  "line": [
+   0,
+   7,
+   1
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 3,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a21",
+  "line": [
+   0,
+   3,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 2,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a21",
+  "line": [
+   0,
+   3,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 2,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a22",
+  "line": [
+   0,
+   1,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 12,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a22",
+  "line": [
+   0,
+   1,
+   1
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 10,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a23",
+  "line": [
+   1,
+   8,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 8,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a23",
+  "line": [
+   1,
+   8,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 12,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a24",
+  "line": [
+   0,
+   2,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 0,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a24",
+  "line": [
+   0,
+   2,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 6,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a25",
+  "line": [
+   1,
+   6,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 2,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a25",
+  "line": [
+   1,
+   6,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 3,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a26",
+  "line": [
+   1,
+   4,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 0,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a26",
+  "line": [
+   1,
+   4,
+   1
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 1,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a27",
+  "line": [
+   1,
+   7,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 1,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a27",
+  "line": [
+   1,
+   7,
+   1
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 0,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a28",
+  "line": [
+   0,
+   3,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1/2",
+   "1"
+  ],
+  "events": 3,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a28",
+  "line": [
+   0,
+   3,
+   1
+  ],
+  "collisions": [
+   "0",
+   "1/2"
+  ],
+  "events": 0,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a29",
+  "line": [
+   3,
+   5,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 0,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a29",
+  "line": [
+   3,
+   5,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 4,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a30",
+  "line": [
+   0,
+   3,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1",
+   "2"
+  ],
+  "events": 4,
+  "all": false,
+  "solutions": {
+   "-1/2": [
+    "DF/AC",
+    "DF/EJ",
+    "FH/AH"
+   ]
+  },
+  "primary": false,
+  "outside": []
+ },
+ {
+  "id": "a30",
+  "line": [
+   3,
+   5,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1/2",
+   "1"
+  ],
+  "events": 5,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a30",
+  "line": [
+   3,
+   5,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 0,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a31",
+  "line": [
+   0,
+   4,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 1,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a31",
+  "line": [
+   0,
+   4,
+   1
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 2,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a32",
+  "line": [
+   0,
+   1,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 5,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a32",
+  "line": [
+   0,
+   1,
+   1
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 6,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a33",
+  "line": [
+   4,
+   5,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1",
+   "2"
+  ],
+  "events": 4,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a33",
+  "line": [
+   4,
+   5,
+   1
+  ],
+  "collisions": [
+   "0",
+   "2"
+  ],
+  "events": 6,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a34",
+  "line": [
+   0,
+   4,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 0,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a34",
+  "line": [
+   0,
+   4,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 1,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a35",
+  "line": [
+   0,
+   7,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 0,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a35",
+  "line": [
+   0,
+   7,
+   1
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 0,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a36",
+  "line": [
+   0,
+   4,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 3,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "a36",
+  "line": [
+   0,
+   4,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 0,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c1",
+  "line": [
+   2,
+   3,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 1,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c1",
+  "line": [
+   2,
+   3,
+   1
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 2,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c2",
+  "line": [
+   0,
+   3,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 43,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c2",
+  "line": [
+   0,
+   3,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 53,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c3",
+  "line": [
+   0,
+   4,
+   1
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 13,
+  "all": false,
+  "solutions": {
+   "-2": [
+    "AF/AH",
+    "AG/AB",
+    "AG/AE",
+    "theta",
+    "AE/BJ",
+    "AJ/EH",
+    "EF/EH"
+   ]
+  },
+  "primary": false,
+  "outside": []
+ },
+ {
+  "id": "c3",
+  "line": [
+   0,
+   5,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 13,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c3",
+  "line": [
+   0,
+   5,
+   1
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 15,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c3",
+  "line": [
+   4,
+   7,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 18,
+  "all": true,
+  "solutions": {},
+  "primary": false,
+  "outside": []
+ },
+ {
+  "id": "c4",
+  "line": [
+   1,
+   3,
+   1
+  ],
+  "collisions": [
+   "0",
+   "1/2",
+   "1"
+  ],
+  "events": 3,
+  "all": false,
+  "solutions": {
+   "-1": [
+    "FI/DF",
+    "CF/CD",
+    "FJ/DJ",
+    "HI/DH"
+   ]
+  },
+  "primary": false,
+  "outside": []
+ },
+ {
+  "id": "c4",
+  "line": [
+   1,
+   5,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 5,
+  "all": false,
+  "solutions": {
+   "1": [
+    "FI/DF",
+    "CF/CD",
+    "CF/BH",
+    "DJ/BH",
+    "HI/DH"
+   ]
+  },
+  "primary": false,
+  "outside": []
+ },
+ {
+  "id": "c4",
+  "line": [
+   5,
+   8,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 1,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c4",
+  "line": [
+   5,
+   8,
+   1
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 4,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c5",
+  "line": [
+   3,
+   7,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 23,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c5",
+  "line": [
+   3,
+   7,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 35,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c6",
+  "line": [
+   4,
+   5,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 3,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c6",
+  "line": [
+   4,
+   5,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 5,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c7",
+  "line": [
+   0,
+   8,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 7,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c7",
+  "line": [
+   0,
+   8,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 9,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c8",
+  "line": [
+   3,
+   5,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 4,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c8",
+  "line": [
+   3,
+   5,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 4,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c9",
+  "line": [
+   4,
+   6,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 0,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c9",
+  "line": [
+   4,
+   6,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 1,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c10",
+  "line": [
+   4,
+   7,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 0,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c10",
+  "line": [
+   4,
+   7,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 4,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c11",
+  "line": [
+   2,
+   6,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 2,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c11",
+  "line": [
+   2,
+   6,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 12,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c12",
+  "line": [
+   5,
+   6,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 0,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c12",
+  "line": [
+   5,
+   6,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 0,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c13",
+  "line": [
+   0,
+   4,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 86,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c13",
+  "line": [
+   0,
+   4,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 99,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c14",
+  "line": [
+   3,
+   7,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 3,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c14",
+  "line": [
+   3,
+   7,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 20,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c15",
+  "line": [
+   2,
+   4,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 30,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c15",
+  "line": [
+   2,
+   4,
+   1
+  ],
+  "collisions": [
+   "-2",
+   "-1",
+   "0",
+   "1"
+  ],
+  "events": 20,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c15",
+  "line": [
+   2,
+   8,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 48,
+  "all": false,
+  "solutions": {
+   "1/2": [
+    "CE/AE",
+    "theta",
+    "CJ/EJ",
+    "CI/AI"
+   ]
+  },
+  "primary": false,
+  "outside": []
+ },
+ {
+  "id": "c16",
+  "line": [
+   1,
+   2,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 0,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c16",
+  "line": [
+   1,
+   2,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 0,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c17",
+  "line": [
+   5,
+   6,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 3,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c17",
+  "line": [
+   5,
+   6,
+   1
+  ],
+  "collisions": [
+   "0",
+   "1/2"
+  ],
+  "events": 2,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c18",
+  "line": [
+   2,
+   4,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 5,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c18",
+  "line": [
+   2,
+   4,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 9,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c19",
+  "line": [
+   0,
+   3,
+   0
+  ],
+  "collisions": [
+   "-1",
+   "0",
+   "1"
+  ],
+  "events": 33,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c19",
+  "line": [
+   0,
+   3,
+   1
+  ],
+  "collisions": [
+   "0",
+   "3"
+  ],
+  "events": 41,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c20",
+  "line": [
+   2,
+   6,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 25,
+  "all": false,
+  "solutions": {
+   "-1/2": [
+    "DG/CD",
+    "DJ/CD",
+    "GH/CH"
+   ]
+  },
+  "primary": false,
+  "outside": []
+ },
+ {
+  "id": "c20",
+  "line": [
+   3,
+   6,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 15,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c20",
+  "line": [
+   3,
+   6,
+   1
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 15,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c21",
+  "line": [
+   0,
+   3,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 16,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c21",
+  "line": [
+   0,
+   3,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 20,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c22",
+  "line": [
+   2,
+   3,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 3,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c22",
+  "line": [
+   2,
+   3,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 5,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c23",
+  "line": [
+   2,
+   4,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 3,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c23",
+  "line": [
+   2,
+   4,
+   1
+  ],
+  "collisions": [
+   "-1",
+   "0"
+  ],
+  "events": 4,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c24",
+  "line": [
+   2,
+   4,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 0,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c24",
+  "line": [
+   2,
+   4,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 5,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c25",
+  "line": [
+   0,
+   3,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 20,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c25",
+  "line": [
+   0,
+   3,
+   1
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 20,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c26",
+  "line": [
+   3,
+   7,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 1,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c26",
+  "line": [
+   3,
+   7,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 2,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c27",
+  "line": [
+   3,
+   6,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 0,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c27",
+  "line": [
+   3,
+   6,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 2,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c28",
+  "line": [
+   1,
+   7,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 40,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c28",
+  "line": [
+   1,
+   7,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 61,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c29",
+  "line": [
+   2,
+   4,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 2,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c29",
+  "line": [
+   2,
+   4,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 10,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c30",
+  "line": [
+   3,
+   5,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 24,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c30",
+  "line": [
+   3,
+   5,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 30,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c31",
+  "line": [
+   1,
+   3,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1/2",
+   "1"
+  ],
+  "events": 2,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c31",
+  "line": [
+   1,
+   3,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 4,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c31",
+  "line": [
+   1,
+   4,
+   1
+  ],
+  "collisions": [
+   "-1",
+   "0"
+  ],
+  "events": 5,
+  "all": true,
+  "solutions": {},
+  "primary": false,
+  "outside": []
+ },
+ {
+  "id": "c32",
+  "line": [
+   4,
+   5,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 0,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c32",
+  "line": [
+   4,
+   5,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 3,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c33",
+  "line": [
+   0,
+   1,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 85,
+  "all": false,
+  "solutions": {
+   "2": [
+    "AG/AH",
+    "EJ/AE",
+    "theta",
+    "AD/EF",
+    "DG/FG",
+    "DG/DH"
+   ]
+  },
+  "primary": false,
+  "outside": []
+ },
+ {
+  "id": "c33",
+  "line": [
+   0,
+   4,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1",
+   "2"
+  ],
+  "events": 67,
+  "all": false,
+  "solutions": {
+   "1/2": [
+    "AG/AH",
+    "BJ/AE",
+    "theta",
+    "AD/EF",
+    "DG/FG",
+    "DG/DH"
+   ]
+  },
+  "primary": false,
+  "outside": []
+ },
+ {
+  "id": "c33",
+  "line": [
+   0,
+   6,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1",
+   "2"
+  ],
+  "events": 82,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c33",
+  "line": [
+   0,
+   6,
+   1
+  ],
+  "collisions": [
+   "-2",
+   "-1",
+   "0"
+  ],
+  "events": 68,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c33",
+  "line": [
+   1,
+   3,
+   1
+  ],
+  "collisions": [
+   "-1",
+   "0"
+  ],
+  "events": 85,
+  "all": false,
+  "solutions": {
+   "1": [
+    "AG/AH",
+    "AG/GJ",
+    "EJ/AE",
+    "theta",
+    "AD/EF",
+    "DG/FG",
+    "DG/DH"
+   ]
+  },
+  "primary": false,
+  "outside": []
+ },
+ {
+  "id": "c33",
+  "line": [
+   1,
+   4,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 80,
+  "all": false,
+  "solutions": {
+   "-1": [
+    "AG/AH",
+    "AJ/AE",
+    "theta",
+    "AD/EF",
+    "DG/FG",
+    "DG/DH"
+   ]
+  },
+  "primary": false,
+  "outside": []
+ },
+ {
+  "id": "c34",
+  "line": [
+   1,
+   4,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 28,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c34",
+  "line": [
+   1,
+   4,
+   1
+  ],
+  "collisions": [
+   "0",
+   "2"
+  ],
+  "events": 30,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c35",
+  "line": [
+   3,
+   4,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1/2",
+   "1"
+  ],
+  "events": 7,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c35",
+  "line": [
+   3,
+   4,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 4,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c36",
+  "line": [
+   1,
+   5,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 3,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c36",
+  "line": [
+   1,
+   5,
+   1
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 6,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c37",
+  "line": [
+   2,
+   3,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 0,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c37",
+  "line": [
+   2,
+   3,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 1,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c38",
+  "line": [
+   2,
+   5,
+   0
+  ],
+  "collisions": [
+   "-1/3",
+   "0",
+   "1/3",
+   "1"
+  ],
+  "events": 13,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c38",
+  "line": [
+   2,
+   5,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 0,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c39",
+  "line": [
+   4,
+   8,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 0,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c39",
+  "line": [
+   4,
+   8,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 2,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c40",
+  "line": [
+   3,
+   8,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 0,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c40",
+  "line": [
+   3,
+   8,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 0,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c41",
+  "line": [
+   5,
+   8,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 7,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c41",
+  "line": [
+   5,
+   8,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 16,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c42",
+  "line": [
+   2,
+   5,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 5,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c42",
+  "line": [
+   2,
+   5,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 9,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c43",
+  "line": [
+   2,
+   7,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 2,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c43",
+  "line": [
+   2,
+   7,
+   1
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 6,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c44",
+  "line": [
+   2,
+   8,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 3,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c44",
+  "line": [
+   2,
+   8,
+   1
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 4,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c45",
+  "line": [
+   4,
+   7,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 62,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c45",
+  "line": [
+   4,
+   7,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 71,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c46",
+  "line": [
+   1,
+   3,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 28,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c46",
+  "line": [
+   1,
+   3,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 37,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c47",
+  "line": [
+   2,
+   5,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 1,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c47",
+  "line": [
+   2,
+   5,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 2,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c48",
+  "line": [
+   4,
+   7,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 70,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c48",
+  "line": [
+   4,
+   7,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 91,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c49",
+  "line": [
+   4,
+   5,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 33,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c49",
+  "line": [
+   4,
+   5,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 47,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c50",
+  "line": [
+   1,
+   6,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 33,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c50",
+  "line": [
+   1,
+   6,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 42,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c51",
+  "line": [
+   0,
+   3,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 0,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c51",
+  "line": [
+   0,
+   3,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 1,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c52",
+  "line": [
+   0,
+   1,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 3,
+  "all": false,
+  "solutions": {
+   "1": [
+    "CG/CE",
+    "AB/BD",
+    "GH/DG",
+    "GH/BI",
+    "GH/EH"
+   ]
+  },
+  "primary": false,
+  "outside": []
+ },
+ {
+  "id": "c52",
+  "line": [
+   2,
+   6,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 2,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c52",
+  "line": [
+   2,
+   6,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 3,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c52",
+  "line": [
+   6,
+   7,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 4,
+  "all": false,
+  "solutions": {
+   "-1": [
+    "CG/CE",
+    "AB/BD",
+    "GH/DG",
+    "HI/AB",
+    "GH/EH"
+   ],
+   "1": [
+    "CG/CE",
+    "AB/BD",
+    "GH/DG",
+    "HI/CG",
+    "HI/DH",
+    "GH/EH"
+   ]
+  },
+  "primary": false,
+  "outside": []
+ },
+ {
+  "id": "c53",
+  "line": [
+   2,
+   6,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 3,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c53",
+  "line": [
+   2,
+   6,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 9,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c54",
+  "line": [
+   3,
+   5,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 2,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c54",
+  "line": [
+   3,
+   5,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 8,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c55",
+  "line": [
+   0,
+   4,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 3,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c55",
+  "line": [
+   0,
+   4,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 1,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c56",
+  "line": [
+   3,
+   5,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 3,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c56",
+  "line": [
+   3,
+   5,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 6,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c57",
+  "line": [
+   1,
+   5,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 43,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c57",
+  "line": [
+   1,
+   5,
+   1
+  ],
+  "collisions": [
+   "-1/2",
+   "0"
+  ],
+  "events": 38,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c58",
+  "line": [
+   0,
+   1,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 2,
+  "all": false,
+  "solutions": {
+   "1": [
+    "CE/CG",
+    "BI/CG",
+    "DG/CG",
+    "BD/AB",
+    "EF/FG"
+   ]
+  },
+  "primary": false,
+  "outside": []
+ },
+ {
+  "id": "c58",
+  "line": [
+   2,
+   4,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 2,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c58",
+  "line": [
+   2,
+   4,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 12,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c58",
+  "line": [
+   2,
+   6,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 3,
+  "all": false,
+  "solutions": {
+   "-1": [
+    "CE/CG",
+    "AB/GI",
+    "DG/CG",
+    "BD/AB",
+    "EF/FG"
+   ],
+   "1": [
+    "CE/CG",
+    "CD/GI",
+    "FG/GI",
+    "DG/CG",
+    "BD/AB",
+    "EF/FG"
+   ]
+  },
+  "primary": false,
+  "outside": []
+ },
+ {
+  "id": "c59",
+  "line": [
+   2,
+   7,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 2,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c59",
+  "line": [
+   2,
+   7,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 6,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c60",
+  "line": [
+   0,
+   1,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 2,
+  "all": false,
+  "solutions": {
+   "1": [
+    "EF/DE",
+    "BC/CD",
+    "DE/DG",
+    "BJ/DG",
+    "FG/DG"
+   ]
+  },
+  "primary": false,
+  "outside": []
+ },
+ {
+  "id": "c60",
+  "line": [
+   3,
+   6,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 4,
+  "all": false,
+  "solutions": {
+   "-1": [
+    "EF/DE",
+    "BC/CD",
+    "DE/DG",
+    "AB/GJ",
+    "FG/DG"
+   ],
+   "1": [
+    "EF/DE",
+    "BC/CD",
+    "DE/DG",
+    "CD/GJ",
+    "EG/GJ",
+    "FG/DG"
+   ]
+  },
+  "primary": false,
+  "outside": []
+ },
+ {
+  "id": "c60",
+  "line": [
+   4,
+   5,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 3,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c60",
+  "line": [
+   4,
+   5,
+   1
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 7,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c61",
+  "line": [
+   2,
+   3,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 0,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c61",
+  "line": [
+   2,
+   3,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 0,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c62",
+  "line": [
+   2,
+   3,
+   0
+  ],
+  "collisions": [
+   "-1",
+   "0",
+   "1"
+  ],
+  "events": 3,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c62",
+  "line": [
+   2,
+   3,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 1,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c63",
+  "line": [
+   3,
+   6,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1/4",
+   "1/2",
+   "1"
+  ],
+  "events": 12,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c63",
+  "line": [
+   3,
+   6,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 6,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c64",
+  "line": [
+   1,
+   5,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 3,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c64",
+  "line": [
+   1,
+   5,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 3,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c65",
+  "line": [
+   2,
+   7,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 0,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c65",
+  "line": [
+   2,
+   7,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 0,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c66",
+  "line": [
+   3,
+   5,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 6,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c66",
+  "line": [
+   3,
+   5,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 9,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c67",
+  "line": [
+   3,
+   5,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 0,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c67",
+  "line": [
+   3,
+   5,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 2,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c68",
+  "line": [
+   4,
+   8,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 1,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c68",
+  "line": [
+   4,
+   8,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 0,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c69",
+  "line": [
+   4,
+   6,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 2,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c69",
+  "line": [
+   4,
+   6,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 10,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c70",
+  "line": [
+   2,
+   8,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 0,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c70",
+  "line": [
+   2,
+   8,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 3,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c71",
+  "line": [
+   3,
+   4,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 154,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c71",
+  "line": [
+   3,
+   4,
+   1
+  ],
+  "collisions": [
+   "-1/2",
+   "0"
+  ],
+  "events": 155,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c72",
+  "line": [
+   3,
+   4,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1/2",
+   "1"
+  ],
+  "events": 17,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "c72",
+  "line": [
+   3,
+   4,
+   1
+  ],
+  "collisions": [
+   "-1",
+   "0"
+  ],
+  "events": 19,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p37",
+  "line": [
+   5,
+   6,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 17,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p37",
+  "line": [
+   5,
+   6,
+   1
+  ],
+  "collisions": [
+   "-1",
+   "0"
+  ],
+  "events": 26,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p38",
+  "line": [
+   0,
+   7,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 6,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p38",
+  "line": [
+   0,
+   7,
+   1
+  ],
+  "collisions": [
+   "0",
+   "2"
+  ],
+  "events": 9,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p39",
+  "line": [
+   1,
+   3,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 3,
+  "all": false,
+  "solutions": {
+   "1": [
+    "CG/DH",
+    "AI/DH",
+    "theta"
+   ]
+  },
+  "primary": false,
+  "outside": []
+ },
+ {
+  "id": "p39",
+  "line": [
+   2,
+   6,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 2,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p39",
+  "line": [
+   2,
+   6,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 2,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p40",
+  "line": [
+   1,
+   2,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 7,
+  "all": false,
+  "solutions": {
+   "1/2": [
+    "BE/BH",
+    "BE/GI",
+    "theta"
+   ]
+  },
+  "primary": false,
+  "outside": []
+ },
+ {
+  "id": "p40",
+  "line": [
+   1,
+   4,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 4,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p40",
+  "line": [
+   1,
+   4,
+   1
+  ],
+  "collisions": [
+   "0",
+   "1/2"
+  ],
+  "events": 5,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p40",
+  "line": [
+   1,
+   6,
+   1
+  ],
+  "collisions": [
+   "-1",
+   "0"
+  ],
+  "events": 5,
+  "all": false,
+  "solutions": {
+   "-2": [
+    "BE/BH",
+    "CI/BH",
+    "theta"
+   ]
+  },
+  "primary": false,
+  "outside": []
+ },
+ {
+  "id": "p41",
+  "line": [
+   1,
+   2,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 28,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p41",
+  "line": [
+   1,
+   2,
+   1
+  ],
+  "collisions": [
+   "-1",
+   "0"
+  ],
+  "events": 29,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p42",
+  "line": [
+   0,
+   1,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 2,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p42",
+  "line": [
+   0,
+   1,
+   1
+  ],
+  "collisions": [
+   "-1/2",
+   "0"
+  ],
+  "events": 2,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p43",
+  "line": [
+   0,
+   3,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1/2",
+   "1"
+  ],
+  "events": 2,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p43",
+  "line": [
+   0,
+   3,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 2,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p44",
+  "line": [
+   0,
+   7,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 26,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p44",
+  "line": [
+   0,
+   7,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 0,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p45",
+  "line": [
+   2,
+   3,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 6,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p45",
+  "line": [
+   2,
+   3,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 8,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p46",
+  "line": [
+   0,
+   2,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 11,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p46",
+  "line": [
+   0,
+   2,
+   1
+  ],
+  "collisions": [
+   "0",
+   "1",
+   "2"
+  ],
+  "events": 11,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p47",
+  "line": [
+   0,
+   3,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 40,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p47",
+  "line": [
+   0,
+   3,
+   1
+  ],
+  "collisions": [
+   "-2",
+   "0"
+  ],
+  "events": 53,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p47",
+  "line": [
+   3,
+   6,
+   1
+  ],
+  "collisions": [
+   "-2/5",
+   "0"
+  ],
+  "events": 47,
+  "all": false,
+  "solutions": {
+   "-1": [
+    "AD/DH",
+    "AI/DH",
+    "theta"
+   ]
+  },
+  "primary": false,
+  "outside": []
+ },
+ {
+  "id": "p48",
+  "line": [
+   3,
+   7,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 10,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p48",
+  "line": [
+   3,
+   7,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 1,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p49",
+  "line": [
+   0,
+   1,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 6,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p49",
+  "line": [
+   0,
+   1,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 11,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p50",
+  "line": [
+   0,
+   2,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 23,
+  "all": false,
+  "solutions": {
+   "-2": [
+    "CE/EG",
+    "AI/EG",
+    "CI/DE",
+    "theta"
+   ],
+   "1/2": [
+    "CE/EG",
+    "AI/EG",
+    "CI/FG",
+    "DE/FG",
+    "theta"
+   ]
+  },
+  "primary": false,
+  "outside": []
+ },
+ {
+  "id": "p50",
+  "line": [
+   0,
+   3,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 23,
+  "all": false,
+  "solutions": {
+   "-2": [
+    "CE/EG",
+    "AI/EG",
+    "DI/DE",
+    "theta"
+   ],
+   "1/2": [
+    "CE/EG",
+    "AI/EG",
+    "DI/FG",
+    "DE/FG",
+    "theta"
+   ]
+  },
+  "primary": false,
+  "outside": []
+ },
+ {
+  "id": "p50",
+  "line": [
+   2,
+   3,
+   1
+  ],
+  "collisions": [
+   "0",
+   "1/2"
+  ],
+  "events": 29,
+  "all": false,
+  "solutions": {
+   "-2": [
+    "CE/EG",
+    "CI/EG",
+    "DI/DE",
+    "theta"
+   ]
+  },
+  "primary": false,
+  "outside": []
+ },
+ {
+  "id": "p50",
+  "line": [
+   2,
+   4,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 26,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p50",
+  "line": [
+   2,
+   4,
+   1
+  ],
+  "collisions": [
+   "-2",
+   "-1",
+   "0"
+  ],
+  "events": 25,
+  "all": false,
+  "solutions": {
+   "1/2": [
+    "CE/EG",
+    "EI/DE",
+    "theta"
+   ]
+  },
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p50",
+  "line": [
+   3,
+   4,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 30,
+  "all": false,
+  "solutions": {
+   "-1/2": [
+    "CE/EG",
+    "CE/EI",
+    "theta"
+   ],
+   "2": [
+    "CE/EG",
+    "EI/EG",
+    "theta"
+   ]
+  },
+  "primary": false,
+  "outside": []
+ },
+ {
+  "id": "p50",
+  "line": [
+   3,
+   5,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 30,
+  "all": false,
+  "solutions": {
+   "-1/2": [
+    "CE/EG",
+    "CE/FI",
+    "DE/DI",
+    "theta"
+   ]
+  },
+  "primary": false,
+  "outside": []
+ },
+ {
+  "id": "p50",
+  "line": [
+   4,
+   5,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 32,
+  "all": false,
+  "solutions": {
+   "-1/2": [
+    "CE/EG",
+    "CE/FI",
+    "DE/EI",
+    "theta"
+   ]
+  },
+  "primary": false,
+  "outside": []
+ },
+ {
+  "id": "p50",
+  "line": [
+   4,
+   6,
+   1
+  ],
+  "collisions": [
+   "-1/5",
+   "0"
+  ],
+  "events": 33,
+  "all": false,
+  "solutions": {
+   "-2": [
+    "CE/EG",
+    "DE/GI",
+    "theta"
+   ]
+  },
+  "primary": false,
+  "outside": []
+ },
+ {
+  "id": "p51",
+  "line": [
+   0,
+   8,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 1,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p51",
+  "line": [
+   0,
+   8,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 3,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p51",
+  "line": [
+   1,
+   2,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 2,
+  "all": false,
+  "solutions": {
+   "-1": [
+    "AI/EF",
+    "DJ/EF",
+    "theta"
+   ]
+  },
+  "primary": false,
+  "outside": []
+ },
+ {
+  "id": "p51",
+  "line": [
+   1,
+   3,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 3,
+  "all": false,
+  "solutions": {
+   "1": [
+    "AI/EF",
+    "AI/CJ",
+    "theta"
+   ]
+  },
+  "primary": false,
+  "outside": []
+ },
+ {
+  "id": "p52",
+  "line": [
+   0,
+   2,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 1,
+  "all": false,
+  "solutions": {
+   "-1": [
+    "AG/EF",
+    "AG/CD",
+    "FI/CD",
+    "theta"
+   ]
+  },
+  "primary": false,
+  "outside": []
+ },
+ {
+  "id": "p52",
+  "line": [
+   0,
+   3,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 1,
+  "all": false,
+  "solutions": {
+   "-1": [
+    "AG/EF",
+    "AG/CD",
+    "EI/CD",
+    "theta"
+   ]
+  },
+  "primary": false,
+  "outside": []
+ },
+ {
+  "id": "p52",
+  "line": [
+   0,
+   4,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 1,
+  "all": false,
+  "solutions": {
+   "-1": [
+    "AG/EF",
+    "AG/CD",
+    "DI/CD",
+    "theta"
+   ]
+  },
+  "primary": false,
+  "outside": []
+ },
+ {
+  "id": "p52",
+  "line": [
+   0,
+   5,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 1,
+  "all": false,
+  "solutions": {
+   "-1": [
+    "AG/EF",
+    "AG/CD",
+    "CI/CD",
+    "theta"
+   ]
+  },
+  "primary": false,
+  "outside": []
+ },
+ {
+  "id": "p52",
+  "line": [
+   0,
+   6,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 1,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p52",
+  "line": [
+   0,
+   6,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 0,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p52",
+  "line": [
+   2,
+   5,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 1,
+  "all": false,
+  "solutions": {
+   "1/2": [
+    "AG/EF",
+    "AG/CD",
+    "AI/CD",
+    "theta"
+   ]
+  },
+  "primary": false,
+  "outside": []
+ },
+ {
+  "id": "p52",
+  "line": [
+   3,
+   4,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 1,
+  "all": false,
+  "solutions": {
+   "1/2": [
+    "AG/EF",
+    "AG/CD",
+    "AI/CD",
+    "theta"
+   ]
+  },
+  "primary": false,
+  "outside": []
+ },
+ {
+  "id": "p53",
+  "line": [
+   1,
+   4,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 23,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p53",
+  "line": [
+   1,
+   4,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 27,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p54",
+  "line": [
+   1,
+   5,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 2,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p54",
+  "line": [
+   1,
+   5,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 4,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p55",
+  "line": [
+   0,
+   4,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 6,
+  "all": false,
+  "solutions": {
+   "1": [
+    "BD/FI",
+    "GJ/FI",
+    "theta"
+   ]
+  },
+  "primary": false,
+  "outside": []
+ },
+ {
+  "id": "p55",
+  "line": [
+   0,
+   6,
+   1
+  ],
+  "collisions": [
+   "-1/2",
+   "0"
+  ],
+  "events": 4,
+  "all": false,
+  "solutions": {
+   "-1": [
+    "BD/FI",
+    "BD/EJ",
+    "theta"
+   ]
+  },
+  "primary": false,
+  "outside": []
+ },
+ {
+  "id": "p55",
+  "line": [
+   1,
+   3,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 2,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p55",
+  "line": [
+   1,
+   3,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 3,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p56",
+  "line": [
+   1,
+   2,
+   0
+  ],
+  "collisions": [
+   "-1",
+   "0",
+   "1"
+  ],
+  "events": 9,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p56",
+  "line": [
+   1,
+   2,
+   1
+  ],
+  "collisions": [
+   "0",
+   "1/2",
+   "1"
+  ],
+  "events": 5,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p57",
+  "line": [
+   0,
+   1,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 4,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p57",
+  "line": [
+   0,
+   1,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 6,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p57",
+  "line": [
+   0,
+   2,
+   1
+  ],
+  "collisions": [
+   "0",
+   "1/2"
+  ],
+  "events": 7,
+  "all": false,
+  "solutions": {
+   "1": [
+    "AB/FG",
+    "EJ/FG",
+    "theta"
+   ]
+  },
+  "primary": false,
+  "outside": []
+ },
+ {
+  "id": "p57",
+  "line": [
+   0,
+   4,
+   1
+  ],
+  "collisions": [
+   "-1/2",
+   "0"
+  ],
+  "events": 6,
+  "all": false,
+  "solutions": {
+   "-1": [
+    "AB/FG",
+    "AB/CJ",
+    "theta"
+   ]
+  },
+  "primary": false,
+  "outside": []
+ },
+ {
+  "id": "p57",
+  "line": [
+   0,
+   5,
+   1
+  ],
+  "collisions": [
+   "0",
+   "2"
+  ],
+  "events": 6,
+  "all": false,
+  "solutions": {
+   "1": [
+    "AB/FG",
+    "DJ/FG",
+    "theta"
+   ]
+  },
+  "primary": false,
+  "outside": []
+ },
+ {
+  "id": "p58",
+  "line": [
+   0,
+   2,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 2,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p58",
+  "line": [
+   0,
+   2,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 4,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p59",
+  "line": [
+   0,
+   8,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 14,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p59",
+  "line": [
+   0,
+   8,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 19,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p59",
+  "line": [
+   3,
+   4,
+   1
+  ],
+  "collisions": [
+   "-1/2",
+   "0"
+  ],
+  "events": 20,
+  "all": false,
+  "solutions": {
+   "-1": [
+    "AI/DI",
+    "AJ/GI",
+    "CE/GI",
+    "theta"
+   ]
+  },
+  "primary": false,
+  "outside": []
+ },
+ {
+  "id": "p60",
+  "line": [
+   3,
+   4,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 1,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p60",
+  "line": [
+   3,
+   4,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 0,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p61",
+  "line": [
+   3,
+   4,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 29,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p61",
+  "line": [
+   3,
+   4,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 46,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p62",
+  "line": [
+   1,
+   4,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1/2",
+   "1"
+  ],
+  "events": 17,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p62",
+  "line": [
+   1,
+   4,
+   1
+  ],
+  "collisions": [
+   "-1/2",
+   "0"
+  ],
+  "events": 20,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p63",
+  "line": [
+   2,
+   6,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 2,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p63",
+  "line": [
+   2,
+   6,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 6,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p63",
+  "line": [
+   3,
+   6,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 4,
+  "all": false,
+  "solutions": {
+   "-1": [
+    "CG/GH",
+    "EJ/GH",
+    "theta"
+   ]
+  },
+  "primary": false,
+  "outside": []
+ },
+ {
+  "id": "p63",
+  "line": [
+   4,
+   6,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 4,
+  "all": false,
+  "solutions": {
+   "1/2": [
+    "CG/GH",
+    "DJ/GH",
+    "theta"
+   ]
+  },
+  "primary": false,
+  "outside": []
+ },
+ {
+  "id": "p64",
+  "line": [
+   1,
+   2,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 22,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p64",
+  "line": [
+   1,
+   2,
+   1
+  ],
+  "collisions": [
+   "-1/2",
+   "0"
+  ],
+  "events": 25,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p65",
+  "line": [
+   0,
+   1,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 0,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p65",
+  "line": [
+   0,
+   1,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 2,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p66",
+  "line": [
+   2,
+   4,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 3,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p66",
+  "line": [
+   2,
+   4,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 12,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p67",
+  "line": [
+   0,
+   3,
+   1
+  ],
+  "collisions": [
+   "0",
+   "2"
+  ],
+  "events": 16,
+  "all": false,
+  "solutions": {
+   "1": [
+    "BG/DH",
+    "FI/DH",
+    "AB/DG",
+    "theta"
+   ]
+  },
+  "primary": false,
+  "outside": []
+ },
+ {
+  "id": "p67",
+  "line": [
+   1,
+   6,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 18,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p67",
+  "line": [
+   1,
+   6,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 25,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p68",
+  "line": [
+   3,
+   8,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 5,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p68",
+  "line": [
+   3,
+   8,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 2,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p69",
+  "line": [
+   0,
+   4,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1",
+   "2"
+  ],
+  "events": 4,
+  "all": false,
+  "solutions": {
+   "-1": [
+    "DE/GH",
+    "FI/GH",
+    "theta"
+   ]
+  },
+  "primary": false,
+  "outside": []
+ },
+ {
+  "id": "p69",
+  "line": [
+   0,
+   5,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 7,
+  "all": false,
+  "solutions": {
+   "-1": [
+    "DE/GH",
+    "EI/GH",
+    "theta"
+   ]
+  },
+  "primary": false,
+  "outside": []
+ },
+ {
+  "id": "p69",
+  "line": [
+   3,
+   4,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 3,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p69",
+  "line": [
+   3,
+   4,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 1,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p69",
+  "line": [
+   4,
+   5,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 4,
+  "all": false,
+  "solutions": {
+   "1/2": [
+    "DE/GH",
+    "AI/GH",
+    "theta"
+   ]
+  },
+  "primary": false,
+  "outside": []
+ },
+ {
+  "id": "p70",
+  "line": [
+   2,
+   7,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 21,
+  "all": false,
+  "solutions": {
+   "1/2": [
+    "CH/HI",
+    "EJ/BI",
+    "BH/BI",
+    "theta"
+   ]
+  },
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p70",
+  "line": [
+   2,
+   7,
+   1
+  ],
+  "collisions": [
+   "-2",
+   "0",
+   "1",
+   "2"
+  ],
+  "events": 20,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p70",
+  "line": [
+   4,
+   7,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 27,
+  "all": false,
+  "solutions": {
+   "-1": [
+    "CH/HI",
+    "CJ/BI",
+    "BH/BI",
+    "theta"
+   ]
+  },
+  "primary": false,
+  "outside": []
+ },
+ {
+  "id": "p71",
+  "line": [
+   3,
+   6,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 14,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p71",
+  "line": [
+   3,
+   6,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 18,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p72",
+  "line": [
+   4,
+   5,
+   0
+  ],
+  "collisions": [
+   "0",
+   "1"
+  ],
+  "events": 4,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ },
+ {
+  "id": "p72",
+  "line": [
+   4,
+   5,
+   1
+  ],
+  "collisions": [
+   "0"
+  ],
+  "events": 0,
+  "all": false,
+  "solutions": {},
+  "primary": true,
+  "outside": []
+ }
+]

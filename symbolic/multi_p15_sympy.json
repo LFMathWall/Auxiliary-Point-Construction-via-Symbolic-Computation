@@ -1,0 +1,99 @@
+{
+ "id": "p15",
+ "mode": "perp",
+ "kind": "multi",
+ "templates": [
+  [
+   0,
+   1,
+   "line"
+  ],
+  [
+   3,
+   5,
+   "rot"
+  ]
+ ],
+ "backend": "Ring",
+ "parameters": [
+  "t0",
+  "t1"
+ ],
+ "relations": [],
+ "vertices": 535,
+ "edges": 77331,
+ "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+ "closed": [
+  {
+   "zero": [
+    "t0**3*t1**2 - t0**3*t1 - 3*t0**2*t1**2/2 + 3*t0**2*t1/2 + t0*t1**2/2 - t0*t1/2",
+    "t0**2*t1**3 - t0**2*t1 - t0*t1**3 + t0*t1"
+   ],
+   "nonzero": "1"
+  }
+ ],
+ "proofs": [
+  {
+   "parameters": [
+    "1/2",
+    "-1"
+   ],
+   "programs": [
+    [
+     0,
+     1,
+     1,
+     0,
+     2
+    ],
+    [
+     3,
+     5,
+     0,
+     -1,
+     1
+    ]
+   ],
+   "path": [
+    [
+     [
+      4,
+      6
+     ],
+     [
+      5,
+      6
+     ]
+    ],
+    [
+     [
+      3,
+      8
+     ],
+     [
+      5,
+      6
+     ]
+    ],
+    [
+     [
+      0,
+      9
+     ],
+     [
+      5,
+      6
+     ]
+    ],
+    null
+   ],
+   "defs": [
+    "EGI",
+    "FIJ",
+    "DGJ"
+   ]
+  }
+ ],
+ "unresolved_branches": 4,
+ "seconds": 33.834
+}

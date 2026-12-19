@@ -1,0 +1,93 @@
+{
+ "id": "c4",
+ "mode": "circle",
+ "kind": "multi",
+ "templates": [
+  [
+   1,
+   3,
+   "rot"
+  ]
+ ],
+ "backend": "Ring",
+ "parameters": [
+  "t0"
+ ],
+ "relations": [],
+ "vertices": 293,
+ "edges": 12968,
+ "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+ "closed": [
+  {
+   "zero": [
+    "t0**4 - t0**3/2 - t0**2 + t0/2"
+   ],
+   "nonzero": "1"
+  }
+ ],
+ "proofs": [
+  {
+   "parameters": [
+    "-1"
+   ],
+   "programs": [
+    [
+     1,
+     3,
+     0,
+     -1,
+     1
+    ]
+   ],
+   "path": [
+    [
+     [
+      5,
+      8
+     ],
+     [
+      3,
+      5
+     ]
+    ],
+    [
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      3
+     ]
+    ],
+    [
+     [
+      5,
+      9
+     ],
+     [
+      3,
+      9
+     ]
+    ],
+    [
+     [
+      7,
+      8
+     ],
+     [
+      3,
+      7
+     ]
+    ]
+   ],
+   "defs": [
+    "DFI",
+    "DFJ",
+    "HIJ"
+   ]
+  }
+ ],
+ "unresolved_branches": 0,
+ "seconds": 17.403
+}

@@ -1,0 +1,30 @@
+test_boundary (test_symbolic.Multivariate) ... ok
+test_multivariate_horn (test_symbolic.Multivariate) ... ok
+test_sparse_affine_domain (test_symbolic.Multivariate) ... ok
+test_two_routes (test_symbolic.Multivariate) ... ok
+test_budget (test_symbolic.Propagation) ... ok
+test_geometric_root (test_symbolic.Propagation) ... ok
+test_graph_vs_pointwise (test_symbolic.Propagation) ... ok
+test_horn_no_mixing (test_symbolic.Propagation) ... ok
+test_minimal_factors (test_symbolic.Propagation) ... ok
+test_boundary (test_symbolic.SingularMultivariate) ... ok
+test_multivariate_horn (test_symbolic.SingularMultivariate) ... ok
+test_rational_coefficient_after_power (test_symbolic.SingularMultivariate) ... ok
+test_sparse_affine_domain (test_symbolic.SingularMultivariate) ... ok
+test_sympy_differential_grid (test_symbolic.SingularMultivariate) ... ok
+test_two_routes (test_symbolic.SingularMultivariate) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.323s
+
+OK
+2.929s viable vertices 517
+588.153s direct edges 23955
+858.512s source reachability complete
+1016.331s Horn complete
+1016.331s closed branches 1
+1018.871s proofs 2
+{'calls': {'gb': 59312, 'intersection': 9045, 'eliminate': 0, 'reduce': 14052}, 'singular_seconds': 787.511}
+real 1019.25
+user 1016.69
+sys 2.85

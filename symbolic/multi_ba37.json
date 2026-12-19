@@ -1,0 +1,119 @@
+{
+ "id": "ba37",
+ "mode": "angle",
+ "kind": "multi",
+ "templates": [
+  [
+   2,
+   7,
+   "rot"
+  ],
+  [
+   5,
+   9,
+   "line"
+  ]
+ ],
+ "backend": "SingularRing",
+ "parameters": [
+  "t0",
+  "t1"
+ ],
+ "relations": [],
+ "vertices": 815,
+ "edges": 118666,
+ "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+ "closed": [
+  {
+   "zero": [
+    "2*t0**3*t1**4 - 3*t0**3*t1**3 + t0**3*t1**2 - 4*t0**2*t1**4 + 8*t0**2*t1**3 - 5*t0**2*t1**2 + t0**2*t1 + 2*t0*t1**4 - 5*t0*t1**3 + 4*t0*t1**2 - t0*t1",
+    "t0**4*t1**3 - t0**4*t1**2 - 4*t0**3*t1**3 + 5*t0**3*t1**2 - t0**3*t1 + 5*t0**2*t1**3 - 8*t0**2*t1**2 + 3*t0**2*t1 - 2*t0*t1**3 + 4*t0*t1**2 - 2*t0*t1"
+   ],
+   "nonzero": "1"
+  }
+ ],
+ "proofs": [
+  {
+   "parameters": [
+    "2",
+    "1/2"
+   ],
+   "programs": [
+    [
+     2,
+     7,
+     0,
+     2,
+     1
+    ],
+    [
+     5,
+     9,
+     1,
+     0,
+     2
+    ]
+   ],
+   "path": [
+    [
+     [
+      0,
+      5
+     ],
+     [
+      2,
+      7
+     ]
+    ],
+    [
+     [
+      0,
+      1
+     ],
+     [
+      2,
+      5
+     ]
+    ],
+    [
+     [
+      0,
+      1
+     ],
+     [
+      2,
+      10
+     ]
+    ],
+    [
+     [
+      0,
+      1
+     ],
+     [
+      4,
+      9
+     ]
+    ],
+    [
+     [
+      3,
+      4
+     ],
+     [
+      6,
+      7
+     ]
+    ]
+   ],
+   "defs": [
+    "EFH",
+    "HJK",
+    "DFK",
+    "EGJ"
+   ]
+  }
+ ],
+ "unresolved_branches": 5,
+ "seconds": 169.337
+}

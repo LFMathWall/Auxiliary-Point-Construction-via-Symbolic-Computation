@@ -1,0 +1,76 @@
+{
+ "id": "p4",
+ "mode": "perp",
+ "kind": "multi",
+ "templates": [
+  [
+   1,
+   6,
+   "plane"
+  ]
+ ],
+ "backend": "Ring",
+ "parameters": [
+  "u0",
+  "v0"
+ ],
+ "relations": [],
+ "vertices": 275,
+ "edges": 9667,
+ "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+ "closed": [
+  {
+   "zero": [
+    "u0**4 - u0**3 - 4*u0**2 + 4*u0",
+    "v0"
+   ],
+   "nonzero": "1"
+  }
+ ],
+ "proofs": [
+  {
+   "parameters": [
+    "-2",
+    "0"
+   ],
+   "programs": [
+    [
+     1,
+     6,
+     -2,
+     0,
+     1
+    ]
+   ],
+   "path": [
+    [
+     [
+      3,
+      5
+     ],
+     [
+      4,
+      6
+     ]
+    ],
+    [
+     [
+      3,
+      5
+     ],
+     [
+      3,
+      8
+     ]
+    ],
+    null
+   ],
+   "defs": [
+    "DEI",
+    "FGI"
+   ]
+  }
+ ],
+ "unresolved_branches": 0,
+ "seconds": 8.031
+}

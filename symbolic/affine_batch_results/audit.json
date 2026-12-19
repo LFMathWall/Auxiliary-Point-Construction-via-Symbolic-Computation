@@ -1,0 +1,73 @@
+{
+ "tasks": 6,
+ "audited": 3,
+ "status": {
+  "existing": 2,
+  "timeout": 3,
+  "completed": 1
+ },
+ "matched": 3,
+ "missing_constructions": 0,
+ "new_constructions": 0,
+ "verified_proofs": 2,
+ "replayed_edges": 4,
+ "records": [
+  {
+   "id": "p1",
+   "status": "existing",
+   "proofs": 0,
+   "vertices": 517,
+   "edges": 23772,
+   "reference": 0,
+   "recovered": 0,
+   "missing": [],
+   "extra": [],
+   "replayed_edges": 0
+  },
+  {
+   "id": "p3",
+   "status": "timeout",
+   "seconds": 2400.019,
+   "returncode": -15
+  },
+  {
+   "id": "p4",
+   "status": "existing",
+   "proofs": 2,
+   "vertices": 517,
+   "edges": 23955,
+   "reference": 2,
+   "recovered": 2,
+   "missing": [],
+   "extra": [],
+   "replayed_edges": 4
+  },
+  {
+   "id": "p5",
+   "status": "timeout",
+   "seconds": 2400.012,
+   "returncode": -15
+  },
+  {
+   "id": "p6",
+   "status": "timeout",
+   "seconds": 2400.012,
+   "returncode": -15
+  },
+  {
+   "id": "p7",
+   "status": "completed",
+   "seconds": 596.177,
+   "returncode": 0,
+   "proofs": 0,
+   "vertices": 513,
+   "edges": 21755,
+   "branches": 1,
+   "reference": 0,
+   "recovered": 0,
+   "missing": [],
+   "extra": [],
+   "replayed_edges": 0
+  }
+ ]
+}

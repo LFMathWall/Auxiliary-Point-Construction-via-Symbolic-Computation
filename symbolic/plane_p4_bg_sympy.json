@@ -1,0 +1,82 @@
+{
+ "id": "p4",
+ "kind": "plane",
+ "parameters": [
+  "u",
+  "v"
+ ],
+ "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+ "records": [
+  {
+   "id": "p4",
+   "kind": "plane",
+   "anchors": [
+    1,
+    6
+   ],
+   "backend": "Ring",
+   "parameters": [
+    "u",
+    "v"
+   ],
+   "construction": "P = Xi + (u + i*v)*(Xj-Xi)",
+   "vertices": 275,
+   "edges": 9667,
+   "closed": [
+    {
+     "zero": [
+      "u**4 - u**3 - 4*u**2 + 4*u",
+      "v"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [
+    {
+     "parameters": [
+      "-2",
+      "0"
+     ],
+     "d": [
+      1,
+      6,
+      -2,
+      0,
+      1
+     ],
+     "path": [
+      [
+       [
+        3,
+        5
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        3,
+        5
+       ],
+       [
+        3,
+        8
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "DEI",
+      "FGI"
+     ]
+    }
+   ],
+   "seconds": 9.167
+  }
+ ],
+ "proofs": 1,
+ "seconds": 9.167,
+ "wall_seconds": 9.169
+}

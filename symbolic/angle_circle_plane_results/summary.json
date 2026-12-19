@@ -1,0 +1,61 @@
+{
+ "tasks": 5,
+ "selected": 36,
+ "solver": "multi",
+ "modes": [
+  "angle"
+ ],
+ "selected_seconds": 2837.952,
+ "records": [
+  {
+   "id": "a1",
+   "status": "completed",
+   "seconds": 952.421,
+   "returncode": 0,
+   "proofs": 0,
+   "templates": 56,
+   "successful_templates": 0,
+   "solver_seconds": 951.568
+  },
+  {
+   "id": "a2",
+   "status": "completed",
+   "seconds": 693.909,
+   "returncode": 0,
+   "proofs": 0,
+   "templates": 56,
+   "successful_templates": 0,
+   "solver_seconds": 693.234
+  },
+  {
+   "id": "a3",
+   "status": "completed",
+   "seconds": 600.208,
+   "returncode": 0,
+   "proofs": 0,
+   "templates": 56,
+   "successful_templates": 0,
+   "solver_seconds": 599.458
+  },
+  {
+   "id": "a4",
+   "status": "completed",
+   "seconds": 1346.292,
+   "returncode": 0,
+   "proofs": 6,
+   "templates": 72,
+   "successful_templates": 6,
+   "solver_seconds": 1345.328
+  },
+  {
+   "id": "a5",
+   "status": "completed",
+   "seconds": 1543.832,
+   "returncode": 0,
+   "proofs": 0,
+   "templates": 72,
+   "successful_templates": 0,
+   "solver_seconds": 1542.879
+  }
+ ]
+}

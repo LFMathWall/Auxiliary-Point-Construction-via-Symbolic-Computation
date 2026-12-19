@@ -1,0 +1,232 @@
+[
+ {
+  "id": "p15",
+  "templates": [
+   [
+    0,
+    1,
+    0
+   ],
+   [
+    3,
+    5,
+    1
+   ]
+  ],
+  "relations": [
+   "3*u + v"
+  ],
+  "vertices": 5,
+  "edges": 2,
+  "solution": [],
+  "proofs": [],
+  "ratio": -3
+ },
+ {
+  "id": "p15",
+  "templates": [
+   [
+    0,
+    1,
+    0
+   ],
+   [
+    3,
+    5,
+    1
+   ]
+  ],
+  "relations": [
+   "2*u + v"
+  ],
+  "vertices": 5,
+  "edges": 3,
+  "solution": [
+   {
+    "zero": [
+     "u - 1/2",
+     "v + 1"
+    ],
+    "nonzero": "1"
+   }
+  ],
+  "proofs": [
+   {
+    "parameters": [
+     "1/2",
+     "-1"
+    ],
+    "program": [
+     [
+      0,
+      1,
+      1,
+      0,
+      2
+     ],
+     [
+      3,
+      5,
+      0,
+      -1,
+      1
+     ]
+    ],
+    "path": [
+     [
+      [
+       4,
+       6
+      ],
+      [
+       5,
+       6
+      ]
+     ],
+     [
+      [
+       3,
+       8
+      ],
+      [
+       5,
+       6
+      ]
+     ],
+     [
+      [
+       0,
+       9
+      ],
+      [
+       5,
+       6
+      ]
+     ],
+     null
+    ],
+    "defs": [
+     "EGI",
+     "FIJ",
+     "DGJ"
+    ]
+   }
+  ],
+  "ratio": -2
+ },
+ {
+  "id": "p15",
+  "templates": [
+   [
+    0,
+    1,
+    0
+   ],
+   [
+    3,
+    5,
+    1
+   ]
+  ],
+  "relations": [
+   "u + v"
+  ],
+  "vertices": 5,
+  "edges": 2,
+  "solution": [],
+  "proofs": [],
+  "ratio": -1
+ },
+ {
+  "id": "p15",
+  "templates": [
+   [
+    0,
+    1,
+    0
+   ],
+   [
+    3,
+    5,
+    1
+   ]
+  ],
+  "relations": [
+   "v"
+  ],
+  "vertices": 4,
+  "edges": 2,
+  "solution": [],
+  "proofs": [],
+  "ratio": 0
+ },
+ {
+  "id": "p15",
+  "templates": [
+   [
+    0,
+    1,
+    0
+   ],
+   [
+    3,
+    5,
+    1
+   ]
+  ],
+  "relations": [
+   "-u + v"
+  ],
+  "vertices": 5,
+  "edges": 4,
+  "solution": [],
+  "proofs": [],
+  "ratio": 1
+ },
+ {
+  "id": "p15",
+  "templates": [
+   [
+    0,
+    1,
+    0
+   ],
+   [
+    3,
+    5,
+    1
+   ]
+  ],
+  "relations": [
+   "-2*u + v"
+  ],
+  "vertices": 4,
+  "edges": 2,
+  "solution": [],
+  "proofs": [],
+  "ratio": 2
+ },
+ {
+  "id": "p15",
+  "templates": [
+   [
+    0,
+    1,
+    0
+   ],
+   [
+    3,
+    5,
+    1
+   ]
+  ],
+  "relations": [
+   "-3*u + v"
+  ],
+  "vertices": 5,
+  "edges": 2,
+  "solution": [],
+  "proofs": [],
+  "ratio": 3
+ }
+]

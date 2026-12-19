@@ -1,0 +1,12 @@
+{
+ "id": "hc20",
+ "mode": "circle",
+ "tasks": "../data/external/fresh.json",
+ "templates": [[4, 5, "line"], [3, 9, "line"]],
+ "backend": "SingularRing",
+ "status": "timeout",
+ "timeout_seconds": 1800,
+ "proofs": null,
+ "audit": "not_run",
+ "note": "The solver was stopped at the background time limit; multi_hc20.json is empty and is not a completed result."
+}

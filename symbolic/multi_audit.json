@@ -1,0 +1,211 @@
+{
+ "cases": 9,
+ "fixed_cases": 3,
+ "planar_cases": 3,
+ "sequential_external_cases": 2,
+ "additional_recovery_cases": 1,
+ "exact_matches": 8,
+ "replayed_edges": 29,
+ "records": [
+  {
+   "id": "a4",
+   "mode": "angle",
+   "variant": "fixed",
+   "templates": [
+    [
+     0,
+     1,
+     "rot"
+    ]
+   ],
+   "parameters": [
+    "-1"
+   ],
+   "replayed_edges": 3,
+   "seconds": 7.231,
+   "unresolved_branches": 0
+  },
+  {
+   "id": "c4",
+   "mode": "circle",
+   "variant": "fixed",
+   "templates": [
+    [
+     1,
+     3,
+     "rot"
+    ]
+   ],
+   "parameters": [
+    "-1"
+   ],
+   "replayed_edges": 3,
+   "seconds": 17.403,
+   "unresolved_branches": 0
+  },
+  {
+   "id": "p15",
+   "mode": "perp",
+   "variant": "fixed",
+   "templates": [
+    [
+     0,
+     1,
+     "line"
+    ],
+    [
+     3,
+     5,
+     "rot"
+    ]
+   ],
+   "parameters": [
+    "1/2",
+    "-1"
+   ],
+   "replayed_edges": 3,
+   "seconds": 21.247,
+   "unresolved_branches": 4
+  },
+  {
+   "id": "a4",
+   "mode": "angle",
+   "variant": "plane",
+   "templates": [
+    [
+     0,
+     1,
+     "plane"
+    ]
+   ],
+   "parameters": [
+    "0",
+    "-1"
+   ],
+   "replayed_edges": 3,
+   "seconds": 11.333,
+   "unresolved_branches": 0
+  },
+  {
+   "id": "c4",
+   "mode": "circle",
+   "variant": "plane",
+   "templates": [
+    [
+     1,
+     3,
+     "plane"
+    ]
+   ],
+   "parameters": [
+    "0",
+    "-1"
+   ],
+   "replayed_edges": 3,
+   "seconds": 27.404,
+   "unresolved_branches": 0
+  },
+  {
+   "id": "p15",
+   "mode": "perp",
+   "variant": "plane",
+   "templates": [
+    [
+     0,
+     1,
+     "plane"
+    ],
+    [
+     3,
+     5,
+     "plane"
+    ]
+   ],
+   "parameters": [
+    "1/2",
+    "0",
+    "0",
+    "-1"
+   ],
+   "replayed_edges": 3,
+   "seconds": 226.908,
+   "unresolved_branches": 14
+  },
+  {
+   "id": "ba37",
+   "mode": "angle",
+   "variant": "sequential",
+   "templates": [
+    [
+     2,
+     7,
+     "rot"
+    ],
+    [
+     5,
+     9,
+     "line"
+    ]
+   ],
+   "parameters": [
+    "2",
+    "1/2"
+   ],
+   "replayed_edges": 4,
+   "seconds": 169.337,
+   "unresolved_branches": 5
+  },
+  {
+   "id": "hc19",
+   "mode": "circle",
+   "variant": "sequential",
+   "templates": [
+    [
+     1,
+     7,
+     "rot"
+    ],
+    [
+     3,
+     9,
+     "line"
+    ]
+   ],
+   "parameters": [
+    "1",
+    "2"
+   ],
+   "replayed_edges": 4,
+   "seconds": 562.945,
+   "unresolved_branches": 4
+  },
+  {
+   "id": "c15",
+   "mode": "circle",
+   "variant": "recovered",
+   "templates": [
+    [
+     2,
+     8,
+     "rot"
+    ]
+   ],
+   "parameters": [
+    "1/2"
+   ],
+   "path_match": false,
+   "defs_match": false,
+   "exact_match": false,
+   "replayed_edges": 3,
+   "seconds": 16.545,
+   "unresolved_branches": 0
+  }
+ ],
+ "p15_backend_differential": {
+  "same_proofs": true,
+  "singular_seconds": 21.247,
+  "sympy_seconds": 33.834,
+  "singular_unresolved": 4,
+  "sympy_unresolved": 4
+ }
+}

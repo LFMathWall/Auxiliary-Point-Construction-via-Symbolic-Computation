@@ -1,0 +1,108 @@
+{
+ "id": "p15",
+ "mode": "perp",
+ "kind": "multi",
+ "templates": [
+  [
+   0,
+   1,
+   "plane"
+  ],
+  [
+   3,
+   5,
+   "plane"
+  ]
+ ],
+ "backend": "SingularRing",
+ "parameters": [
+  "u0",
+  "v0",
+  "u1",
+  "v1"
+ ],
+ "relations": [],
+ "vertices": 727,
+ "edges": 100805,
+ "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+ "closed": [
+  {
+   "zero": [
+    "v0*v1**2 - v0*v1",
+    "u1*v0*v1",
+    "u1**2*v0 - u1*v0",
+    "u0**2*v1**3 - u0**2*v1 - u0*v1**3 + u0*v1",
+    "u0**2*u1*v1 - u0*u1*v1",
+    "u0**2*u1**2 - u0**2*u1 - u0*u1**2 + u0*u1",
+    "2*u0**3*v1**2 - 2*u0**3*v1 - 3*u0**2*v1**2 + 3*u0**2*v1 + u0*v1**2 - u0*v1"
+   ],
+   "nonzero": "1"
+  }
+ ],
+ "proofs": [
+  {
+   "parameters": [
+    "1/2",
+    "0",
+    "0",
+    "-1"
+   ],
+   "programs": [
+    [
+     0,
+     1,
+     1,
+     0,
+     2
+    ],
+    [
+     3,
+     5,
+     0,
+     -1,
+     1
+    ]
+   ],
+   "path": [
+    [
+     [
+      4,
+      6
+     ],
+     [
+      5,
+      6
+     ]
+    ],
+    [
+     [
+      3,
+      8
+     ],
+     [
+      5,
+      6
+     ]
+    ],
+    [
+     [
+      0,
+      9
+     ],
+     [
+      5,
+      6
+     ]
+    ],
+    null
+   ],
+   "defs": [
+    "EGI",
+    "FIJ",
+    "DGJ"
+   ]
+  }
+ ],
+ "unresolved_branches": 14,
+ "seconds": 226.908
+}
