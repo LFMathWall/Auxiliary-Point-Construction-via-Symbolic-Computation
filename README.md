@@ -35,6 +35,8 @@ SINGULAR=/path/to/Singular python3 plane.py --id p4 --engine singular --jobs 2 >
 python3 audit_plane.py ../results/plane_p4_all.json
 ```
 
+数学原理的中文排版文档见 [《基于符号计算的几何辅助点构造：数学原理》PDF](docs/math_principle.pdf)。
+
 更多算法说明、实验定义、复现命令和限制见 [docs/experiments.md](docs/experiments.md)。
 
 ## 独立核验与可读证明
@@ -62,14 +64,16 @@ python3 render_batch_proof.py ../results/angle_circle_plane_results/a4.json
 └── LICENSE
 ```
 
-`results/plane_batch_results/`、`results/perpendicular_multi_plane_results/` 和 `results/angle_circle_plane_results/` 包含提交时的已落盘快照。仍在运行或已超时的任务不计入成功数；最终统计应以各目录最后的 `summary.json`、有效结果 JSON 和独立审计为准。空的进行中输出没有纳入本快照。
+当前已落盘快照包括 `results/plane_batch_results/` 和 `results/angle_circle_plane_results/`；其他未纳入目录不计入本快照。仍在运行或已超时的任务不计入成功数；最终统计应以各目录最后的 `summary.json`、有效结果 JSON 和独立审计为准。空的进行中输出没有纳入本快照。
 
-完整回归会使用上述目录：
+单点与旧双点求解器的回归：
 
 ```sh
 cd symbolic
 JOBS=3 sh reproduce.sh
 ```
+
+该脚本不运行旧 `plane`、统一 `multi`、辅助点的一般参数化或证明渲染批次；这些实验的命令见 [docs/experiments.md](docs/experiments.md)。
 
 ## License
 
