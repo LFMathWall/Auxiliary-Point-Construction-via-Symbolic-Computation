@@ -3,10 +3,8 @@ import argparse
 from fractions import Fraction
 import json
 from pathlib import Path
-import sys
 
 ROOT = Path(__file__).resolve().parent.parent
-sys.path.insert(0, str(ROOT / 'data'))
 from replay import verify
 
 
@@ -19,7 +17,7 @@ def main():
     rows = json.loads((ROOT / 'data/tasks.json').read_text())
     row = next(row for row in rows if row['id'] == 'p4')
     previous = next(
-        json.loads(line) for line in (ROOT / 'symbolic/results.jsonl').read_text().splitlines()
+        json.loads(line) for line in (ROOT / 'results/results.jsonl').read_text().splitlines()
         if json.loads(line)['id'] == 'p4'
     )
     expected = set()

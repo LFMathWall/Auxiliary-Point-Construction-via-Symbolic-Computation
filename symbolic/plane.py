@@ -14,7 +14,6 @@ from ideals import Ring
 from propagate import horn, link, reachable, witness
 from two import constraints
 
-sys.path.insert(0, str(ROOT / 'data'))
 from replay import verify
 
 u, v = sp.symbols('u v', real=True)

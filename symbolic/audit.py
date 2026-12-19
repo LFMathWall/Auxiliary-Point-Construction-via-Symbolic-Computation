@@ -1,18 +1,18 @@
 """Post-solve differential checks and independent sparse coordinate replay."""
-import sys
 import json
 from collections import Counter
 from fractions import Fraction as Q
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-ANG = HERE.parent/'data'
-sys.path.insert(0, str(ANG))
+ROOT = HERE.parent
+DATA = ROOT/'data'
+RESULTS = ROOT/'results'
 from verify import verify
 
 
 def read(name):
-    return json.loads((ANG/name).read_text())
+    return json.loads((DATA/name).read_text())
 
 
 def replay(row, record, answer):
@@ -44,7 +44,7 @@ def replay(row, record, answer):
 
 def main():
     rows = {r['id']: r for r in read('tasks.json')}
-    prior = read('lines.json') + list(map(json.loads, (ANG/'extra_lines.jsonl').read_text().splitlines()))
+    prior = read('lines.json') + list(map(json.loads, (DATA/'extra_lines.jsonl').read_text().splitlines()))
     reference = {(v['id'], tuple(v['line'])): v for v in prior}
     assert len(reference) == len(prior)
     grid = read('proofs.json')
@@ -53,7 +53,7 @@ def main():
     positive = set()
     counts = Counter()
     witnesses = []
-    for res in map(json.loads, (HERE/'results.jsonl').read_text().splitlines()):
+    for res in map(json.loads, (RESULTS/'results.jsonl').read_text().splitlines()):
         name = res['id']
         assert name not in seen_ids and not res['already']
         seen_ids.add(name)
@@ -88,7 +88,7 @@ def main():
     assert seen == set(reference) and seen_ids == set(rows)
     counts.update(tasks=len(rows), templates=len(seen), solved=len(positive))
     print(dict(counts))
-    (HERE/'certificates.json').write_text(json.dumps(witnesses, indent=1)+'\n')
+    (RESULTS/'certificates.json').write_text(json.dumps(witnesses, indent=1)+'\n')
 
 
 if __name__ == '__main__':

@@ -15,7 +15,7 @@ def main():
     summary = json.loads((args.output / 'summary.json').read_text())
     rows = {row['id']: row for row in json.loads(args.tasks.read_text())}
     previous = {}
-    for line in (ROOT / 'symbolic/results.jsonl').read_text().splitlines():
+    for line in (ROOT / 'results/results.jsonl').read_text().splitlines():
         record = json.loads(line)
         previous[record['id']] = record
     reports = []

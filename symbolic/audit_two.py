@@ -35,7 +35,7 @@ def evaluate():
         results.append(r)
     print('distinct templates',len(cases),'nonempty',sum(bool(r['solution']) for r in results),
           'programs',count,'same denominator',restricted,'recovered',hits)
-    (ROOT/'symbolic/two_results.json').write_text(json.dumps(results,indent=1)+'\n')
+    (ROOT/'results/two_results.json').write_text(json.dumps(results,indent=1)+'\n')
 
 
 if __name__ == '__main__':

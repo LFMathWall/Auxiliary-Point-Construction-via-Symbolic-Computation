@@ -1,11 +1,11 @@
 {
- "tasks": 5,
+ "tasks": 9,
  "selected": 36,
  "solver": "multi",
  "modes": [
   "angle"
  ],
- "selected_seconds": 2837.952,
+ "selected_seconds": 5150.969,
  "records": [
   {
    "id": "a1",
@@ -56,6 +56,42 @@
    "templates": 72,
    "successful_templates": 0,
    "solver_seconds": 1542.879
+  },
+  {
+   "id": "a6",
+   "status": "timeout",
+   "seconds": 2400.019,
+   "returncode": -15
+  },
+  {
+   "id": "a7",
+   "status": "completed",
+   "seconds": 1068.391,
+   "returncode": 0,
+   "proofs": 0,
+   "templates": 56,
+   "successful_templates": 0,
+   "solver_seconds": 1067.597
+  },
+  {
+   "id": "a8",
+   "status": "completed",
+   "seconds": 912.751,
+   "returncode": 0,
+   "proofs": 0,
+   "templates": 56,
+   "successful_templates": 0,
+   "solver_seconds": 912.047
+  },
+  {
+   "id": "a9",
+   "status": "completed",
+   "seconds": 452.233,
+   "returncode": 0,
+   "proofs": 0,
+   "templates": 56,
+   "successful_templates": 0,
+   "solver_seconds": 451.608
   }
  ]
 }

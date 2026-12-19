@@ -193,12 +193,19 @@ def main():
     rows = [row for path in row_files if path.exists()
             for row in json.loads(path.read_text())]
     references = {json.loads(line)['id']: json.loads(line) for line in
-                  (ROOT / 'symbolic/results.jsonl').read_text().splitlines()}
+                  (ROOT / 'results/results.jsonl').read_text().splitlines()}
     for path in args.results:
+        path = path.resolve()
         result = normalize_result(json.loads(path.read_text()))
         if not result.get('proofs'):
             continue
-        output = path.with_name(f'{path.stem}_proof.md')
+        try:
+            relative = path.relative_to(ROOT / 'results')
+        except ValueError:
+            relative = Path(path.name)
+        output = (ROOT / 'readable_proofs' / relative.parent /
+                  f'{path.stem}_proof.md')
+        output.parent.mkdir(parents=True, exist_ok=True)
         if output.exists() and not args.force:
             print(f'kept {output}')
             continue

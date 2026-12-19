@@ -15,8 +15,8 @@ def single_program(reference):
 
 def main():
     rows = {row['id']: row for row in json.loads((ROOT/'data/tasks.json').read_text())}
-    certificates = json.loads((ROOT/'symbolic/certificates.json').read_text())
-    two_results = json.loads((ROOT/'symbolic/two_results.json').read_text())
+    certificates = json.loads((ROOT/'results/certificates.json').read_text())
+    two_results = json.loads((ROOT/'results/two_results.json').read_text())
     references = {
         'a4': next(r for r in certificates
                    if r['id'] == 'a4' and r['line'] == [0, 1, 1] and r['t'] == '-1'),
@@ -30,7 +30,7 @@ def main():
     filenames = {'a4': 'multi_a4.json', 'c4': 'multi_c4.json', 'p15': 'multi_p15.json'}
     reports = []
     for task_id, filename in filenames.items():
-        result = json.loads((ROOT/'symbolic'/filename).read_text())
+        result = json.loads((ROOT/'results'/filename).read_text())
         reference = references[task_id]
         expected = (reference['proofs'][0] if task_id == 'p15' else reference)
         expected_programs = expected['program'] if task_id == 'p15' else [single_program(expected)]
@@ -52,7 +52,7 @@ def main():
     planar_parameters = {'a4': ['0', '-1'], 'c4': ['0', '-1'],
                          'p15': ['1/2', '0', '0', '-1']}
     for task_id in ('a4', 'c4', 'p15'):
-        result = json.loads((ROOT/'symbolic'/f'multi_{task_id}_plane.json').read_text())
+        result = json.loads((ROOT/'results'/f'multi_{task_id}_plane.json').read_text())
         reference = references[task_id]
         expected = reference['proofs'][0] if task_id == 'p15' else reference
         expected_programs = expected['program'] if task_id == 'p15' else [single_program(expected)]
@@ -81,7 +81,7 @@ def main():
         row = next(r for r in json.loads((ROOT/task_file).read_text()) if r['id'] == task_id)
         expected = json.loads((ROOT/example_file).read_text())[task_id]
         expected_programs = json.loads((ROOT/rebound_file).read_text())[task_id]['program']
-        result = json.loads((ROOT/'symbolic'/f'multi_{task_id}.json').read_text())
+        result = json.loads((ROOT/'results'/f'multi_{task_id}.json').read_text())
         assert result['templates'] == templates and len(result['proofs']) == 1
         proof = result['proofs'][0]
         assert proof['parameters'] == expected['recovered']
@@ -97,7 +97,7 @@ def main():
     reports += external_reports
     alternative_reports = []
     task_id = 'c15'
-    result = json.loads((ROOT/'symbolic/multi_c15.json').read_text())
+    result = json.loads((ROOT/'results/multi_c15.json').read_text())
     expected = references[task_id]
     expected_programs = [single_program(expected)]
     assert len(result['proofs']) == 1
@@ -121,8 +121,8 @@ def main():
                   exact_matches=len(reports)+sum(r['exact_match'] for r in alternative_reports),
                   replayed_edges=sum(r['replayed_edges'] for r in all_reports),
                   records=all_reports)
-    singular = json.loads((ROOT/'symbolic/multi_p15.json').read_text())
-    sympy = json.loads((ROOT/'symbolic/multi_p15_sympy.json').read_text())
+    singular = json.loads((ROOT/'results/multi_p15.json').read_text())
+    sympy = json.loads((ROOT/'results/multi_p15_sympy.json').read_text())
     key = lambda result: [(p['parameters'], p['programs'], p['path'], p['defs'])
                           for p in result['proofs']]
     output['p15_backend_differential'] = dict(
@@ -131,7 +131,7 @@ def main():
         singular_unresolved=singular['unresolved_branches'],
         sympy_unresolved=sympy['unresolved_branches'])
     assert output['p15_backend_differential']['same_proofs']
-    (ROOT/'symbolic/multi_audit.json').write_text(json.dumps(output, indent=1)+'\n')
+    (ROOT/'results/multi_audit.json').write_text(json.dumps(output, indent=1)+'\n')
     print(json.dumps(output, indent=1))
 
 

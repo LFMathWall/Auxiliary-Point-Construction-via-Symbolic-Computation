@@ -31,11 +31,11 @@ python3 multi.py --id c4 --point 1 3 rot
 
 ```sh
 cd symbolic
-SINGULAR=/path/to/Singular python3 plane.py --id p4 --engine singular --jobs 2 > plane_p4_all.json
-python3 audit_plane.py plane_p4_all.json
+SINGULAR=/path/to/Singular python3 plane.py --id p4 --engine singular --jobs 2 > ../results/plane_p4_all.json
+python3 audit_plane.py ../results/plane_p4_all.json
 ```
 
-更多算法说明、实验定义、复现命令和限制见 [symbolic/README.md](symbolic/README.md)。
+更多算法说明、实验定义、复现命令和限制见 [docs/experiments.md](docs/experiments.md)。
 
 ## 独立核验与可读证明
 
@@ -44,29 +44,32 @@ cd symbolic
 python3 audit.py
 python3 audit_two.py
 python3 audit_multi.py
-python3 audit_affine.py affine_p4_singular.json
-python3 render_batch_proof.py angle_circle_plane_results/a4.json
+python3 audit_affine.py ../results/affine_p4_singular.json
+python3 render_batch_proof.py ../results/angle_circle_plane_results/a4.json
 ```
 
-核验器使用 Python `assert`，不要用 `python -O` 运行。`data/replay.py` 和 `data/verify.py` 使用稀疏整数坐标多项式独立重放证书；求解后的差分只用于比较参考构造，不参与参数搜索。渲染器把已验证结果翻译成中文题干、构造和证明，不替代独立重放或辅助点必要性审计。
+核验器使用 Python `assert`，不要用 `python -O` 运行。`symbolic/replay.py` 和 `symbolic/verify.py` 使用稀疏整数坐标多项式独立重放证书；求解后的差分只用于比较参考构造，不参与参数搜索。渲染器把已验证结果翻译成中文题干、构造和证明，统一写入 `readable_proofs/`，不替代独立重放或辅助点必要性审计。已有人工润色文档默认保留，只有显式使用 `--force` 才覆盖。
 
 ## 目录
 
 ```text
 .
-├── symbolic/                 # 求解器、符号传播、测试、结果、审计和中文证明
-├── data/
-│   ├── tasks.json            # 180 道合成原题
-│   ├── replay.py             # 通用稀疏整数独立重放器
-│   ├── verify.py             # 单点回归使用的重放器
-│   ├── lines.json 等         # 求解后差分所需的参考表
-│   ├── two/                  # 双点回归的原题与参考证书
-│   └── external/             # 外部数据集中的顺序双点回归输入
-├── requirements 见 symbolic/requirements.txt
+├── symbolic/          # 求解、符号传播、独立重放、审计、渲染与测试代码
+├── data/              # 原题、外部回归输入和求解后差分参考表
+├── results/           # JSON/JSONL 结果、日志、状态和机器审计
+├── readable_proofs/   # 渲染及人工润色后的中文题干与证明
+├── docs/              # 算法、实验说明和案例文章
 └── LICENSE
 ```
 
-`plane_batch_results/`、`perpendicular_multi_plane_results/` 和 `angle_circle_plane_results/` 包含提交时的已落盘快照。仍在运行或已超时的任务不计入成功数；最终统计应以各目录最后的 `summary.json`、有效结果 JSON 和独立审计为准。空的进行中输出没有纳入本快照。
+`results/plane_batch_results/`、`results/perpendicular_multi_plane_results/` 和 `results/angle_circle_plane_results/` 包含提交时的已落盘快照。仍在运行或已超时的任务不计入成功数；最终统计应以各目录最后的 `summary.json`、有效结果 JSON 和独立审计为准。空的进行中输出没有纳入本快照。
+
+完整回归会使用上述目录：
+
+```sh
+cd symbolic
+JOBS=3 sh reproduce.sh
+```
 
 ## License
 

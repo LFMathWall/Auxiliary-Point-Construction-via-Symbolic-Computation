@@ -5,13 +5,11 @@ from itertools import combinations, combinations_with_replacement
 import argparse
 from pathlib import Path
 import json
-import sys
 import sympy as sp
 from ideals import Ring
 from propagate import link, warshall, witness, horn
 
 ROOT = Path(__file__).resolve().parent.parent
-sys.path.insert(0, str(ROOT/'data'))
 from replay import verify
 
 u, v = sp.symbols('u v', real=True)

@@ -228,7 +228,8 @@ c15 本次运行使用 Singular 精确有理数后端，结果为：
 复现命令为：
 
 ```sh
-python3 multi.py --id c15 --point 2 8 rot --engine singular > multi_c15.json
+cd symbolic
+python3 multi.py --id c15 --point 2 8 rot --engine singular > ../results/multi_c15.json
 python3 audit_multi.py
 ```
 
@@ -246,9 +247,9 @@ python3 audit_multi.py
 
 ## 可复核材料
 
-- [统一求解器 `multi.py`](multi.py)
-- [c15 原始输出 `multi_c15.json`](multi_c15.json)
-- [统一差分审计 `audit_multi.py`](audit_multi.py)
-- [审计结果 `multi_audit.json`](multi_audit.json)
-- [独立重放器 `data/replay.py`](../data/replay.py)
+- [统一求解器 `multi.py`](../symbolic/multi.py)
+- [c15 原始输出 `multi_c15.json`](../results/multi_c15.json)
+- [统一差分审计 `audit_multi.py`](../symbolic/audit_multi.py)
+- [审计结果 `multi_audit.json`](../results/multi_audit.json)
+- [独立重放器 `symbolic/replay.py`](../symbolic/replay.py)
 - [原始任务数据 `data/tasks.json`](../data/tasks.json)

@@ -4,11 +4,9 @@ from fractions import Fraction
 import json
 import math
 from pathlib import Path
-import sys
 
 from affine import ROOT
 
-sys.path.insert(0, str(ROOT / 'data'))
 from replay import verify
 
 
@@ -86,7 +84,7 @@ if __name__ == '__main__':
     rows = json.loads((ROOT / 'data/tasks.json').read_text())
     row = next(row for row in rows if row['id'] == result['id'])
     reference = next(json.loads(line) for line in
-                     (ROOT / 'symbolic/results.jsonl').read_text().splitlines()
+                     (ROOT / 'results/results.jsonl').read_text().splitlines()
                      if json.loads(line)['id'] == result['id'])
     report = audit(result, row, reference)
     text = json.dumps(report, indent=1) + '\n'
