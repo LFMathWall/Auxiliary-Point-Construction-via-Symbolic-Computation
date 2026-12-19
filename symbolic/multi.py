@@ -311,6 +311,8 @@ def solve(row, templates, ring_class=Ring, verbose=False, relations=(), through_
     report['unresolved_branches'] = len(unresolved)
     report['seconds'] = round(perf_counter()-started, 3)
     stage(f'proofs {len(report["proofs"])}')
+    if hasattr(ring, 'close'):
+        ring.close()
     return report
 
 
@@ -345,7 +347,8 @@ def search(row, templates, ring_class=Ring, verbose=False, jobs=1, through_new=F
                    for n, (a, b) in enumerate(anchors)], ring_class, verbose, through_new)
             for anchors in product(*choices)]
     if jobs > 1:
-        with ProcessPoolExecutor(jobs) as pool:
+        options = {'max_tasks_per_child': 1} if sys.version_info >= (3, 11) else {}
+        with ProcessPoolExecutor(jobs, **options) as pool:
             records = list(pool.map(_solve_templates, work))
     else:
         records = list(map(_solve_templates, work))
@@ -370,7 +373,7 @@ if __name__ == '__main__':
     parser.add_argument('--id', required=True)
     parser.add_argument('--point', nargs=3, action='append', required=True,
                         metavar=('I', 'J', 'KIND'))
-    parser.add_argument('--engine', choices=('sympy', 'singular'), default='sympy')
+    parser.add_argument('--engine', choices=('sympy', 'singular', 'maple'), default='sympy')
     parser.add_argument('--jobs', type=int, default=1)
     parser.add_argument('--verbose', action='store_true')
     parser.add_argument('--through-new', action='store_true',
@@ -388,6 +391,9 @@ if __name__ == '__main__':
     if args.engine == 'singular':
         from singular_backend import SingularRing
         ring_class = SingularRing
+    elif args.engine == 'maple':
+        from maple_backend import MapleRing
+        ring_class = MapleRing
     automatic = any(i is None or j is None for i, j, _ in templates)
     result = (search(row, templates, ring_class, args.verbose, args.jobs, args.through_new)
               if automatic else solve(row, templates, ring_class, args.verbose,

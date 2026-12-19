@@ -48,12 +48,16 @@ def run_task(row, args):
             returncode = process.wait(timeout=args.timeout)
         except subprocess.TimeoutExpired:
             timed_out = True
-            os.killpg(process.pid, signal.SIGTERM)
-            try:
-                process.wait(timeout=10)
-            except subprocess.TimeoutExpired:
-                os.killpg(process.pid, signal.SIGKILL)
-                process.wait()
+            if os.name == 'nt':
+                subprocess.run(['taskkill', '/F', '/T', '/PID', str(process.pid)],
+                               capture_output=True)
+            else:
+                os.killpg(process.pid, signal.SIGTERM)
+                try:
+                    process.wait(timeout=10)
+                except subprocess.TimeoutExpired:
+                    os.killpg(process.pid, signal.SIGKILL)
+            process.wait()
             returncode = process.returncode
     seconds = time.perf_counter() - started
     result = valid_result(result_path, task_id, args.solver) if returncode == 0 else None
@@ -75,7 +79,7 @@ def main():
     parser.add_argument('--solver', choices=('plane', 'multi'), default='plane')
     parser.add_argument('--modes', nargs='+', choices=('perp', 'angle', 'circle'),
                         default=['perp'])
-    parser.add_argument('--engine', choices=('sympy', 'singular'), default='singular')
+    parser.add_argument('--engine', choices=('sympy', 'singular', 'maple'), default='singular')
     parser.add_argument('--jobs', type=int, default=4)
     parser.add_argument('--anchor-jobs', type=int, default=1)
     parser.add_argument('--timeout', type=float, default=2400)

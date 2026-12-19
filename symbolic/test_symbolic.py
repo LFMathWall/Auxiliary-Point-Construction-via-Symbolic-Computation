@@ -259,5 +259,47 @@ class SingularMultivariate(Multivariate):
                     self.assertEqual(x.contains(point),y.contains(point))
 
 
+@unittest.skipUnless(os.environ.get('MAPLE') or shutil.which('cmaple'),
+                     'install Maple for native backend tests')
+class MapleMultivariate(Multivariate):
+    def setUp(self):
+        from maple_backend import MapleRing
+        self.u,self.v = sp.symbols('u v', real=True)
+        self.r = MapleRing(self.u,self.v)
+
+    def tearDown(self):
+        self.r.close()
+
+    def test_rational_coefficient_after_power(self):
+        label = self.r.label([self.u**2/4 + self.v**2/9 - 1])
+        self.assertTrue(label.contains({self.u:2,self.v:0}))
+        self.assertTrue(label.contains({self.u:0,self.v:3}))
+        self.assertFalse(label.contains({self.u:0,self.v:0}))
+
+    def test_dimension_counts_all_variables(self):
+        self.assertFalse(self.r.gb(frozenset([self.u-1])).is_zero_dimensional)
+        self.assertTrue(self.r.gb(frozenset([self.u-1,self.v-2])).is_zero_dimensional)
+
+    def test_sympy_differential_grid(self):
+        from ideals import Ring
+        reference = Ring(self.u,self.v)
+        u,v = self.u,self.v
+        polynomials = [u,v,u-1,v+2,u+v-1,u*v-1,u**2-v]
+        rng = random.Random(20261219)
+        points = [dict(zip((u,v), point)) for point in
+                  itertools.product((-1,0,sp.Rational(1,2),1,2), repeat=2)]
+        for _ in range(20):
+            equal = rng.sample(polynomials, rng.randrange(1,3))
+            guard = rng.choice(polynomials)
+            a = self.r.label(equal,[guard])
+            b = reference.label(equal,[guard])
+            for x,y in ((a,b),(a&self.r.label([u+v-2]),
+                         b&reference.label([u+v-2])),
+                        (a|self.r.label([u-2]),
+                         b|reference.label([u-2]))):
+                for point in points:
+                    self.assertEqual(x.contains(point),y.contains(point))
+
+
 if __name__=='__main__':
     unittest.main()

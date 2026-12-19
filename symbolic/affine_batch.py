@@ -66,7 +66,7 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--tasks', type=Path, default=ROOT / 'data/tasks.json')
     parser.add_argument('--ids', nargs='+')
-    parser.add_argument('--engine', choices=('sympy', 'singular'), default='singular')
+    parser.add_argument('--engine', choices=('sympy', 'singular', 'maple'), default='singular')
     parser.add_argument('--jobs', type=int, default=1)
     parser.add_argument('--timeout', type=float, default=1200)
     parser.add_argument('--output', type=Path, required=True)

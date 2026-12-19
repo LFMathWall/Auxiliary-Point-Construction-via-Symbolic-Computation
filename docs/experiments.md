@@ -4,7 +4,7 @@
 
 ## 最小示例
 
-以下示例从仓库根目录开始，先进入 `symbolic/`。Python 3.9 以上，单点版只用标准库。双点版和多元测试另需 SymPy，可在自己的虚拟环境中运行 `python3 -m pip install -r requirements.txt`。辅助点的一般参数化原生后端另需 Singular，并用 `SINGULAR` 环境变量指定可执行文件。核验器使用 assert，请勿用 Python 的优化模式运行。
+以下示例从仓库根目录开始，先进入 `symbolic/`。Python 3.9 以上，单点版只用标准库。双点版和多元测试另需 SymPy，可在自己的虚拟环境中运行 `python3 -m pip install -r requirements.txt`。辅助点的一般参数化原生后端另需 Singular，并用 `SINGULAR` 环境变量指定可执行文件；同一接口也提供 Maple 2025 后端（`maple_backend.py`），使用 `--engine maple` 调用 `cmaple`，可执行文件不在 PATH 时用 `MAPLE` 环境变量指定。核验器使用 assert，请勿用 Python 的优化模式运行。
 
 ~~~sh
 cd symbolic
@@ -47,6 +47,15 @@ python3 multi.py --id a4 --point auto auto plane --jobs 4
 python3 multi.py --tasks ../data/external/blind/fresh.json --id ba37 --point 2 7 rot --point 5 9 line > ../results/multi_ba37.json
 python3 multi.py --tasks ../data/external/fresh.json --id hc19 --point 1 7 rot --point 3 9 line > ../results/multi_hc19.json
 ~~~
+
+### Maple 后端
+
+~~~sh
+MAPLE=/path/to/cmaple python3 multi.py --id p15 --point 0 1 line --point 3 5 rot --engine maple
+MAPLE=/path/to/cmaple python3 plane.py --id p4 --anchors 1 6 --engine maple
+~~~
+
+Maple 后端通过 `cmaple -q` 持久进程在 QQ 上计算字典序 Gröbner 基、理想交、消元、Hilbert 维数与正规形，接口与 Singular 后端一致，同样可用于 `multi.py`、`plane.py`、`affine.py` 及其批次脚本的 `--engine maple`。注意 `HilbertDimension` 必须显式传入变量序，否则会忽略未出现在生成元中的参数。
 
 点从 A=0、B=1、C=2 依次编号。三元组 $(i,j,r)$ 表示沿直线或旋转后的直线作点 $T=X_i+t\,\mathrm i^r(X_j-X_i)$，其中 $r=0,1$，$\mathrm i$ 是虚数单位。单点版不指定 `--line` 时遍历所有 $i<j$ 和两种方向，终端只展示有解模板。指定 `--output 文件名` 保存所有模板的 JSONL。`run.py` 和 `two.py` 均支持用 `--tasks 文件名` 指定和 [原题](../data/tasks.json) 同格式的数据。
 
@@ -146,4 +155,5 @@ python3 render_batch_proof.py ../results/angle_circle_plane_results/a4.json
 - [a4 单平面点锚点枚举结果](../results/multi_a4_all.json) 来自当前角图上的 72 个有序锚点模板，两进程墙钟时间 733.242 秒，各模板求解时间合计 1,451.098 秒。6 个模板各恢复一份构造，共 6 份有向程序、18 条独立重放边；[求解后差分](../results/multi_a4_all_audit.json) 恢复了全部 3 个旧反转等价类，`missing=[]`、`new_classes=[]`。这里证明的是 a4 在该单平面模板族内的恢复，不是其他题型或任意辅助点的全集结论。
 - [平面模板锚点枚举结果](../results/plane_p4_all.json) 来自 p4 的 56 个有序锚点对，两进程墙钟时间 192.292 秒，各模板求解时间合计 378.040 秒。4 个有解模板各恢复一个有理构造，共 4 份程序、8 条独立重放边；交换锚点只改变参数化，所以它们组成 2 个锚点反转等价类，即 $I=B-2(G-B)$ 与 $I=(D+2G)/3$。[求解后差分](../results/plane_p4_all_audit.json) 没有缺失旧参考，也没有新的反转等价类或 $u,v$ 均非零的构造。固定 $(B,G)$ 模板另用 SymPy 重跑，所得参数、路径和支撑与 Singular 完全一致，耗时分别为 9.167 和 8.285 秒。这里证明的是该模板族内的恢复与核验，不是全集求解或新构造发现。
 - [辅助点的一般参数化：稀疏仿射结果](../results/affine_p4_singular.json) 已于 2026-12-19 用 Singular 4.4.1 的有理数精确后端完成。求解器没有输入锚点、系数或证明路径，把八变量构造理想 $C=\langle\sum_i\lambda_i-1,\lambda_i\lambda_j\lambda_k\rangle$ 前移到所有标签和传播步骤，并保留两种有向角方向，因为局部残差预算对方向敏感。单源可达性与 Horn 闭包得到相同结果。p4 有 517 个可行顶点、23,955 条直接边；总耗时 1,019.25 秒，其中 Singular 调用 787.51 秒，详见 [日志](../results/affine_singular.log)。最终抽取 2 个构造，[差分核验](../symbolic/audit_affine.py) 与单点直线模板的两份有向有理参考构造集合相等，4 条证明边全部独立重放。范围仍只是一个辅助点、至多两个旧点的实仿射组合、垂直结论和零维有理解抽取；这不能外推为其他题或任意辅助点构造的全集结论。
+- Maple 2025.2 后端（`maple_backend.py`）已于 2026-12-19 在本机验证：`python3 -m unittest -v` 新增 14 项继承自多元测试的 Maple 测试（与 SymPy 在差分网格上逐点对照，并检查含未出现变量时的维数），全部通过。端到端复跑 a4、c4、p15（固定模板）与平面 p4 锚点 (1,6)，所得参数、程序、路径、局部支撑与 SymPy/Singular 参考一致；a4、c4 无未分解分支，p15 同样剩 4 个，p4 锚点得到 $(-2,0)$。`affine.py --engine maple` 未在此重跑大规模实验。
 - 通用运算避免枚举证明路径，仍有模板和局部规则实例化的成本。多元 Gröbner 基与不同开集分支可能迅速膨胀。没有宣称多项式时间或已解决任意辅助点数的综合问题。

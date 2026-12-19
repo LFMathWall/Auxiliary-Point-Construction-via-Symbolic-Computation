@@ -28,7 +28,7 @@ $R_k$ 允许以下推理：
 
 ## 环境与快速开始
 
-需要 Python 3.9 以上。单点求解器只使用标准库；多变量求解和测试需要 SymPy，Singular 是可选的符号计算后端。
+需要 Python 3.9 以上。单点求解器只使用标准库；多变量求解和测试需要 SymPy，Singular 与 Maple 2025（`cmaple`）是可选的符号计算后端。
 
 ```sh
 python3 -m pip install -r symbolic/requirements.txt
@@ -46,6 +46,14 @@ python3 multi.py --id c4 --point 1 3 rot
 cd symbolic
 SINGULAR=/path/to/Singular python3 plane.py --id p4 --engine singular --jobs 2 > ../results/plane_p4_all.json
 python3 audit_plane.py ../results/plane_p4_all.json
+```
+
+使用 Maple 2025 后端（`cmaple` 不在 PATH 时用 `MAPLE` 指定可执行文件）：
+
+```sh
+cd symbolic
+MAPLE=/path/to/cmaple python3 multi.py --id p15 --point 0 1 line --point 3 5 rot --engine maple
+MAPLE=/path/to/cmaple python3 plane.py --id p4 --anchors 1 6 --engine maple
 ```
 
 数学原理的中文排版文档见 [《基于符号计算的几何辅助点构造：数学原理》PDF](docs/math_principle.pdf)。

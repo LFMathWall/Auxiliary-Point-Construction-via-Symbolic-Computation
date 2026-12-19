@@ -187,7 +187,7 @@ if __name__ == '__main__':
     parser.add_argument('--tasks', type=Path, default=ROOT / 'data/tasks.json')
     parser.add_argument('--id', default='p4')
     parser.add_argument('--anchors', type=int, nargs=2)
-    parser.add_argument('--engine', choices=('sympy', 'singular'), default='sympy')
+    parser.add_argument('--engine', choices=('sympy', 'singular', 'maple'), default='sympy')
     parser.add_argument('--jobs', type=int, default=1)
     parser.add_argument('--verbose', action='store_true')
     args = parser.parse_args()
@@ -200,6 +200,9 @@ if __name__ == '__main__':
     if args.engine == 'singular':
         from singular_backend import SingularRing
         ring_class = SingularRing
+    elif args.engine == 'maple':
+        from maple_backend import MapleRing
+        ring_class = MapleRing
     print(json.dumps(search(row, ring_class, args.verbose,
                             [tuple(args.anchors)] if args.anchors else None,
                             args.jobs), indent=1))

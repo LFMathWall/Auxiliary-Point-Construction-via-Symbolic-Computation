@@ -267,7 +267,7 @@ def solve(row, ring_class=Ring, verbose=False, support=None):
             ))
     stage(f'proofs {len(report["proofs"])}')
     if verbose and hasattr(ring, 'calls'):
-        print(dict(calls=ring.calls, singular_seconds=round(ring.seconds, 3)),
+        print(dict(calls=ring.calls, backend_seconds=round(ring.seconds, 3)),
               file=sys.stderr, flush=True)
     return report
 
@@ -276,7 +276,7 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser()
     parser.add_argument('--tasks', type=Path, default=ROOT / 'data/tasks.json')
     parser.add_argument('--id', default='p4')
-    parser.add_argument('--engine', choices=('sympy', 'singular'), default='sympy')
+    parser.add_argument('--engine', choices=('sympy', 'singular', 'maple'), default='sympy')
     parser.add_argument('--verbose', action='store_true')
     parser.add_argument('--support', type=int, nargs=2)
     args = parser.parse_args()
@@ -287,6 +287,9 @@ if __name__ == '__main__':
     if args.engine == 'singular':
         from singular_backend import SingularRing
         ring_class = SingularRing
+    elif args.engine == 'maple':
+        from maple_backend import MapleRing
+        ring_class = MapleRing
     if args.support is not None and not (0 <= args.support[0] < args.support[1] < 3+len(row['ds'])):
         parser.error('invalid construction support')
     print(json.dumps(solve(row, ring_class, args.verbose, args.support), indent=1))
