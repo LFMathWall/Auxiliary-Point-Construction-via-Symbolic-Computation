@@ -128,7 +128,7 @@ python3 audit_affine.py ../results/affine_p4_singular.json
 python3 render_batch_proof.py ../results/angle_circle_plane_results/a4.json
 ~~~
 
-上述批次命令同时覆盖等角和共圆题。当前提交中的 `plane_batch_results` 快照包含 66 条垂直题记录；`angle_circle_plane_results` 快照包含 14 道等角题，其中 a6 已完成并恢复 4 份证书，共圆结果尚未纳入。零证明、超时和仍在运行的任务是不同状态；提交后的后续运行不会自动回写该提交，统计以本快照的 `summary.json`、有效结果 JSON 和独立审计为准。
+上述批次命令同时覆盖等角和共圆题。180 道主合成题的 40 分钟基础批次与 90 分钟延长预算检验均已完成；按延长结果覆盖同题原超时状态的口径，最终有 42 题找到并独立重放证明、132 题零证明、6 题仍超时。分求解器统计、延长预算增量、产物入口和完备性边界见 [实验报告](experiment_report.md)。零证明、超时和未运行是不同状态；最终统计以逐题有效结果 JSON、状态文件和独立审计重算为准。
 
 ### 实验快照总览
 

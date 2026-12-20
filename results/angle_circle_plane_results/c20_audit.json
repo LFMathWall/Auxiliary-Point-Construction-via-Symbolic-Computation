@@ -1,0 +1,76 @@
+{
+ "id": "c20",
+ "templates": 72,
+ "successful_templates": 6,
+ "reference": 1,
+ "recovered": 6,
+ "missing": [],
+ "extra": [
+  [
+   2,
+   7,
+   3,
+   -1,
+   5
+  ],
+  [
+   3,
+   7,
+   -1,
+   1,
+   1
+  ],
+  [
+   6,
+   2,
+   2,
+   1,
+   2
+  ],
+  [
+   7,
+   2,
+   2,
+   1,
+   5
+  ],
+  [
+   7,
+   3,
+   2,
+   -1,
+   1
+  ]
+ ],
+ "equivalent_extra": [
+  [
+   6,
+   2,
+   2,
+   1,
+   2
+  ]
+ ],
+ "reversal_classes": 3,
+ "new_classes": [
+  [
+   2,
+   7,
+   3,
+   -1,
+   5
+  ],
+  [
+   3,
+   7,
+   -1,
+   1,
+   1
+  ]
+ ],
+ "verified_proofs": 6,
+ "replayed_edges": 14,
+ "seconds": 1649.925,
+ "wall_seconds": 1650.274,
+ "reference_checked": true
+}

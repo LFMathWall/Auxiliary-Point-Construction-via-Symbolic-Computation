@@ -62,6 +62,8 @@ MAPLE=/path/to/cmaple python3 plane.py --id p4 --anchors 1 6 --engine maple
 
 更多算法说明、实验定义、复现命令和限制见 [docs/experiments.md](docs/experiments.md)。
 
+180 道主合成题的基础批次、90 分钟延长预算检验、最终统计与结果边界见 [实验报告](docs/experiment_report.md)。
+
 题目来源、旧实验参考数据的角色、合成题生成方法与 JSON 编码见 [data/README.md](data/README.md)。
 
 ## 独立核验与可读证明
@@ -89,7 +91,7 @@ python3 render_batch_proof.py ../results/angle_circle_plane_results/a4.json
 └── LICENSE
 ```
 
-当前已落盘快照包括 `results/plane_batch_results/` 和 `results/angle_circle_plane_results/`；其他未纳入目录不计入本快照。仍在运行或已超时的任务不计入成功数；最终统计应以各目录最后的 `summary.json`、有效结果 JSON 和独立审计为准。空的进行中输出没有纳入本快照。
+当前快照包括 `results/plane_batch_results/`、`results/plane_extended_results/`、`results/angle_circle_plane_results/` 和 `results/angle_circle_extended_results/`。最终统计以逐题有效结果 JSON、状态文件和独立审计重算为准；基础预算、延长预算和最终覆盖口径见 [实验报告](docs/experiment_report.md)。
 
 单点与旧双点求解器的回归：
 

@@ -1,0 +1,40 @@
+{
+ "id": "c56",
+ "templates": 56,
+ "successful_templates": 2,
+ "reference": 0,
+ "recovered": 2,
+ "missing": [],
+ "extra": [
+  [
+   2,
+   4,
+   2,
+   -1,
+   2
+  ],
+  [
+   4,
+   2,
+   0,
+   1,
+   2
+  ]
+ ],
+ "equivalent_extra": [],
+ "reversal_classes": 1,
+ "new_classes": [
+  [
+   2,
+   4,
+   2,
+   -1,
+   2
+  ]
+ ],
+ "verified_proofs": 2,
+ "replayed_edges": 6,
+ "seconds": 826.378,
+ "wall_seconds": 826.487,
+ "reference_checked": true
+}

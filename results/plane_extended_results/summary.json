@@ -1,0 +1,47 @@
+{
+ "tasks": 4,
+ "selected": 1,
+ "solver": "plane",
+ "modes": [
+  "perp"
+ ],
+ "selected_seconds": 4301.681,
+ "records": [
+  {
+   "id": "p26",
+   "status": "completed",
+   "seconds": 3532.03,
+   "returncode": 0,
+   "proofs": 0,
+   "templates": 56,
+   "successful_templates": 0,
+   "solver_seconds": 3531.047
+  },
+  {
+   "id": "p30",
+   "status": "timeout",
+   "seconds": 5400.027,
+   "returncode": -15
+  },
+  {
+   "id": "p41",
+   "status": "completed",
+   "seconds": 2912.92,
+   "returncode": 0,
+   "proofs": 2,
+   "templates": 72,
+   "successful_templates": 2,
+   "solver_seconds": 2911.767
+  },
+  {
+   "id": "p47",
+   "status": "completed",
+   "seconds": 4301.68,
+   "returncode": 0,
+   "proofs": 6,
+   "templates": 56,
+   "successful_templates": 6,
+   "solver_seconds": 4300.783
+  }
+ ]
+}
