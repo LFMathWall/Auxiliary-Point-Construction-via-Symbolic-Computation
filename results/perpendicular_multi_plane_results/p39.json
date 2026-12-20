@@ -1,0 +1,2015 @@
+{
+ "id": "p39",
+ "mode": "perp",
+ "kind": "multi",
+ "backend": "MapleRing",
+ "through_new": false,
+ "template_kinds": [
+  "plane"
+ ],
+ "records": [
+  {
+   "id": "p39",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     0,
+     1,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 295,
+   "edges": 15118,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0**3 - v0",
+      "2*u0*v0 - v0**2 - v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 81.162
+  },
+  {
+   "id": "p39",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     0,
+     2,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 225,
+   "edges": 7954,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 89.565
+  },
+  {
+   "id": "p39",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     0,
+     3,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 235,
+   "edges": 8648,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 95.097
+  },
+  {
+   "id": "p39",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     0,
+     4,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 295,
+   "edges": 15074,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0**2 - v0",
+      "u0**2 + 2*u0*v0 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 105.699
+  },
+  {
+   "id": "p39",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     0,
+     5,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 239,
+   "edges": 7619,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 134.752
+  },
+  {
+   "id": "p39",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     0,
+     6,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 223,
+   "edges": 7890,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 111.967
+  },
+  {
+   "id": "p39",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     0,
+     7,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 295,
+   "edges": 14589,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "2*v0**2 + v0",
+      "2*u0**2 - 4*u0*v0 - 2*u0 + v0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 125.603
+  },
+  {
+   "id": "p39",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     1,
+     0,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 295,
+   "edges": 15118,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0**3 - v0",
+      "2*u0*v0 - v0**2 - v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 76.845
+  },
+  {
+   "id": "p39",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     1,
+     2,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 217,
+   "edges": 7764,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 94.545
+  },
+  {
+   "id": "p39",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     1,
+     3,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 263,
+   "edges": 11475,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0**2 - v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [
+    {
+     "parameters": [
+      "0",
+      "1"
+     ],
+     "programs": [
+      [
+       1,
+       3,
+       0,
+       1,
+       1
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        6
+       ],
+       [
+        3,
+        7
+       ]
+      ],
+      [
+       [
+        0,
+        8
+       ],
+       [
+        3,
+        7
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "DGI",
+      "EHI"
+     ]
+    }
+   ],
+   "unresolved_branches": 0,
+   "seconds": 86.2
+  },
+  {
+   "id": "p39",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     1,
+     4,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 295,
+   "edges": 14934,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "2*v0**2 + v0",
+      "2*u0**2 - 4*u0*v0 - 2*u0 + v0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 104.905
+  },
+  {
+   "id": "p39",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     1,
+     5,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 205,
+   "edges": 7407,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 129.207
+  },
+  {
+   "id": "p39",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     1,
+     6,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 263,
+   "edges": 11278,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "2*v0**2 + v0",
+      "2*u0*v0 - v0",
+      "2*u0**2 - 2*u0 - v0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 109.222
+  },
+  {
+   "id": "p39",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     1,
+     7,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 295,
+   "edges": 14489,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0**2 - v0",
+      "u0**2 + 2*u0*v0 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 96.462
+  },
+  {
+   "id": "p39",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     2,
+     0,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 225,
+   "edges": 7954,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 67.416
+  },
+  {
+   "id": "p39",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     2,
+     1,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 217,
+   "edges": 7764,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 86.682
+  },
+  {
+   "id": "p39",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     2,
+     3,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 211,
+   "edges": 7753,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 76.269
+  },
+  {
+   "id": "p39",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     2,
+     4,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 215,
+   "edges": 7284,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 93.862
+  },
+  {
+   "id": "p39",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     2,
+     5,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 225,
+   "edges": 6901,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 141.242
+  },
+  {
+   "id": "p39",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     2,
+     6,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 223,
+   "edges": 7246,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 120.086
+  },
+  {
+   "id": "p39",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     2,
+     7,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 203,
+   "edges": 7070,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 109.066
+  },
+  {
+   "id": "p39",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     3,
+     0,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 235,
+   "edges": 8648,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 75.849
+  },
+  {
+   "id": "p39",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     3,
+     1,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 263,
+   "edges": 11475,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0**2 + v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [
+    {
+     "parameters": [
+      "1",
+      "-1"
+     ],
+     "programs": [
+      [
+       3,
+       1,
+       1,
+       -1,
+       1
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        6
+       ],
+       [
+        3,
+        7
+       ]
+      ],
+      [
+       [
+        0,
+        8
+       ],
+       [
+        3,
+        7
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "DGI",
+      "EHI"
+     ]
+    }
+   ],
+   "unresolved_branches": 0,
+   "seconds": 71.791
+  },
+  {
+   "id": "p39",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     3,
+     2,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 211,
+   "edges": 7753,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 60.223
+  },
+  {
+   "id": "p39",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     3,
+     4,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 263,
+   "edges": 10709,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "2*u0**3 - 3*u0**2 + u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 93.494
+  },
+  {
+   "id": "p39",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     3,
+     5,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 263,
+   "edges": 10520,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**3 - 3*u0**2 + 2*u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 103.925
+  },
+  {
+   "id": "p39",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     3,
+     6,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 263,
+   "edges": 10992,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0**2 - v0",
+      "u0*v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 70.964
+  },
+  {
+   "id": "p39",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     3,
+     7,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 203,
+   "edges": 7604,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 90.893
+  },
+  {
+   "id": "p39",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     4,
+     0,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 295,
+   "edges": 15074,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0**2 + v0",
+      "u0**2 + 2*u0*v0 - u0 - 2*v0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 71.646
+  },
+  {
+   "id": "p39",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     4,
+     1,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 295,
+   "edges": 14934,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "2*v0**2 - v0",
+      "2*u0**2 - 4*u0*v0 - 2*u0 + 3*v0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 94.056
+  },
+  {
+   "id": "p39",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     4,
+     2,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 215,
+   "edges": 7284,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 99.659
+  },
+  {
+   "id": "p39",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     4,
+     3,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 263,
+   "edges": 10709,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "2*u0**3 - 3*u0**2 + u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 117.408
+  },
+  {
+   "id": "p39",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     4,
+     5,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 263,
+   "edges": 10347,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**3 - 3*u0**2 + 2*u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 122.749
+  },
+  {
+   "id": "p39",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     4,
+     6,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 199,
+   "edges": 7202,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 105.002
+  },
+  {
+   "id": "p39",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     4,
+     7,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 295,
+   "edges": 14440,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "25*v0**3 - v0",
+      "2*u0*v0 + v0**2 - v0",
+      "u0**2 - u0 + 6*v0**2"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 106.828
+  },
+  {
+   "id": "p39",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     5,
+     0,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 239,
+   "edges": 7619,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 123.255
+  },
+  {
+   "id": "p39",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     5,
+     1,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 205,
+   "edges": 7407,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 114.422
+  },
+  {
+   "id": "p39",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     5,
+     2,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 225,
+   "edges": 6901,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 118.004
+  },
+  {
+   "id": "p39",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     5,
+     3,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 263,
+   "edges": 10520,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**3 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 128.54
+  },
+  {
+   "id": "p39",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     5,
+     4,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 263,
+   "edges": 10347,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**3 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 121.79
+  },
+  {
+   "id": "p39",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     5,
+     6,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 179,
+   "edges": 6814,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 113.689
+  },
+  {
+   "id": "p39",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     5,
+     7,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 165,
+   "edges": 6708,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 106.059
+  },
+  {
+   "id": "p39",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     6,
+     0,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 223,
+   "edges": 7890,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 86.304
+  },
+  {
+   "id": "p39",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     6,
+     1,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 263,
+   "edges": 11278,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "2*v0**2 - v0",
+      "2*u0*v0 - v0",
+      "2*u0**2 - 2*u0 + v0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 85.534
+  },
+  {
+   "id": "p39",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     6,
+     2,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 223,
+   "edges": 7246,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 104.364
+  },
+  {
+   "id": "p39",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     6,
+     3,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 263,
+   "edges": 10992,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0**2 + v0",
+      "u0*v0 - v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 93.572
+  },
+  {
+   "id": "p39",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     6,
+     4,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 199,
+   "edges": 7202,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 120.848
+  },
+  {
+   "id": "p39",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     6,
+     5,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 179,
+   "edges": 6814,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 147.725
+  },
+  {
+   "id": "p39",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     6,
+     7,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 195,
+   "edges": 7036,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 105.94
+  },
+  {
+   "id": "p39",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     7,
+     0,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 295,
+   "edges": 14589,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "2*v0**2 - v0",
+      "2*u0**2 - 4*u0*v0 - 2*u0 + 3*v0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 95.219
+  },
+  {
+   "id": "p39",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     7,
+     1,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 295,
+   "edges": 14489,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0**2 + v0",
+      "u0**2 + 2*u0*v0 - u0 - 2*v0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 89.49
+  },
+  {
+   "id": "p39",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     7,
+     2,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 203,
+   "edges": 7070,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 114.629
+  },
+  {
+   "id": "p39",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     7,
+     3,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 203,
+   "edges": 7604,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 93.523
+  },
+  {
+   "id": "p39",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     7,
+     4,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 295,
+   "edges": 14440,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "25*v0**3 - v0",
+      "2*u0*v0 + v0**2 - v0",
+      "u0**2 - u0 + 6*v0**2"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 106.398
+  },
+  {
+   "id": "p39",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     7,
+     5,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 165,
+   "edges": 6708,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 123.726
+  },
+  {
+   "id": "p39",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     7,
+     6,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 195,
+   "edges": 7036,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 117.994
+  }
+ ],
+ "templates": 56,
+ "proofs": 2,
+ "skipped": 0,
+ "seconds": 5731.366,
+ "wall_seconds": 1656.095
+}

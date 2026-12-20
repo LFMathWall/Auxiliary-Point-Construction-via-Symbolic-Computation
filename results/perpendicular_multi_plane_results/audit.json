@@ -1,0 +1,3701 @@
+{
+ "tasks": 72,
+ "audited": 70,
+ "status": {
+  "existing": 4,
+  "completed": 66,
+  "timeout": 2
+ },
+ "matched": 54,
+ "missing_constructions": 4,
+ "new_classes": 75,
+ "verified_proofs": 238,
+ "replayed_edges": 624,
+ "records": [
+  {
+   "id": "p1",
+   "status": "existing",
+   "proofs": 0,
+   "templates": 56,
+   "successful_templates": 0,
+   "reference": 0,
+   "recovered": 0,
+   "missing": [],
+   "extra": [],
+   "equivalent_extra": [],
+   "reversal_classes": 0,
+   "new_classes": [],
+   "verified_proofs": 0,
+   "replayed_edges": 0,
+   "solver_seconds": 4612.863,
+   "search_wall_seconds": 2321.856
+  },
+  {
+   "id": "p2",
+   "status": "existing",
+   "proofs": 0,
+   "templates": 72,
+   "successful_templates": 0,
+   "reference": 0,
+   "recovered": 0,
+   "missing": [],
+   "extra": [],
+   "equivalent_extra": [],
+   "reversal_classes": 0,
+   "new_classes": [],
+   "verified_proofs": 0,
+   "replayed_edges": 0,
+   "solver_seconds": 6415.577,
+   "search_wall_seconds": 3078.85
+  },
+  {
+   "id": "p3",
+   "status": "completed",
+   "seconds": 4513.99,
+   "returncode": 0,
+   "proofs": 0,
+   "templates": 72,
+   "successful_templates": 0,
+   "solver_seconds": 15354.657,
+   "reference": 0,
+   "recovered": 0,
+   "missing": [],
+   "extra": [],
+   "equivalent_extra": [],
+   "reversal_classes": 0,
+   "new_classes": [],
+   "verified_proofs": 0,
+   "replayed_edges": 0,
+   "search_wall_seconds": 4510.915
+  },
+  {
+   "id": "p4",
+   "status": "existing",
+   "proofs": 4,
+   "templates": 56,
+   "successful_templates": 4,
+   "reference": 2,
+   "recovered": 4,
+   "missing": [],
+   "extra": [
+    [
+     6,
+     1,
+     3,
+     0,
+     1
+    ],
+    [
+     6,
+     3,
+     1,
+     0,
+     3
+    ]
+   ],
+   "equivalent_extra": [
+    [
+     6,
+     1,
+     3,
+     0,
+     1
+    ],
+    [
+     6,
+     3,
+     1,
+     0,
+     3
+    ]
+   ],
+   "reversal_classes": 2,
+   "new_classes": [],
+   "verified_proofs": 4,
+   "replayed_edges": 8,
+   "solver_seconds": 3509.313,
+   "search_wall_seconds": 1954.532
+  },
+  {
+   "id": "p5",
+   "status": "completed",
+   "seconds": 4033.35,
+   "returncode": 0,
+   "proofs": 0,
+   "templates": 72,
+   "successful_templates": 0,
+   "solver_seconds": 14035.481,
+   "reference": 0,
+   "recovered": 0,
+   "missing": [],
+   "extra": [],
+   "equivalent_extra": [],
+   "reversal_classes": 0,
+   "new_classes": [],
+   "verified_proofs": 0,
+   "replayed_edges": 0,
+   "search_wall_seconds": 4031.623
+  },
+  {
+   "id": "p6",
+   "status": "completed",
+   "seconds": 3719.36,
+   "returncode": 0,
+   "proofs": 0,
+   "templates": 72,
+   "successful_templates": 0,
+   "solver_seconds": 12777.627,
+   "reference": 0,
+   "recovered": 0,
+   "missing": [],
+   "extra": [],
+   "equivalent_extra": [],
+   "reversal_classes": 0,
+   "new_classes": [],
+   "verified_proofs": 0,
+   "replayed_edges": 0,
+   "search_wall_seconds": 3717.021
+  },
+  {
+   "id": "p7",
+   "status": "existing",
+   "proofs": 0,
+   "templates": 56,
+   "successful_templates": 0,
+   "reference": 0,
+   "recovered": 0,
+   "missing": [],
+   "extra": [],
+   "equivalent_extra": [],
+   "reversal_classes": 0,
+   "new_classes": [],
+   "verified_proofs": 0,
+   "replayed_edges": 0,
+   "solver_seconds": 6016.161,
+   "search_wall_seconds": 2798.356
+  },
+  {
+   "id": "p8",
+   "status": "completed",
+   "seconds": 4129.56,
+   "returncode": 0,
+   "proofs": 6,
+   "templates": 72,
+   "successful_templates": 6,
+   "solver_seconds": 14346.662,
+   "reference": 2,
+   "recovered": 6,
+   "missing": [],
+   "extra": [
+    [
+     2,
+     4,
+     -1,
+     1,
+     1
+    ],
+    [
+     3,
+     1,
+     2,
+     0,
+     1
+    ],
+    [
+     3,
+     2,
+     1,
+     0,
+     2
+    ],
+    [
+     4,
+     2,
+     2,
+     -1,
+     1
+    ]
+   ],
+   "equivalent_extra": [
+    [
+     3,
+     1,
+     2,
+     0,
+     1
+    ],
+    [
+     3,
+     2,
+     1,
+     0,
+     2
+    ]
+   ],
+   "reversal_classes": 3,
+   "new_classes": [
+    [
+     2,
+     4,
+     -1,
+     1,
+     1
+    ]
+   ],
+   "verified_proofs": 6,
+   "replayed_edges": 16,
+   "search_wall_seconds": 4127.447
+  },
+  {
+   "id": "p9",
+   "status": "completed",
+   "seconds": 2722.007,
+   "returncode": 0,
+   "proofs": 0,
+   "templates": 56,
+   "successful_templates": 0,
+   "solver_seconds": 9610.454,
+   "reference": 0,
+   "recovered": 0,
+   "missing": [],
+   "extra": [],
+   "equivalent_extra": [],
+   "reversal_classes": 0,
+   "new_classes": [],
+   "verified_proofs": 0,
+   "replayed_edges": 0,
+   "search_wall_seconds": 2720.25
+  },
+  {
+   "id": "p10",
+   "status": "completed",
+   "seconds": 2099.749,
+   "returncode": 0,
+   "proofs": 0,
+   "templates": 56,
+   "successful_templates": 0,
+   "solver_seconds": 7604.023,
+   "reference": 0,
+   "recovered": 0,
+   "missing": [],
+   "extra": [],
+   "equivalent_extra": [],
+   "reversal_classes": 0,
+   "new_classes": [],
+   "verified_proofs": 0,
+   "replayed_edges": 0,
+   "search_wall_seconds": 2097.551
+  },
+  {
+   "id": "p11",
+   "status": "completed",
+   "seconds": 1816.631,
+   "returncode": 0,
+   "proofs": 0,
+   "templates": 72,
+   "successful_templates": 0,
+   "solver_seconds": 4325.113,
+   "reference": 0,
+   "recovered": 0,
+   "missing": [],
+   "extra": [],
+   "equivalent_extra": [],
+   "reversal_classes": 0,
+   "new_classes": [],
+   "verified_proofs": 0,
+   "replayed_edges": 0,
+   "search_wall_seconds": 1808.821
+  },
+  {
+   "id": "p12",
+   "status": "completed",
+   "seconds": 3623.91,
+   "returncode": 0,
+   "proofs": 0,
+   "templates": 72,
+   "successful_templates": 0,
+   "solver_seconds": 12239.073,
+   "reference": 0,
+   "recovered": 0,
+   "missing": [],
+   "extra": [],
+   "equivalent_extra": [],
+   "reversal_classes": 0,
+   "new_classes": [],
+   "verified_proofs": 0,
+   "replayed_edges": 0,
+   "search_wall_seconds": 3611.039
+  },
+  {
+   "id": "p13",
+   "status": "completed",
+   "seconds": 2049.438,
+   "returncode": 0,
+   "proofs": 0,
+   "templates": 72,
+   "successful_templates": 0,
+   "solver_seconds": 6078.789,
+   "reference": 0,
+   "recovered": 0,
+   "missing": [],
+   "extra": [],
+   "equivalent_extra": [],
+   "reversal_classes": 0,
+   "new_classes": [],
+   "verified_proofs": 0,
+   "replayed_edges": 0,
+   "search_wall_seconds": 2001.433
+  },
+  {
+   "id": "p14",
+   "status": "completed",
+   "seconds": 4563.979,
+   "returncode": 0,
+   "proofs": 4,
+   "templates": 72,
+   "successful_templates": 4,
+   "solver_seconds": 16245.032,
+   "reference": 2,
+   "recovered": 4,
+   "missing": [],
+   "extra": [
+    [
+     5,
+     2,
+     1,
+     0,
+     2
+    ],
+    [
+     5,
+     3,
+     2,
+     0,
+     1
+    ]
+   ],
+   "equivalent_extra": [
+    [
+     5,
+     2,
+     1,
+     0,
+     2
+    ],
+    [
+     5,
+     3,
+     2,
+     0,
+     1
+    ]
+   ],
+   "reversal_classes": 2,
+   "new_classes": [],
+   "verified_proofs": 4,
+   "replayed_edges": 8,
+   "search_wall_seconds": 4521.988
+  },
+  {
+   "id": "p15",
+   "status": "completed",
+   "seconds": 2063.582,
+   "returncode": 0,
+   "proofs": 0,
+   "templates": 56,
+   "successful_templates": 0,
+   "solver_seconds": 6552.877,
+   "reference": 0,
+   "recovered": 0,
+   "missing": [],
+   "extra": [],
+   "equivalent_extra": [],
+   "reversal_classes": 0,
+   "new_classes": [],
+   "verified_proofs": 0,
+   "replayed_edges": 0,
+   "search_wall_seconds": 2033.108
+  },
+  {
+   "id": "p16",
+   "status": "completed",
+   "seconds": 3016.277,
+   "returncode": 0,
+   "proofs": 0,
+   "templates": 72,
+   "successful_templates": 0,
+   "solver_seconds": 9783.065,
+   "reference": 0,
+   "recovered": 0,
+   "missing": [],
+   "extra": [],
+   "equivalent_extra": [],
+   "reversal_classes": 0,
+   "new_classes": [],
+   "verified_proofs": 0,
+   "replayed_edges": 0,
+   "search_wall_seconds": 2984.563
+  },
+  {
+   "id": "p17",
+   "status": "completed",
+   "seconds": 1829.449,
+   "returncode": 0,
+   "proofs": 4,
+   "templates": 56,
+   "successful_templates": 4,
+   "solver_seconds": 5911.122,
+   "reference": 0,
+   "recovered": 4,
+   "missing": [],
+   "extra": [
+    [
+     1,
+     4,
+     1,
+     -1,
+     1
+    ],
+    [
+     3,
+     4,
+     1,
+     1,
+     1
+    ],
+    [
+     4,
+     1,
+     0,
+     1,
+     1
+    ],
+    [
+     4,
+     3,
+     0,
+     -1,
+     1
+    ]
+   ],
+   "equivalent_extra": [],
+   "reversal_classes": 2,
+   "new_classes": [
+    [
+     1,
+     4,
+     1,
+     -1,
+     1
+    ],
+    [
+     3,
+     4,
+     1,
+     1,
+     1
+    ]
+   ],
+   "verified_proofs": 4,
+   "replayed_edges": 8,
+   "search_wall_seconds": 1821.399
+  },
+  {
+   "id": "p18",
+   "status": "completed",
+   "seconds": 1943.355,
+   "returncode": 0,
+   "proofs": 0,
+   "templates": 56,
+   "successful_templates": 0,
+   "solver_seconds": 6351.568,
+   "reference": 0,
+   "recovered": 0,
+   "missing": [],
+   "extra": [],
+   "equivalent_extra": [],
+   "reversal_classes": 0,
+   "new_classes": [],
+   "verified_proofs": 0,
+   "replayed_edges": 0,
+   "search_wall_seconds": 1913.173
+  },
+  {
+   "id": "p19",
+   "status": "completed",
+   "seconds": 4067.488,
+   "returncode": 0,
+   "proofs": 0,
+   "templates": 72,
+   "successful_templates": 0,
+   "solver_seconds": 14632.38,
+   "reference": 0,
+   "recovered": 0,
+   "missing": [],
+   "extra": [],
+   "equivalent_extra": [],
+   "reversal_classes": 0,
+   "new_classes": [],
+   "verified_proofs": 0,
+   "replayed_edges": 0,
+   "search_wall_seconds": 4058.644
+  },
+  {
+   "id": "p20",
+   "status": "completed",
+   "seconds": 2933.878,
+   "returncode": 0,
+   "proofs": 0,
+   "templates": 56,
+   "successful_templates": 0,
+   "solver_seconds": 10123.111,
+   "reference": 0,
+   "recovered": 0,
+   "missing": [],
+   "extra": [],
+   "equivalent_extra": [],
+   "reversal_classes": 0,
+   "new_classes": [],
+   "verified_proofs": 0,
+   "replayed_edges": 0,
+   "search_wall_seconds": 2926.335
+  },
+  {
+   "id": "p21",
+   "status": "completed",
+   "seconds": 4107.672,
+   "returncode": 0,
+   "proofs": 0,
+   "templates": 72,
+   "successful_templates": 0,
+   "solver_seconds": 14438.736,
+   "reference": 0,
+   "recovered": 0,
+   "missing": [],
+   "extra": [],
+   "equivalent_extra": [],
+   "reversal_classes": 0,
+   "new_classes": [],
+   "verified_proofs": 0,
+   "replayed_edges": 0,
+   "search_wall_seconds": 4099.722
+  },
+  {
+   "id": "p22",
+   "status": "completed",
+   "seconds": 3244.505,
+   "returncode": 0,
+   "proofs": 0,
+   "templates": 56,
+   "successful_templates": 0,
+   "solver_seconds": 11857.518,
+   "reference": 0,
+   "recovered": 0,
+   "missing": [],
+   "extra": [],
+   "equivalent_extra": [],
+   "reversal_classes": 0,
+   "new_classes": [],
+   "verified_proofs": 0,
+   "replayed_edges": 0,
+   "search_wall_seconds": 3235.708
+  },
+  {
+   "id": "p23",
+   "status": "completed",
+   "seconds": 7206.112,
+   "returncode": 0,
+   "proofs": 0,
+   "templates": 72,
+   "successful_templates": 0,
+   "solver_seconds": 27079.855,
+   "reference": 0,
+   "recovered": 0,
+   "missing": [],
+   "extra": [],
+   "equivalent_extra": [],
+   "reversal_classes": 0,
+   "new_classes": [],
+   "verified_proofs": 0,
+   "replayed_edges": 0,
+   "search_wall_seconds": 7197.787
+  },
+  {
+   "id": "p24",
+   "status": "completed",
+   "seconds": 6591.261,
+   "returncode": 0,
+   "proofs": 0,
+   "templates": 72,
+   "successful_templates": 0,
+   "solver_seconds": 25074.2,
+   "reference": 0,
+   "recovered": 0,
+   "missing": [],
+   "extra": [],
+   "equivalent_extra": [],
+   "reversal_classes": 0,
+   "new_classes": [],
+   "verified_proofs": 0,
+   "replayed_edges": 0,
+   "search_wall_seconds": 6582.892
+  },
+  {
+   "id": "p25",
+   "status": "completed",
+   "seconds": 5455.283,
+   "returncode": 0,
+   "proofs": 0,
+   "templates": 72,
+   "successful_templates": 0,
+   "solver_seconds": 20232.085,
+   "reference": 0,
+   "recovered": 0,
+   "missing": [],
+   "extra": [],
+   "equivalent_extra": [],
+   "reversal_classes": 0,
+   "new_classes": [],
+   "verified_proofs": 0,
+   "replayed_edges": 0,
+   "search_wall_seconds": 5447.389
+  },
+  {
+   "id": "p26",
+   "status": "completed",
+   "seconds": 7872.854,
+   "returncode": 0,
+   "proofs": 0,
+   "templates": 56,
+   "successful_templates": 0,
+   "solver_seconds": 29387.448,
+   "reference": 0,
+   "recovered": 0,
+   "missing": [],
+   "extra": [],
+   "equivalent_extra": [],
+   "reversal_classes": 0,
+   "new_classes": [],
+   "verified_proofs": 0,
+   "replayed_edges": 0,
+   "search_wall_seconds": 7864.207
+  },
+  {
+   "id": "p27",
+   "status": "completed",
+   "seconds": 5017.166,
+   "returncode": 0,
+   "proofs": 0,
+   "templates": 72,
+   "successful_templates": 0,
+   "solver_seconds": 18746.215,
+   "reference": 0,
+   "recovered": 0,
+   "missing": [],
+   "extra": [],
+   "equivalent_extra": [],
+   "reversal_classes": 0,
+   "new_classes": [],
+   "verified_proofs": 0,
+   "replayed_edges": 0,
+   "search_wall_seconds": 5009.798
+  },
+  {
+   "id": "p28",
+   "status": "completed",
+   "seconds": 4543.909,
+   "returncode": 0,
+   "proofs": 0,
+   "templates": 72,
+   "successful_templates": 0,
+   "solver_seconds": 16942.202,
+   "reference": 0,
+   "recovered": 0,
+   "missing": [],
+   "extra": [],
+   "equivalent_extra": [],
+   "reversal_classes": 0,
+   "new_classes": [],
+   "verified_proofs": 0,
+   "replayed_edges": 0,
+   "search_wall_seconds": 4535.816
+  },
+  {
+   "id": "p29",
+   "status": "completed",
+   "seconds": 3168.99,
+   "returncode": 0,
+   "proofs": 0,
+   "templates": 56,
+   "successful_templates": 0,
+   "solver_seconds": 11559.317,
+   "reference": 0,
+   "recovered": 0,
+   "missing": [],
+   "extra": [],
+   "equivalent_extra": [],
+   "reversal_classes": 0,
+   "new_classes": [],
+   "verified_proofs": 0,
+   "replayed_edges": 0,
+   "search_wall_seconds": 3161.461
+  },
+  {
+   "id": "p30",
+   "status": "timeout",
+   "seconds": 10802.178,
+   "returncode": 1
+  },
+  {
+   "id": "p31",
+   "status": "completed",
+   "seconds": 6681.615,
+   "returncode": 0,
+   "proofs": 6,
+   "templates": 72,
+   "successful_templates": 6,
+   "solver_seconds": 24849.299,
+   "reference": 2,
+   "recovered": 6,
+   "missing": [],
+   "extra": [
+    [
+     2,
+     8,
+     -1,
+     -1,
+     2
+    ],
+    [
+     7,
+     1,
+     2,
+     0,
+     3
+    ],
+    [
+     7,
+     2,
+     3,
+     0,
+     2
+    ],
+    [
+     8,
+     2,
+     3,
+     1,
+     2
+    ]
+   ],
+   "equivalent_extra": [
+    [
+     7,
+     1,
+     2,
+     0,
+     3
+    ],
+    [
+     7,
+     2,
+     3,
+     0,
+     2
+    ]
+   ],
+   "reversal_classes": 3,
+   "new_classes": [
+    [
+     2,
+     8,
+     -1,
+     -1,
+     2
+    ]
+   ],
+   "verified_proofs": 6,
+   "replayed_edges": 12,
+   "search_wall_seconds": 6673.111
+  },
+  {
+   "id": "p32",
+   "status": "completed",
+   "seconds": 1103.162,
+   "returncode": 0,
+   "proofs": 0,
+   "templates": 56,
+   "successful_templates": 0,
+   "solver_seconds": 3610.211,
+   "reference": 0,
+   "recovered": 0,
+   "missing": [],
+   "extra": [],
+   "equivalent_extra": [],
+   "reversal_classes": 0,
+   "new_classes": [],
+   "verified_proofs": 0,
+   "replayed_edges": 0,
+   "search_wall_seconds": 1094.293
+  },
+  {
+   "id": "p33",
+   "status": "completed",
+   "seconds": 3817.364,
+   "returncode": 0,
+   "proofs": 0,
+   "templates": 72,
+   "successful_templates": 0,
+   "solver_seconds": 14114.946,
+   "reference": 0,
+   "recovered": 0,
+   "missing": [],
+   "extra": [],
+   "equivalent_extra": [],
+   "reversal_classes": 0,
+   "new_classes": [],
+   "verified_proofs": 0,
+   "replayed_edges": 0,
+   "search_wall_seconds": 3804.307
+  },
+  {
+   "id": "p34",
+   "status": "completed",
+   "seconds": 4743.312,
+   "returncode": 0,
+   "proofs": 0,
+   "templates": 72,
+   "successful_templates": 0,
+   "solver_seconds": 17581.22,
+   "reference": 0,
+   "recovered": 0,
+   "missing": [],
+   "extra": [],
+   "equivalent_extra": [],
+   "reversal_classes": 0,
+   "new_classes": [],
+   "verified_proofs": 0,
+   "replayed_edges": 0,
+   "search_wall_seconds": 4733.202
+  },
+  {
+   "id": "p35",
+   "status": "completed",
+   "seconds": 1573.74,
+   "returncode": 0,
+   "proofs": 0,
+   "templates": 56,
+   "successful_templates": 0,
+   "solver_seconds": 5380.728,
+   "reference": 0,
+   "recovered": 0,
+   "missing": [],
+   "extra": [],
+   "equivalent_extra": [],
+   "reversal_classes": 0,
+   "new_classes": [],
+   "verified_proofs": 0,
+   "replayed_edges": 0,
+   "search_wall_seconds": 1564.673
+  },
+  {
+   "id": "p36",
+   "status": "completed",
+   "seconds": 3670.324,
+   "returncode": 0,
+   "proofs": 8,
+   "templates": 72,
+   "successful_templates": 6,
+   "solver_seconds": 13371.656,
+   "reference": 2,
+   "recovered": 8,
+   "missing": [],
+   "extra": [
+    [
+     2,
+     0,
+     1,
+     1,
+     1
+    ],
+    [
+     2,
+     7,
+     1,
+     -1,
+     2
+    ],
+    [
+     2,
+     7,
+     3,
+     -1,
+     4
+    ],
+    [
+     7,
+     0,
+     1,
+     -1,
+     1
+    ],
+    [
+     7,
+     2,
+     1,
+     1,
+     2
+    ],
+    [
+     7,
+     2,
+     1,
+     1,
+     4
+    ]
+   ],
+   "equivalent_extra": [
+    [
+     2,
+     0,
+     1,
+     1,
+     1
+    ],
+    [
+     7,
+     0,
+     1,
+     -1,
+     1
+    ]
+   ],
+   "reversal_classes": 4,
+   "new_classes": [
+    [
+     2,
+     7,
+     1,
+     -1,
+     2
+    ],
+    [
+     2,
+     7,
+     3,
+     -1,
+     4
+    ]
+   ],
+   "verified_proofs": 8,
+   "replayed_edges": 20,
+   "search_wall_seconds": 3662.041
+  },
+  {
+   "id": "p37",
+   "status": "completed",
+   "seconds": 2878.877,
+   "returncode": 0,
+   "proofs": 0,
+   "templates": 56,
+   "successful_templates": 0,
+   "solver_seconds": 10347.087,
+   "reference": 0,
+   "recovered": 0,
+   "missing": [],
+   "extra": [],
+   "equivalent_extra": [],
+   "reversal_classes": 0,
+   "new_classes": [],
+   "verified_proofs": 0,
+   "replayed_edges": 0,
+   "search_wall_seconds": 2870.027
+  },
+  {
+   "id": "p38",
+   "status": "completed",
+   "seconds": 3743.796,
+   "returncode": 0,
+   "proofs": 0,
+   "templates": 56,
+   "successful_templates": 0,
+   "solver_seconds": 13928.234,
+   "reference": 0,
+   "recovered": 0,
+   "missing": [],
+   "extra": [],
+   "equivalent_extra": [],
+   "reversal_classes": 0,
+   "new_classes": [],
+   "verified_proofs": 0,
+   "replayed_edges": 0,
+   "search_wall_seconds": 3734.576
+  },
+  {
+   "id": "p39",
+   "status": "completed",
+   "seconds": 1664.614,
+   "returncode": 0,
+   "proofs": 2,
+   "templates": 56,
+   "successful_templates": 2,
+   "solver_seconds": 5731.366,
+   "reference": 1,
+   "recovered": 2,
+   "missing": [],
+   "extra": [
+    [
+     3,
+     1,
+     1,
+     -1,
+     1
+    ]
+   ],
+   "equivalent_extra": [
+    [
+     3,
+     1,
+     1,
+     -1,
+     1
+    ]
+   ],
+   "reversal_classes": 1,
+   "new_classes": [],
+   "verified_proofs": 2,
+   "replayed_edges": 4,
+   "search_wall_seconds": 1656.095
+  },
+  {
+   "id": "p40",
+   "status": "completed",
+   "seconds": 2594.732,
+   "returncode": 0,
+   "proofs": 4,
+   "templates": 56,
+   "successful_templates": 4,
+   "solver_seconds": 9407.499,
+   "reference": 2,
+   "recovered": 4,
+   "missing": [],
+   "extra": [
+    [
+     2,
+     1,
+     2,
+     -1,
+     2
+    ],
+    [
+     6,
+     1,
+     1,
+     2,
+     1
+    ]
+   ],
+   "equivalent_extra": [
+    [
+     2,
+     1,
+     2,
+     -1,
+     2
+    ],
+    [
+     6,
+     1,
+     1,
+     2,
+     1
+    ]
+   ],
+   "reversal_classes": 2,
+   "new_classes": [],
+   "verified_proofs": 4,
+   "replayed_edges": 8,
+   "search_wall_seconds": 2584.934
+  },
+  {
+   "id": "p41",
+   "status": "timeout",
+   "seconds": 10801.472,
+   "returncode": 1
+  },
+  {
+   "id": "p42",
+   "status": "completed",
+   "seconds": 3551.961,
+   "returncode": 0,
+   "proofs": 0,
+   "templates": 72,
+   "successful_templates": 0,
+   "solver_seconds": 12958.258,
+   "reference": 0,
+   "recovered": 0,
+   "missing": [],
+   "extra": [],
+   "equivalent_extra": [],
+   "reversal_classes": 0,
+   "new_classes": [],
+   "verified_proofs": 0,
+   "replayed_edges": 0,
+   "search_wall_seconds": 3542.936
+  },
+  {
+   "id": "p43",
+   "status": "completed",
+   "seconds": 2084.161,
+   "returncode": 0,
+   "proofs": 0,
+   "templates": 56,
+   "successful_templates": 0,
+   "solver_seconds": 7418.284,
+   "reference": 0,
+   "recovered": 0,
+   "missing": [],
+   "extra": [],
+   "equivalent_extra": [],
+   "reversal_classes": 0,
+   "new_classes": [],
+   "verified_proofs": 0,
+   "replayed_edges": 0,
+   "search_wall_seconds": 2073.822
+  },
+  {
+   "id": "p44",
+   "status": "completed",
+   "seconds": 3603.351,
+   "returncode": 0,
+   "proofs": 0,
+   "templates": 72,
+   "successful_templates": 0,
+   "solver_seconds": 13223.836,
+   "reference": 0,
+   "recovered": 0,
+   "missing": [],
+   "extra": [],
+   "equivalent_extra": [],
+   "reversal_classes": 0,
+   "new_classes": [],
+   "verified_proofs": 0,
+   "replayed_edges": 0,
+   "search_wall_seconds": 3593.322
+  },
+  {
+   "id": "p45",
+   "status": "completed",
+   "seconds": 5823.94,
+   "returncode": 0,
+   "proofs": 4,
+   "templates": 72,
+   "successful_templates": 4,
+   "solver_seconds": 22055.632,
+   "reference": 1,
+   "recovered": 4,
+   "missing": [],
+   "extra": [
+    [
+     2,
+     3,
+     4,
+     1,
+     4
+    ],
+    [
+     3,
+     2,
+     0,
+     -1,
+     4
+    ],
+    [
+     7,
+     3,
+     1,
+     -4,
+     1
+    ]
+   ],
+   "equivalent_extra": [
+    [
+     7,
+     3,
+     1,
+     -4,
+     1
+    ]
+   ],
+   "reversal_classes": 2,
+   "new_classes": [
+    [
+     2,
+     3,
+     4,
+     1,
+     4
+    ]
+   ],
+   "verified_proofs": 4,
+   "replayed_edges": 8,
+   "search_wall_seconds": 5815.763
+  },
+  {
+   "id": "p46",
+   "status": "completed",
+   "seconds": 5768.483,
+   "returncode": 0,
+   "proofs": 4,
+   "templates": 72,
+   "successful_templates": 4,
+   "solver_seconds": 21638.357,
+   "reference": 0,
+   "recovered": 4,
+   "missing": [],
+   "extra": [
+    [
+     0,
+     3,
+     -1,
+     1,
+     1
+    ],
+    [
+     0,
+     4,
+     -1,
+     -1,
+     2
+    ],
+    [
+     3,
+     0,
+     2,
+     -1,
+     1
+    ],
+    [
+     4,
+     0,
+     3,
+     1,
+     2
+    ]
+   ],
+   "equivalent_extra": [],
+   "reversal_classes": 2,
+   "new_classes": [
+    [
+     0,
+     3,
+     -1,
+     1,
+     1
+    ],
+    [
+     0,
+     4,
+     -1,
+     -1,
+     2
+    ]
+   ],
+   "verified_proofs": 4,
+   "replayed_edges": 10,
+   "search_wall_seconds": 5759.211
+  },
+  {
+   "id": "p47",
+   "status": "completed",
+   "seconds": 9166.818,
+   "returncode": 0,
+   "proofs": 6,
+   "templates": 56,
+   "successful_templates": 6,
+   "solver_seconds": 34394.184,
+   "reference": 1,
+   "recovered": 6,
+   "missing": [],
+   "extra": [
+    [
+     0,
+     3,
+     1,
+     -1,
+     1
+    ],
+    [
+     2,
+     3,
+     4,
+     1,
+     2
+    ],
+    [
+     3,
+     0,
+     0,
+     1,
+     1
+    ],
+    [
+     3,
+     2,
+     -2,
+     -1,
+     2
+    ],
+    [
+     6,
+     3,
+     1,
+     1,
+     1
+    ]
+   ],
+   "equivalent_extra": [
+    [
+     6,
+     3,
+     1,
+     1,
+     1
+    ]
+   ],
+   "reversal_classes": 3,
+   "new_classes": [
+    [
+     0,
+     3,
+     1,
+     -1,
+     1
+    ],
+    [
+     2,
+     3,
+     4,
+     1,
+     2
+    ]
+   ],
+   "verified_proofs": 6,
+   "replayed_edges": 12,
+   "search_wall_seconds": 9159.559
+  },
+  {
+   "id": "p48",
+   "status": "completed",
+   "seconds": 3291.856,
+   "returncode": 0,
+   "proofs": 0,
+   "templates": 72,
+   "successful_templates": 0,
+   "solver_seconds": 12031.839,
+   "reference": 0,
+   "recovered": 0,
+   "missing": [],
+   "extra": [],
+   "equivalent_extra": [],
+   "reversal_classes": 0,
+   "new_classes": [],
+   "verified_proofs": 0,
+   "replayed_edges": 0,
+   "search_wall_seconds": 3282.282
+  },
+  {
+   "id": "p49",
+   "status": "completed",
+   "seconds": 8614.524,
+   "returncode": 0,
+   "proofs": 0,
+   "templates": 72,
+   "successful_templates": 0,
+   "solver_seconds": 32648.394,
+   "reference": 0,
+   "recovered": 0,
+   "missing": [],
+   "extra": [],
+   "equivalent_extra": [],
+   "reversal_classes": 0,
+   "new_classes": [],
+   "verified_proofs": 0,
+   "replayed_edges": 0,
+   "search_wall_seconds": 8604.764
+  },
+  {
+   "id": "p50",
+   "status": "completed",
+   "seconds": 4906.003,
+   "returncode": 0,
+   "proofs": 112,
+   "templates": 56,
+   "successful_templates": 22,
+   "solver_seconds": 18413.485,
+   "reference": 11,
+   "recovered": 112,
+   "missing": [
+    [
+     2,
+     4,
+     0,
+     1,
+     2
+    ],
+    [
+     3,
+     4,
+     0,
+     -1,
+     2
+    ],
+    [
+     3,
+     4,
+     0,
+     2,
+     1
+    ],
+    [
+     4,
+     6,
+     0,
+     -2,
+     1
+    ]
+   ],
+   "extra": [
+    [
+     0,
+     2,
+     1,
+     2,
+     1
+    ],
+    [
+     0,
+     2,
+     2,
+     -1,
+     2
+    ],
+    [
+     0,
+     3,
+     1,
+     2,
+     1
+    ],
+    [
+     0,
+     3,
+     2,
+     -1,
+     2
+    ],
+    [
+     0,
+     4,
+     -1,
+     3,
+     2
+    ],
+    [
+     0,
+     4,
+     1,
+     -1,
+     4
+    ],
+    [
+     0,
+     4,
+     3,
+     -3,
+     2
+    ],
+    [
+     0,
+     4,
+     3,
+     1,
+     4
+    ],
+    [
+     2,
+     0,
+     0,
+     -2,
+     1
+    ],
+    [
+     2,
+     0,
+     0,
+     1,
+     2
+    ],
+    [
+     2,
+     0,
+     1,
+     2,
+     1
+    ],
+    [
+     2,
+     0,
+     2,
+     -1,
+     2
+    ],
+    [
+     2,
+     3,
+     1,
+     2,
+     1
+    ],
+    [
+     2,
+     3,
+     2,
+     -1,
+     2
+    ],
+    [
+     2,
+     4,
+     -6,
+     -2,
+     5
+    ],
+    [
+     2,
+     4,
+     -4,
+     -3,
+     5
+    ],
+    [
+     2,
+     4,
+     -3,
+     -6,
+     10
+    ],
+    [
+     2,
+     4,
+     -1,
+     -2,
+     2
+    ],
+    [
+     2,
+     4,
+     -1,
+     -2,
+     5
+    ],
+    [
+     2,
+     4,
+     1,
+     -2,
+     2
+    ],
+    [
+     2,
+     4,
+     2,
+     -1,
+     1
+    ],
+    [
+     2,
+     4,
+     3,
+     -1,
+     1
+    ],
+    [
+     2,
+     4,
+     4,
+     -2,
+     5
+    ],
+    [
+     2,
+     4,
+     6,
+     -3,
+     5
+    ],
+    [
+     2,
+     4,
+     7,
+     -6,
+     10
+    ],
+    [
+     2,
+     4,
+     9,
+     -2,
+     5
+    ],
+    [
+     2,
+     4,
+     11,
+     -3,
+     5
+    ],
+    [
+     3,
+     0,
+     0,
+     -2,
+     1
+    ],
+    [
+     3,
+     0,
+     0,
+     1,
+     2
+    ],
+    [
+     3,
+     0,
+     1,
+     2,
+     1
+    ],
+    [
+     3,
+     0,
+     2,
+     -1,
+     2
+    ],
+    [
+     3,
+     2,
+     0,
+     -2,
+     1
+    ],
+    [
+     3,
+     2,
+     0,
+     1,
+     2
+    ],
+    [
+     3,
+     2,
+     1,
+     2,
+     1
+    ],
+    [
+     3,
+     4,
+     -3,
+     6,
+     5
+    ],
+    [
+     3,
+     4,
+     -3,
+     6,
+     10
+    ],
+    [
+     3,
+     4,
+     -1,
+     2,
+     10
+    ],
+    [
+     3,
+     4,
+     1,
+     3,
+     5
+    ],
+    [
+     3,
+     4,
+     2,
+     6,
+     5
+    ],
+    [
+     3,
+     4,
+     6,
+     3,
+     5
+    ],
+    [
+     3,
+     4,
+     7,
+     1,
+     5
+    ],
+    [
+     3,
+     4,
+     7,
+     6,
+     5
+    ],
+    [
+     3,
+     4,
+     7,
+     6,
+     10
+    ],
+    [
+     3,
+     4,
+     9,
+     2,
+     10
+    ],
+    [
+     3,
+     4,
+     11,
+     3,
+     5
+    ],
+    [
+     3,
+     4,
+     12,
+     6,
+     5
+    ],
+    [
+     3,
+     4,
+     17,
+     6,
+     5
+    ],
+    [
+     3,
+     5,
+     2,
+     1,
+     2
+    ],
+    [
+     3,
+     6,
+     1,
+     1,
+     4
+    ],
+    [
+     3,
+     6,
+     3,
+     -1,
+     4
+    ],
+    [
+     4,
+     0,
+     -1,
+     3,
+     2
+    ],
+    [
+     4,
+     0,
+     1,
+     -1,
+     4
+    ],
+    [
+     4,
+     0,
+     3,
+     -3,
+     2
+    ],
+    [
+     4,
+     0,
+     3,
+     1,
+     4
+    ],
+    [
+     4,
+     2,
+     -6,
+     3,
+     5
+    ],
+    [
+     4,
+     2,
+     -4,
+     2,
+     5
+    ],
+    [
+     4,
+     2,
+     -2,
+     1,
+     1
+    ],
+    [
+     4,
+     2,
+     -1,
+     1,
+     1
+    ],
+    [
+     4,
+     2,
+     -1,
+     3,
+     5
+    ],
+    [
+     4,
+     2,
+     1,
+     2,
+     2
+    ],
+    [
+     4,
+     2,
+     1,
+     2,
+     5
+    ],
+    [
+     4,
+     2,
+     3,
+     2,
+     2
+    ],
+    [
+     4,
+     2,
+     3,
+     6,
+     10
+    ],
+    [
+     4,
+     2,
+     6,
+     2,
+     5
+    ],
+    [
+     4,
+     2,
+     9,
+     3,
+     5
+    ],
+    [
+     4,
+     2,
+     11,
+     2,
+     5
+    ],
+    [
+     4,
+     2,
+     13,
+     6,
+     10
+    ],
+    [
+     4,
+     3,
+     -12,
+     -6,
+     5
+    ],
+    [
+     4,
+     3,
+     -7,
+     -6,
+     5
+    ],
+    [
+     4,
+     3,
+     -6,
+     -3,
+     5
+    ],
+    [
+     4,
+     3,
+     -2,
+     -6,
+     5
+    ],
+    [
+     4,
+     3,
+     -2,
+     -1,
+     5
+    ],
+    [
+     4,
+     3,
+     -1,
+     -3,
+     5
+    ],
+    [
+     4,
+     3,
+     1,
+     -2,
+     10
+    ],
+    [
+     4,
+     3,
+     3,
+     -6,
+     5
+    ],
+    [
+     4,
+     3,
+     3,
+     -6,
+     10
+    ],
+    [
+     4,
+     3,
+     4,
+     -3,
+     5
+    ],
+    [
+     4,
+     3,
+     8,
+     -6,
+     5
+    ],
+    [
+     4,
+     3,
+     11,
+     -2,
+     10
+    ],
+    [
+     4,
+     3,
+     13,
+     -6,
+     10
+    ],
+    [
+     4,
+     6,
+     -1,
+     -2,
+     10
+    ],
+    [
+     4,
+     6,
+     9,
+     -2,
+     10
+    ],
+    [
+     5,
+     3,
+     0,
+     -1,
+     2
+    ],
+    [
+     5,
+     3,
+     2,
+     1,
+     2
+    ],
+    [
+     5,
+     4,
+     2,
+     1,
+     2
+    ],
+    [
+     5,
+     6,
+     -1,
+     2,
+     2
+    ],
+    [
+     5,
+     6,
+     -1,
+     2,
+     10
+    ],
+    [
+     5,
+     6,
+     1,
+     -2,
+     10
+    ],
+    [
+     5,
+     6,
+     1,
+     2,
+     2
+    ],
+    [
+     5,
+     6,
+     2,
+     1,
+     5
+    ],
+    [
+     5,
+     6,
+     3,
+     -1,
+     5
+    ],
+    [
+     5,
+     6,
+     9,
+     2,
+     10
+    ],
+    [
+     5,
+     6,
+     11,
+     -2,
+     10
+    ],
+    [
+     6,
+     3,
+     1,
+     1,
+     4
+    ],
+    [
+     6,
+     3,
+     3,
+     -1,
+     4
+    ],
+    [
+     6,
+     4,
+     1,
+     2,
+     10
+    ],
+    [
+     6,
+     4,
+     11,
+     2,
+     10
+    ],
+    [
+     6,
+     5,
+     -1,
+     2,
+     10
+    ],
+    [
+     6,
+     5,
+     1,
+     -2,
+     2
+    ],
+    [
+     6,
+     5,
+     1,
+     -2,
+     10
+    ],
+    [
+     6,
+     5,
+     2,
+     1,
+     5
+    ],
+    [
+     6,
+     5,
+     3,
+     -2,
+     2
+    ],
+    [
+     6,
+     5,
+     3,
+     -1,
+     5
+    ],
+    [
+     6,
+     5,
+     9,
+     2,
+     10
+    ],
+    [
+     6,
+     5,
+     11,
+     -2,
+     10
+    ]
+   ],
+   "equivalent_extra": [
+    [
+     2,
+     0,
+     1,
+     2,
+     1
+    ],
+    [
+     2,
+     0,
+     2,
+     -1,
+     2
+    ],
+    [
+     3,
+     0,
+     1,
+     2,
+     1
+    ],
+    [
+     3,
+     0,
+     2,
+     -1,
+     2
+    ],
+    [
+     3,
+     2,
+     1,
+     2,
+     1
+    ],
+    [
+     5,
+     3,
+     2,
+     1,
+     2
+    ],
+    [
+     5,
+     4,
+     2,
+     1,
+     2
+    ]
+   ],
+   "reversal_classes": 56,
+   "new_classes": [
+    [
+     0,
+     2,
+     1,
+     2,
+     1
+    ],
+    [
+     0,
+     2,
+     2,
+     -1,
+     2
+    ],
+    [
+     0,
+     3,
+     1,
+     2,
+     1
+    ],
+    [
+     0,
+     3,
+     2,
+     -1,
+     2
+    ],
+    [
+     0,
+     4,
+     -1,
+     3,
+     2
+    ],
+    [
+     0,
+     4,
+     1,
+     -1,
+     4
+    ],
+    [
+     0,
+     4,
+     3,
+     -3,
+     2
+    ],
+    [
+     0,
+     4,
+     3,
+     1,
+     4
+    ],
+    [
+     2,
+     3,
+     1,
+     2,
+     1
+    ],
+    [
+     2,
+     3,
+     2,
+     -1,
+     2
+    ],
+    [
+     2,
+     4,
+     -6,
+     -2,
+     5
+    ],
+    [
+     2,
+     4,
+     -4,
+     -3,
+     5
+    ],
+    [
+     2,
+     4,
+     -3,
+     -6,
+     10
+    ],
+    [
+     2,
+     4,
+     -1,
+     -2,
+     2
+    ],
+    [
+     2,
+     4,
+     -1,
+     -2,
+     5
+    ],
+    [
+     2,
+     4,
+     1,
+     -2,
+     2
+    ],
+    [
+     2,
+     4,
+     2,
+     -1,
+     1
+    ],
+    [
+     2,
+     4,
+     3,
+     -1,
+     1
+    ],
+    [
+     2,
+     4,
+     4,
+     -2,
+     5
+    ],
+    [
+     2,
+     4,
+     6,
+     -3,
+     5
+    ],
+    [
+     2,
+     4,
+     7,
+     -6,
+     10
+    ],
+    [
+     2,
+     4,
+     9,
+     -2,
+     5
+    ],
+    [
+     2,
+     4,
+     11,
+     -3,
+     5
+    ],
+    [
+     3,
+     4,
+     -3,
+     6,
+     5
+    ],
+    [
+     3,
+     4,
+     -3,
+     6,
+     10
+    ],
+    [
+     3,
+     4,
+     -1,
+     2,
+     10
+    ],
+    [
+     3,
+     4,
+     1,
+     3,
+     5
+    ],
+    [
+     3,
+     4,
+     2,
+     6,
+     5
+    ],
+    [
+     3,
+     4,
+     6,
+     3,
+     5
+    ],
+    [
+     3,
+     4,
+     7,
+     1,
+     5
+    ],
+    [
+     3,
+     4,
+     7,
+     6,
+     5
+    ],
+    [
+     3,
+     4,
+     7,
+     6,
+     10
+    ],
+    [
+     3,
+     4,
+     9,
+     2,
+     10
+    ],
+    [
+     3,
+     4,
+     11,
+     3,
+     5
+    ],
+    [
+     3,
+     4,
+     12,
+     6,
+     5
+    ],
+    [
+     3,
+     4,
+     17,
+     6,
+     5
+    ],
+    [
+     3,
+     5,
+     2,
+     1,
+     2
+    ],
+    [
+     3,
+     6,
+     1,
+     1,
+     4
+    ],
+    [
+     3,
+     6,
+     3,
+     -1,
+     4
+    ],
+    [
+     4,
+     6,
+     -1,
+     -2,
+     10
+    ],
+    [
+     4,
+     6,
+     9,
+     -2,
+     10
+    ],
+    [
+     5,
+     6,
+     -1,
+     2,
+     2
+    ],
+    [
+     5,
+     6,
+     -1,
+     2,
+     10
+    ],
+    [
+     5,
+     6,
+     1,
+     -2,
+     10
+    ],
+    [
+     5,
+     6,
+     1,
+     2,
+     2
+    ],
+    [
+     5,
+     6,
+     2,
+     1,
+     5
+    ],
+    [
+     5,
+     6,
+     3,
+     -1,
+     5
+    ],
+    [
+     5,
+     6,
+     9,
+     2,
+     10
+    ],
+    [
+     5,
+     6,
+     11,
+     -2,
+     10
+    ]
+   ],
+   "verified_proofs": 112,
+   "replayed_edges": 320,
+   "search_wall_seconds": 4896.418
+  },
+  {
+   "id": "p51",
+   "status": "completed",
+   "seconds": 4350.508,
+   "returncode": 0,
+   "proofs": 10,
+   "templates": 72,
+   "successful_templates": 8,
+   "solver_seconds": 16131.083,
+   "reference": 2,
+   "recovered": 10,
+   "missing": [],
+   "extra": [
+    [
+     1,
+     5,
+     1,
+     1,
+     2
+    ],
+    [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     2,
+     3,
+     1,
+     -1,
+     2
+    ],
+    [
+     2,
+     3,
+     3,
+     -1,
+     2
+    ],
+    [
+     3,
+     1,
+     1,
+     -1,
+     1
+    ],
+    [
+     3,
+     2,
+     -1,
+     1,
+     2
+    ],
+    [
+     3,
+     2,
+     1,
+     1,
+     2
+    ],
+    [
+     5,
+     1,
+     1,
+     -1,
+     2
+    ]
+   ],
+   "equivalent_extra": [
+    [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     3,
+     1,
+     1,
+     -1,
+     1
+    ]
+   ],
+   "reversal_classes": 5,
+   "new_classes": [
+    [
+     1,
+     5,
+     1,
+     1,
+     2
+    ],
+    [
+     2,
+     3,
+     1,
+     -1,
+     2
+    ],
+    [
+     2,
+     3,
+     3,
+     -1,
+     2
+    ]
+   ],
+   "verified_proofs": 10,
+   "replayed_edges": 26,
+   "search_wall_seconds": 4340.9
+  },
+  {
+   "id": "p52",
+   "status": "completed",
+   "seconds": 1143.944,
+   "returncode": 0,
+   "proofs": 12,
+   "templates": 56,
+   "successful_templates": 12,
+   "solver_seconds": 3777.421,
+   "reference": 6,
+   "recovered": 12,
+   "missing": [],
+   "extra": [
+    [
+     2,
+     0,
+     2,
+     0,
+     1
+    ],
+    [
+     3,
+     0,
+     2,
+     0,
+     1
+    ],
+    [
+     4,
+     0,
+     2,
+     0,
+     1
+    ],
+    [
+     4,
+     3,
+     1,
+     0,
+     2
+    ],
+    [
+     5,
+     0,
+     2,
+     0,
+     1
+    ],
+    [
+     5,
+     2,
+     1,
+     0,
+     2
+    ]
+   ],
+   "equivalent_extra": [
+    [
+     2,
+     0,
+     2,
+     0,
+     1
+    ],
+    [
+     3,
+     0,
+     2,
+     0,
+     1
+    ],
+    [
+     4,
+     0,
+     2,
+     0,
+     1
+    ],
+    [
+     4,
+     3,
+     1,
+     0,
+     2
+    ],
+    [
+     5,
+     0,
+     2,
+     0,
+     1
+    ],
+    [
+     5,
+     2,
+     1,
+     0,
+     2
+    ]
+   ],
+   "reversal_classes": 6,
+   "new_classes": [],
+   "verified_proofs": 12,
+   "replayed_edges": 36,
+   "search_wall_seconds": 1133.645
+  },
+  {
+   "id": "p53",
+   "status": "completed",
+   "seconds": 3133.115,
+   "returncode": 0,
+   "proofs": 2,
+   "templates": 56,
+   "successful_templates": 2,
+   "solver_seconds": 11510.967,
+   "reference": 0,
+   "recovered": 2,
+   "missing": [],
+   "extra": [
+    [
+     1,
+     5,
+     -2,
+     1,
+     2
+    ],
+    [
+     5,
+     1,
+     4,
+     -1,
+     2
+    ]
+   ],
+   "equivalent_extra": [],
+   "reversal_classes": 1,
+   "new_classes": [
+    [
+     1,
+     5,
+     -2,
+     1,
+     2
+    ]
+   ],
+   "verified_proofs": 2,
+   "replayed_edges": 4,
+   "search_wall_seconds": 3123.792
+  },
+  {
+   "id": "p54",
+   "status": "completed",
+   "seconds": 3313.228,
+   "returncode": 0,
+   "proofs": 0,
+   "templates": 56,
+   "successful_templates": 0,
+   "solver_seconds": 11322.88,
+   "reference": 0,
+   "recovered": 0,
+   "missing": [],
+   "extra": [],
+   "equivalent_extra": [],
+   "reversal_classes": 0,
+   "new_classes": [],
+   "verified_proofs": 0,
+   "replayed_edges": 0,
+   "search_wall_seconds": 3302.152
+  },
+  {
+   "id": "p55",
+   "status": "completed",
+   "seconds": 7241.479,
+   "returncode": 0,
+   "proofs": 8,
+   "templates": 72,
+   "successful_templates": 6,
+   "solver_seconds": 26370.38,
+   "reference": 2,
+   "recovered": 8,
+   "missing": [],
+   "extra": [
+    [
+     4,
+     0,
+     1,
+     -1,
+     1
+    ],
+    [
+     4,
+     6,
+     1,
+     1,
+     2
+    ],
+    [
+     4,
+     6,
+     1,
+     1,
+     4
+    ],
+    [
+     6,
+     0,
+     1,
+     1,
+     1
+    ],
+    [
+     6,
+     4,
+     1,
+     -1,
+     2
+    ],
+    [
+     6,
+     4,
+     3,
+     -1,
+     4
+    ]
+   ],
+   "equivalent_extra": [
+    [
+     4,
+     0,
+     1,
+     -1,
+     1
+    ],
+    [
+     6,
+     0,
+     1,
+     1,
+     1
+    ]
+   ],
+   "reversal_classes": 4,
+   "new_classes": [
+    [
+     4,
+     6,
+     1,
+     1,
+     2
+    ],
+    [
+     4,
+     6,
+     1,
+     1,
+     4
+    ]
+   ],
+   "verified_proofs": 8,
+   "replayed_edges": 20,
+   "search_wall_seconds": 7232.122
+  },
+  {
+   "id": "p56",
+   "status": "completed",
+   "seconds": 4059.684,
+   "returncode": 0,
+   "proofs": 8,
+   "templates": 56,
+   "successful_templates": 8,
+   "solver_seconds": 14146.322,
+   "reference": 0,
+   "recovered": 8,
+   "missing": [],
+   "extra": [
+    [
+     1,
+     3,
+     2,
+     -1,
+     1
+    ],
+    [
+     2,
+     7,
+     1,
+     1,
+     1
+    ],
+    [
+     3,
+     1,
+     -1,
+     1,
+     1
+    ],
+    [
+     3,
+     4,
+     -1,
+     -1,
+     2
+    ],
+    [
+     4,
+     3,
+     3,
+     1,
+     2
+    ],
+    [
+     4,
+     7,
+     1,
+     1,
+     1
+    ],
+    [
+     7,
+     2,
+     0,
+     -1,
+     1
+    ],
+    [
+     7,
+     4,
+     0,
+     -1,
+     1
+    ]
+   ],
+   "equivalent_extra": [],
+   "reversal_classes": 4,
+   "new_classes": [
+    [
+     1,
+     3,
+     2,
+     -1,
+     1
+    ],
+    [
+     2,
+     7,
+     1,
+     1,
+     1
+    ],
+    [
+     3,
+     4,
+     -1,
+     -1,
+     2
+    ],
+    [
+     4,
+     7,
+     1,
+     1,
+     1
+    ]
+   ],
+   "verified_proofs": 8,
+   "replayed_edges": 26,
+   "search_wall_seconds": 4050.568
+  },
+  {
+   "id": "p57",
+   "status": "completed",
+   "seconds": 4868.776,
+   "returncode": 0,
+   "proofs": 6,
+   "templates": 72,
+   "successful_templates": 6,
+   "solver_seconds": 17223.067,
+   "reference": 3,
+   "recovered": 6,
+   "missing": [],
+   "extra": [
+    [
+     2,
+     0,
+     1,
+     -1,
+     1
+    ],
+    [
+     4,
+     0,
+     1,
+     1,
+     1
+    ],
+    [
+     5,
+     0,
+     1,
+     -1,
+     1
+    ]
+   ],
+   "equivalent_extra": [
+    [
+     2,
+     0,
+     1,
+     -1,
+     1
+    ],
+    [
+     4,
+     0,
+     1,
+     1,
+     1
+    ],
+    [
+     5,
+     0,
+     1,
+     -1,
+     1
+    ]
+   ],
+   "reversal_classes": 3,
+   "new_classes": [],
+   "verified_proofs": 6,
+   "replayed_edges": 12,
+   "search_wall_seconds": 4821.91
+  },
+  {
+   "id": "p58",
+   "status": "completed",
+   "seconds": 5432.856,
+   "returncode": 0,
+   "proofs": 0,
+   "templates": 72,
+   "successful_templates": 0,
+   "solver_seconds": 19988.925,
+   "reference": 0,
+   "recovered": 0,
+   "missing": [],
+   "extra": [],
+   "equivalent_extra": [],
+   "reversal_classes": 0,
+   "new_classes": [],
+   "verified_proofs": 0,
+   "replayed_edges": 0,
+   "search_wall_seconds": 5401.889
+  },
+  {
+   "id": "p59",
+   "status": "completed",
+   "seconds": 8581.749,
+   "returncode": 0,
+   "proofs": 4,
+   "templates": 72,
+   "successful_templates": 4,
+   "solver_seconds": 32571.118,
+   "reference": 1,
+   "recovered": 4,
+   "missing": [],
+   "extra": [
+    [
+     0,
+     3,
+     1,
+     -1,
+     1
+    ],
+    [
+     3,
+     0,
+     0,
+     1,
+     1
+    ],
+    [
+     4,
+     3,
+     1,
+     1,
+     1
+    ]
+   ],
+   "equivalent_extra": [
+    [
+     4,
+     3,
+     1,
+     1,
+     1
+    ]
+   ],
+   "reversal_classes": 2,
+   "new_classes": [
+    [
+     0,
+     3,
+     1,
+     -1,
+     1
+    ]
+   ],
+   "verified_proofs": 4,
+   "replayed_edges": 12,
+   "search_wall_seconds": 8569.452
+  },
+  {
+   "id": "p60",
+   "status": "completed",
+   "seconds": 3947.184,
+   "returncode": 0,
+   "proofs": 0,
+   "templates": 72,
+   "successful_templates": 0,
+   "solver_seconds": 14345.358,
+   "reference": 0,
+   "recovered": 0,
+   "missing": [],
+   "extra": [],
+   "equivalent_extra": [],
+   "reversal_classes": 0,
+   "new_classes": [],
+   "verified_proofs": 0,
+   "replayed_edges": 0,
+   "search_wall_seconds": 3940.34
+  },
+  {
+   "id": "p61",
+   "status": "completed",
+   "seconds": 7079.777,
+   "returncode": 0,
+   "proofs": 4,
+   "templates": 56,
+   "successful_templates": 4,
+   "solver_seconds": 26428.257,
+   "reference": 0,
+   "recovered": 4,
+   "missing": [],
+   "extra": [
+    [
+     0,
+     3,
+     -1,
+     1,
+     1
+    ],
+    [
+     3,
+     0,
+     2,
+     -1,
+     1
+    ],
+    [
+     3,
+     4,
+     2,
+     1,
+     5
+    ],
+    [
+     4,
+     3,
+     3,
+     -1,
+     5
+    ]
+   ],
+   "equivalent_extra": [],
+   "reversal_classes": 2,
+   "new_classes": [
+    [
+     0,
+     3,
+     -1,
+     1,
+     1
+    ],
+    [
+     3,
+     4,
+     2,
+     1,
+     5
+    ]
+   ],
+   "verified_proofs": 4,
+   "replayed_edges": 8,
+   "search_wall_seconds": 7067.1
+  },
+  {
+   "id": "p62",
+   "status": "completed",
+   "seconds": 5245.356,
+   "returncode": 0,
+   "proofs": 2,
+   "templates": 56,
+   "successful_templates": 2,
+   "solver_seconds": 19406.478,
+   "reference": 0,
+   "recovered": 2,
+   "missing": [],
+   "extra": [
+    [
+     2,
+     4,
+     1,
+     -2,
+     2
+    ],
+    [
+     4,
+     2,
+     1,
+     2,
+     2
+    ]
+   ],
+   "equivalent_extra": [],
+   "reversal_classes": 1,
+   "new_classes": [
+    [
+     2,
+     4,
+     1,
+     -2,
+     2
+    ]
+   ],
+   "verified_proofs": 2,
+   "replayed_edges": 4,
+   "search_wall_seconds": 5236.089
+  },
+  {
+   "id": "p63",
+   "status": "completed",
+   "seconds": 8426.942,
+   "returncode": 0,
+   "proofs": 4,
+   "templates": 72,
+   "successful_templates": 4,
+   "solver_seconds": 31037.475,
+   "reference": 2,
+   "recovered": 4,
+   "missing": [],
+   "extra": [
+    [
+     6,
+     3,
+     2,
+     0,
+     1
+    ],
+    [
+     6,
+     4,
+     1,
+     0,
+     2
+    ]
+   ],
+   "equivalent_extra": [
+    [
+     6,
+     3,
+     2,
+     0,
+     1
+    ],
+    [
+     6,
+     4,
+     1,
+     0,
+     2
+    ]
+   ],
+   "reversal_classes": 2,
+   "new_classes": [],
+   "verified_proofs": 4,
+   "replayed_edges": 8,
+   "search_wall_seconds": 8415.984
+  },
+  {
+   "id": "p64",
+   "status": "completed",
+   "seconds": 6202.462,
+   "returncode": 0,
+   "proofs": 0,
+   "templates": 56,
+   "successful_templates": 0,
+   "solver_seconds": 22768.779,
+   "reference": 0,
+   "recovered": 0,
+   "missing": [],
+   "extra": [],
+   "equivalent_extra": [],
+   "reversal_classes": 0,
+   "new_classes": [],
+   "verified_proofs": 0,
+   "replayed_edges": 0,
+   "search_wall_seconds": 6193.964
+  },
+  {
+   "id": "p65",
+   "status": "completed",
+   "seconds": 2395.429,
+   "returncode": 0,
+   "proofs": 0,
+   "templates": 56,
+   "successful_templates": 0,
+   "solver_seconds": 8406.234,
+   "reference": 0,
+   "recovered": 0,
+   "missing": [],
+   "extra": [],
+   "equivalent_extra": [],
+   "reversal_classes": 0,
+   "new_classes": [],
+   "verified_proofs": 0,
+   "replayed_edges": 0,
+   "search_wall_seconds": 2387.005
+  },
+  {
+   "id": "p66",
+   "status": "completed",
+   "seconds": 2592.165,
+   "returncode": 0,
+   "proofs": 2,
+   "templates": 56,
+   "successful_templates": 2,
+   "solver_seconds": 8364.44,
+   "reference": 0,
+   "recovered": 2,
+   "missing": [],
+   "extra": [
+    [
+     2,
+     4,
+     2,
+     1,
+     4
+    ],
+    [
+     4,
+     2,
+     2,
+     -1,
+     4
+    ]
+   ],
+   "equivalent_extra": [],
+   "reversal_classes": 1,
+   "new_classes": [
+    [
+     2,
+     4,
+     2,
+     1,
+     4
+    ]
+   ],
+   "verified_proofs": 2,
+   "replayed_edges": 4,
+   "search_wall_seconds": 2584.197
+  },
+  {
+   "id": "p67",
+   "status": "completed",
+   "seconds": 2877.864,
+   "returncode": 0,
+   "proofs": 2,
+   "templates": 56,
+   "successful_templates": 2,
+   "solver_seconds": 9214.048,
+   "reference": 1,
+   "recovered": 2,
+   "missing": [],
+   "extra": [
+    [
+     3,
+     0,
+     1,
+     -1,
+     1
+    ]
+   ],
+   "equivalent_extra": [
+    [
+     3,
+     0,
+     1,
+     -1,
+     1
+    ]
+   ],
+   "reversal_classes": 1,
+   "new_classes": [],
+   "verified_proofs": 2,
+   "replayed_edges": 6,
+   "search_wall_seconds": 2854.579
+  },
+  {
+   "id": "p68",
+   "status": "completed",
+   "seconds": 3458.596,
+   "returncode": 0,
+   "proofs": 0,
+   "templates": 72,
+   "successful_templates": 0,
+   "solver_seconds": 12050.183,
+   "reference": 0,
+   "recovered": 0,
+   "missing": [],
+   "extra": [],
+   "equivalent_extra": [],
+   "reversal_classes": 0,
+   "new_classes": [],
+   "verified_proofs": 0,
+   "replayed_edges": 0,
+   "search_wall_seconds": 3447.735
+  },
+  {
+   "id": "p69",
+   "status": "completed",
+   "seconds": 1759.462,
+   "returncode": 0,
+   "proofs": 6,
+   "templates": 56,
+   "successful_templates": 6,
+   "solver_seconds": 5325.173,
+   "reference": 3,
+   "recovered": 6,
+   "missing": [],
+   "extra": [
+    [
+     4,
+     0,
+     2,
+     0,
+     1
+    ],
+    [
+     5,
+     0,
+     2,
+     0,
+     1
+    ],
+    [
+     5,
+     4,
+     1,
+     0,
+     2
+    ]
+   ],
+   "equivalent_extra": [
+    [
+     4,
+     0,
+     2,
+     0,
+     1
+    ],
+    [
+     5,
+     0,
+     2,
+     0,
+     1
+    ],
+    [
+     5,
+     4,
+     1,
+     0,
+     2
+    ]
+   ],
+   "reversal_classes": 3,
+   "new_classes": [],
+   "verified_proofs": 6,
+   "replayed_edges": 12,
+   "search_wall_seconds": 1746.269
+  },
+  {
+   "id": "p70",
+   "status": "completed",
+   "seconds": 3680.408,
+   "returncode": 0,
+   "proofs": 4,
+   "templates": 72,
+   "successful_templates": 4,
+   "solver_seconds": 13462.774,
+   "reference": 2,
+   "recovered": 4,
+   "missing": [],
+   "extra": [
+    [
+     7,
+     2,
+     1,
+     0,
+     2
+    ],
+    [
+     7,
+     4,
+     2,
+     0,
+     1
+    ]
+   ],
+   "equivalent_extra": [
+    [
+     7,
+     2,
+     1,
+     0,
+     2
+    ],
+    [
+     7,
+     4,
+     2,
+     0,
+     1
+    ]
+   ],
+   "reversal_classes": 2,
+   "new_classes": [],
+   "verified_proofs": 4,
+   "replayed_edges": 12,
+   "search_wall_seconds": 3666.295
+  },
+  {
+   "id": "p71",
+   "status": "completed",
+   "seconds": 3579.534,
+   "returncode": 0,
+   "proofs": 0,
+   "templates": 72,
+   "successful_templates": 0,
+   "solver_seconds": 13544.544,
+   "reference": 0,
+   "recovered": 0,
+   "missing": [],
+   "extra": [],
+   "equivalent_extra": [],
+   "reversal_classes": 0,
+   "new_classes": [],
+   "verified_proofs": 0,
+   "replayed_edges": 0,
+   "search_wall_seconds": 3567.718
+  },
+  {
+   "id": "p72",
+   "status": "completed",
+   "seconds": 2254.581,
+   "returncode": 0,
+   "proofs": 0,
+   "templates": 72,
+   "successful_templates": 0,
+   "solver_seconds": 8234.274,
+   "reference": 0,
+   "recovered": 0,
+   "missing": [],
+   "extra": [],
+   "equivalent_extra": [],
+   "reversal_classes": 0,
+   "new_classes": [],
+   "verified_proofs": 0,
+   "replayed_edges": 0,
+   "search_wall_seconds": 2246.977
+  }
+ ]
+}

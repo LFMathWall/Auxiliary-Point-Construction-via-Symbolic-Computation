@@ -1,0 +1,40 @@
+{
+ "id": "p53",
+ "templates": 56,
+ "successful_templates": 2,
+ "reference": 0,
+ "recovered": 2,
+ "missing": [],
+ "extra": [
+  [
+   1,
+   5,
+   -2,
+   1,
+   2
+  ],
+  [
+   5,
+   1,
+   4,
+   -1,
+   2
+  ]
+ ],
+ "equivalent_extra": [],
+ "reversal_classes": 1,
+ "new_classes": [
+  [
+   1,
+   5,
+   -2,
+   1,
+   2
+  ]
+ ],
+ "verified_proofs": 2,
+ "replayed_edges": 4,
+ "seconds": 11510.967,
+ "wall_seconds": 3123.792,
+ "reference_checked": true
+}

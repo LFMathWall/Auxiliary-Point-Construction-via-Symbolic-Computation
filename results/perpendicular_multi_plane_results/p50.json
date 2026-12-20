@@ -1,0 +1,7717 @@
+{
+ "id": "p50",
+ "mode": "perp",
+ "kind": "multi",
+ "backend": "MapleRing",
+ "through_new": false,
+ "template_kinds": [
+  "plane"
+ ],
+ "records": [
+  {
+   "id": "p50",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     0,
+     1,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 159,
+   "edges": 7063,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 96.308
+  },
+  {
+   "id": "p50",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     0,
+     2,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 405,
+   "edges": 16121,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "4*v0**6 + 4*v0**5 - 17*v0**4 - 17*v0**3 + 4*v0**2 + 4*v0",
+      "36*u0*v0 - 4*v0**5 - 12*v0**4 + 17*v0**3 + 39*v0**2 - 22*v0",
+      "u0**3 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [
+    {
+     "parameters": [
+      "0",
+      "-2"
+     ],
+     "programs": [
+      [
+       0,
+       2,
+       0,
+       -2,
+       1
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        0,
+        8
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        8
+       ],
+       [
+        3,
+        4
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "EI",
+      "FGI",
+      "DEI"
+     ]
+    },
+    {
+     "parameters": [
+      "0",
+      "1/2"
+     ],
+     "programs": [
+      [
+       0,
+       2,
+       0,
+       1,
+       2
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        0,
+        8
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        8
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      [
+       [
+        3,
+        4
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "EI",
+      "FGI",
+      "DEI",
+      "FG"
+     ]
+    },
+    {
+     "parameters": [
+      "1",
+      "-1/2"
+     ],
+     "programs": [
+      [
+       0,
+       2,
+       2,
+       -1,
+       2
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        8
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        0,
+        8
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      [
+       [
+        3,
+        4
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "EI",
+      "FGI",
+      "DEI",
+      "FG"
+     ]
+    },
+    {
+     "parameters": [
+      "1",
+      "2"
+     ],
+     "programs": [
+      [
+       0,
+       2,
+       1,
+       2,
+       1
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        8
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        0,
+        8
+       ],
+       [
+        3,
+        4
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "EI",
+      "FGI",
+      "DEI"
+     ]
+    }
+   ],
+   "unresolved_branches": 0,
+   "seconds": 302.686
+  },
+  {
+   "id": "p50",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     0,
+     3,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 405,
+   "edges": 16033,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "4*v0**6 - 4*v0**5 - 17*v0**4 + 17*v0**3 + 4*v0**2 - 4*v0",
+      "12*u0*v0 - 4*v0**5 - 4*v0**4 + 17*v0**3 + 13*v0**2 - 10*v0",
+      "u0**3 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [
+    {
+     "parameters": [
+      "0",
+      "-2"
+     ],
+     "programs": [
+      [
+       0,
+       3,
+       0,
+       -2,
+       1
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        0,
+        8
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        3,
+        8
+       ],
+       [
+        3,
+        4
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "DEI",
+      "FGI",
+      "DEI"
+     ]
+    },
+    {
+     "parameters": [
+      "0",
+      "1/2"
+     ],
+     "programs": [
+      [
+       0,
+       3,
+       0,
+       1,
+       2
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        0,
+        8
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        3,
+        8
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      [
+       [
+        3,
+        4
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "DEI",
+      "FGI",
+      "DEI",
+      "FG"
+     ]
+    },
+    {
+     "parameters": [
+      "1",
+      "-1/2"
+     ],
+     "programs": [
+      [
+       0,
+       3,
+       2,
+       -1,
+       2
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        3,
+        8
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        0,
+        8
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      [
+       [
+        3,
+        4
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "DEI",
+      "FGI",
+      "DEI",
+      "FG"
+     ]
+    },
+    {
+     "parameters": [
+      "1",
+      "2"
+     ],
+     "programs": [
+      [
+       0,
+       3,
+       1,
+       2,
+       1
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        3,
+        8
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        0,
+        8
+       ],
+       [
+        3,
+        4
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "DEI",
+      "FGI",
+      "DEI"
+     ]
+    }
+   ],
+   "unresolved_branches": 0,
+   "seconds": 351.498
+  },
+  {
+   "id": "p50",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     0,
+     4,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 405,
+   "edges": 16061,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "256*v0**7 - 656*v0**5 + 184*v0**3 - 9*v0",
+      "336*u0*v0 + 128*v0**6 - 448*v0**5 - 40*v0**4 + 1036*v0**3 - 334*v0**2 - 231*v0",
+      "168*u0**2 - 168*u0 + 1664*v0**6 - 448*v0**5 - 4104*v0**4 + 1036*v0**3 + 754*v0**2 - 63*v0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [
+    {
+     "parameters": [
+      "-1/2",
+      "3/2"
+     ],
+     "programs": [
+      [
+       0,
+       4,
+       -1,
+       3,
+       2
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        4,
+        8
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        0,
+        8
+       ],
+       [
+        3,
+        4
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "EI",
+      "FGI",
+      "DEI"
+     ]
+    },
+    {
+     "parameters": [
+      "1/4",
+      "-1/4"
+     ],
+     "programs": [
+      [
+       0,
+       4,
+       1,
+       -1,
+       4
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        0,
+        8
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        4,
+        8
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      [
+       [
+        3,
+        4
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "EI",
+      "FGI",
+      "DEI",
+      "FG"
+     ]
+    },
+    {
+     "parameters": [
+      "3/4",
+      "1/4"
+     ],
+     "programs": [
+      [
+       0,
+       4,
+       3,
+       1,
+       4
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        4,
+        8
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        0,
+        8
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      [
+       [
+        3,
+        4
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "EI",
+      "FGI",
+      "DEI",
+      "FG"
+     ]
+    },
+    {
+     "parameters": [
+      "3/2",
+      "-3/2"
+     ],
+     "programs": [
+      [
+       0,
+       4,
+       3,
+       -3,
+       2
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        0,
+        8
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        4,
+        8
+       ],
+       [
+        3,
+        4
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "EI",
+      "FGI",
+      "DEI"
+     ]
+    }
+   ],
+   "unresolved_branches": 0,
+   "seconds": 394.664
+  },
+  {
+   "id": "p50",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     0,
+     5,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 405,
+   "edges": 9220,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 401.168
+  },
+  {
+   "id": "p50",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     0,
+     6,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 405,
+   "edges": 8292,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 507.088
+  },
+  {
+   "id": "p50",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     0,
+     7,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 159,
+   "edges": 7063,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 174.144
+  },
+  {
+   "id": "p50",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     1,
+     0,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 159,
+   "edges": 7063,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 82.037
+  },
+  {
+   "id": "p50",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     1,
+     2,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 197,
+   "edges": 8054,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 130.256
+  },
+  {
+   "id": "p50",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     1,
+     3,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 227,
+   "edges": 10228,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**3 - 3*u0**2 + 2*u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 132.829
+  },
+  {
+   "id": "p50",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     1,
+     4,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 181,
+   "edges": 7666,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 173.404
+  },
+  {
+   "id": "p50",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     1,
+     5,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 187,
+   "edges": 8076,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 219.903
+  },
+  {
+   "id": "p50",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     1,
+     6,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 161,
+   "edges": 7252,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 289.9
+  },
+  {
+   "id": "p50",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     1,
+     7,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 227,
+   "edges": 9833,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "2*u0**3 - 3*u0**2 + u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 188.7
+  },
+  {
+   "id": "p50",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     2,
+     0,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 405,
+   "edges": 16121,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "4*v0**6 - 4*v0**5 - 17*v0**4 + 17*v0**3 + 4*v0**2 - 4*v0",
+      "36*u0*v0 + 4*v0**5 - 12*v0**4 - 17*v0**3 + 39*v0**2 - 14*v0",
+      "u0**3 - 3*u0**2 + 2*u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [
+    {
+     "parameters": [
+      "0",
+      "-2"
+     ],
+     "programs": [
+      [
+       2,
+       0,
+       0,
+       -2,
+       1
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        8
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        0,
+        8
+       ],
+       [
+        3,
+        4
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "EI",
+      "FGI",
+      "DEI"
+     ]
+    },
+    {
+     "parameters": [
+      "0",
+      "1/2"
+     ],
+     "programs": [
+      [
+       2,
+       0,
+       0,
+       1,
+       2
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        8
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        0,
+        8
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      [
+       [
+        3,
+        4
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "EI",
+      "FGI",
+      "DEI",
+      "FG"
+     ]
+    },
+    {
+     "parameters": [
+      "1",
+      "-1/2"
+     ],
+     "programs": [
+      [
+       2,
+       0,
+       2,
+       -1,
+       2
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        0,
+        8
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        8
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      [
+       [
+        3,
+        4
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "EI",
+      "FGI",
+      "DEI",
+      "FG"
+     ]
+    },
+    {
+     "parameters": [
+      "1",
+      "2"
+     ],
+     "programs": [
+      [
+       2,
+       0,
+       1,
+       2,
+       1
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        0,
+        8
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        8
+       ],
+       [
+        3,
+        4
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "EI",
+      "FGI",
+      "DEI"
+     ]
+    }
+   ],
+   "unresolved_branches": 0,
+   "seconds": 277.824
+  },
+  {
+   "id": "p50",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     2,
+     1,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 197,
+   "edges": 8054,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 132.175
+  },
+  {
+   "id": "p50",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     2,
+     3,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 405,
+   "edges": 16077,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "4*v0**5 - 17*v0**3 + 4*v0",
+      "12*u0*v0 - 4*v0**4 + 13*v0**2 - 6*v0",
+      "2*u0**3 - 3*u0**2 + u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [
+    {
+     "parameters": [
+      "0",
+      "-2"
+     ],
+     "programs": [
+      [
+       2,
+       3,
+       0,
+       -2,
+       1
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        8
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        3,
+        8
+       ],
+       [
+        3,
+        4
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "DEI",
+      "FGI",
+      "DEI"
+     ]
+    },
+    {
+     "parameters": [
+      "1",
+      "-1/2"
+     ],
+     "programs": [
+      [
+       2,
+       3,
+       2,
+       -1,
+       2
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        3,
+        8
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        8
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      [
+       [
+        3,
+        4
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "DEI",
+      "FGI",
+      "DEI",
+      "FG"
+     ]
+    },
+    {
+     "parameters": [
+      "1",
+      "2"
+     ],
+     "programs": [
+      [
+       2,
+       3,
+       1,
+       2,
+       1
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        3,
+        8
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        8
+       ],
+       [
+        3,
+        4
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "DEI",
+      "FGI",
+      "DEI"
+     ]
+    }
+   ],
+   "unresolved_branches": 0,
+   "seconds": 327.787
+  },
+  {
+   "id": "p50",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     2,
+     4,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 405,
+   "edges": 16033,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "100*u0**4*v0**3 + 200*u0**4*v0**2 + 124*u0**4*v0 + 24*u0**4 + 300*u0**3*v0**4 + 400*u0**3*v0**3 - 28*u0**3*v0**2 - 176*u0**3*v0 - 48*u0**3 + 25*u0**2*v0**5 - 400*u0**2*v0**4 - 769*u0**2*v0**3 - 352*u0**2*v0**2 + 16*u0**2*v0 + 24*u0**2 - 300*u0*v0**6 - 625*u0*v0**5 - 272*u0*v0**4 + 197*u0*v0**3 + 180*u0*v0**2 + 36*u0*v0 + 100*v0**7 + 350*v0**6 + 324*v0**5 + 10*v0**4 - 88*v0**3 - 24*v0**2",
+      "4*u0**5 + 20*u0**4*v0 + 25*u0**3*v0**2 - 10*u0**3*v0 - 12*u0**3 - 10*u0**2*v0**3 - 35*u0**2*v0**2 - 22*u0**2*v0 + 8*u0**2 - 20*u0*v0**4 - 20*u0*v0**3 + 6*u0*v0**2 + 12*u0*v0 + 8*v0**5 + 20*v0**4 + 4*v0**3 - 8*v0**2"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [
+    {
+     "parameters": [
+      "-4/5",
+      "-3/5"
+     ],
+     "programs": [
+      [
+       2,
+       4,
+       -4,
+       -3,
+       5
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        4,
+        8
+       ],
+       [
+        3,
+        6
+       ]
+      ],
+      [
+       [
+        0,
+        8
+       ],
+       [
+        3,
+        5
+       ]
+      ],
+      [
+       [
+        0,
+        8
+       ],
+       [
+        3,
+        4
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "EGI",
+      "F",
+      "DEI"
+     ]
+    },
+    {
+     "parameters": [
+      "-3/10",
+      "-3/5"
+     ],
+     "programs": [
+      [
+       2,
+       4,
+       -3,
+       -6,
+       10
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        8
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      [
+       [
+        3,
+        4
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "DEI",
+      "FG"
+     ]
+    },
+    {
+     "parameters": [
+      "7/10",
+      "-3/5"
+     ],
+     "programs": [
+      [
+       2,
+       4,
+       7,
+       -6,
+       10
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        4,
+        8
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      [
+       [
+        3,
+        4
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "DEI",
+      "FG"
+     ]
+    },
+    {
+     "parameters": [
+      "6/5",
+      "-3/5"
+     ],
+     "programs": [
+      [
+       2,
+       4,
+       6,
+       -3,
+       5
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        8
+       ],
+       [
+        3,
+        4
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "DEI"
+     ]
+    },
+    {
+     "parameters": [
+      "11/5",
+      "-3/5"
+     ],
+     "programs": [
+      [
+       2,
+       4,
+       11,
+       -3,
+       5
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        4,
+        8
+       ],
+       [
+        3,
+        4
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "DEI"
+     ]
+    },
+    {
+     "parameters": [
+      "-6/5",
+      "-2/5"
+     ],
+     "programs": [
+      [
+       2,
+       4,
+       -6,
+       -2,
+       5
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        8
+       ],
+       [
+        3,
+        6
+       ]
+      ],
+      [
+       [
+        0,
+        8
+       ],
+       [
+        3,
+        5
+       ]
+      ],
+      [
+       [
+        0,
+        8
+       ],
+       [
+        3,
+        4
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "EGI",
+      "F",
+      "DEI"
+     ]
+    },
+    {
+     "parameters": [
+      "-1/5",
+      "-2/5"
+     ],
+     "programs": [
+      [
+       2,
+       4,
+       -1,
+       -2,
+       5
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        8
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      [
+       [
+        3,
+        4
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "DEI",
+      "FG"
+     ]
+    },
+    {
+     "parameters": [
+      "4/5",
+      "-2/5"
+     ],
+     "programs": [
+      [
+       2,
+       4,
+       4,
+       -2,
+       5
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        8
+       ],
+       [
+        3,
+        4
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "DEI"
+     ]
+    },
+    {
+     "parameters": [
+      "9/5",
+      "-2/5"
+     ],
+     "programs": [
+      [
+       2,
+       4,
+       9,
+       -2,
+       5
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        4,
+        8
+       ],
+       [
+        3,
+        4
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "DEI"
+     ]
+    },
+    {
+     "parameters": [
+      "-1/2",
+      "-1"
+     ],
+     "programs": [
+      [
+       2,
+       4,
+       -1,
+       -2,
+       2
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        8
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      [
+       [
+        3,
+        4
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "DEI",
+      "FG"
+     ]
+    },
+    {
+     "parameters": [
+      "1/2",
+      "-1"
+     ],
+     "programs": [
+      [
+       2,
+       4,
+       1,
+       -2,
+       2
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        4,
+        8
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      [
+       [
+        3,
+        4
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "DEI",
+      "FG"
+     ]
+    },
+    {
+     "parameters": [
+      "2",
+      "-1"
+     ],
+     "programs": [
+      [
+       2,
+       4,
+       2,
+       -1,
+       1
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        8
+       ],
+       [
+        3,
+        4
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "DEI"
+     ]
+    },
+    {
+     "parameters": [
+      "3",
+      "-1"
+     ],
+     "programs": [
+      [
+       2,
+       4,
+       3,
+       -1,
+       1
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        4,
+        8
+       ],
+       [
+        3,
+        4
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "DEI"
+     ]
+    }
+   ],
+   "unresolved_branches": 4,
+   "seconds": 360.301
+  },
+  {
+   "id": "p50",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     2,
+     5,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 405,
+   "edges": 10199,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 415.794
+  },
+  {
+   "id": "p50",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     2,
+     6,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 405,
+   "edges": 9303,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 512.547
+  },
+  {
+   "id": "p50",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     2,
+     7,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 197,
+   "edges": 8054,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 183.934
+  },
+  {
+   "id": "p50",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     3,
+     0,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 405,
+   "edges": 16033,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "4*v0**6 + 4*v0**5 - 17*v0**4 - 17*v0**3 + 4*v0**2 + 4*v0",
+      "12*u0*v0 + 4*v0**5 - 4*v0**4 - 17*v0**3 + 13*v0**2 - 2*v0",
+      "u0**3 - 3*u0**2 + 2*u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [
+    {
+     "parameters": [
+      "0",
+      "-2"
+     ],
+     "programs": [
+      [
+       3,
+       0,
+       0,
+       -2,
+       1
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        3,
+        8
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        0,
+        8
+       ],
+       [
+        3,
+        4
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "DEI",
+      "FGI",
+      "DEI"
+     ]
+    },
+    {
+     "parameters": [
+      "0",
+      "1/2"
+     ],
+     "programs": [
+      [
+       3,
+       0,
+       0,
+       1,
+       2
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        3,
+        8
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        0,
+        8
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      [
+       [
+        3,
+        4
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "DEI",
+      "FGI",
+      "DEI",
+      "FG"
+     ]
+    },
+    {
+     "parameters": [
+      "1",
+      "-1/2"
+     ],
+     "programs": [
+      [
+       3,
+       0,
+       2,
+       -1,
+       2
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        0,
+        8
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        3,
+        8
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      [
+       [
+        3,
+        4
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "DEI",
+      "FGI",
+      "DEI",
+      "FG"
+     ]
+    },
+    {
+     "parameters": [
+      "1",
+      "2"
+     ],
+     "programs": [
+      [
+       3,
+       0,
+       1,
+       2,
+       1
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        0,
+        8
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        3,
+        8
+       ],
+       [
+        3,
+        4
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "DEI",
+      "FGI",
+      "DEI"
+     ]
+    }
+   ],
+   "unresolved_branches": 0,
+   "seconds": 314.562
+  },
+  {
+   "id": "p50",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     3,
+     1,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 227,
+   "edges": 10228,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**3 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 150.748
+  },
+  {
+   "id": "p50",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     3,
+     2,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 405,
+   "edges": 16077,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "4*v0**5 - 17*v0**3 + 4*v0",
+      "12*u0*v0 - 4*v0**4 + 13*v0**2 - 6*v0",
+      "2*u0**3 - 3*u0**2 + u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [
+    {
+     "parameters": [
+      "0",
+      "-2"
+     ],
+     "programs": [
+      [
+       3,
+       2,
+       0,
+       -2,
+       1
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        3,
+        8
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        8
+       ],
+       [
+        3,
+        4
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "DEI",
+      "FGI",
+      "DEI"
+     ]
+    },
+    {
+     "parameters": [
+      "0",
+      "1/2"
+     ],
+     "programs": [
+      [
+       3,
+       2,
+       0,
+       1,
+       2
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        3,
+        8
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        8
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      [
+       [
+        3,
+        4
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "DEI",
+      "FGI",
+      "DEI",
+      "FG"
+     ]
+    },
+    {
+     "parameters": [
+      "1",
+      "2"
+     ],
+     "programs": [
+      [
+       3,
+       2,
+       1,
+       2,
+       1
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        8
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        3,
+        8
+       ],
+       [
+        3,
+        4
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "DEI",
+      "FGI",
+      "DEI"
+     ]
+    }
+   ],
+   "unresolved_branches": 0,
+   "seconds": 327.061
+  },
+  {
+   "id": "p50",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     3,
+     4,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 405,
+   "edges": 23449,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "500*u0**4*v0**4 - 1000*u0**4*v0**3 + 540*u0**4*v0**2 - 72*u0**4*v0 - 1500*u0**3*v0**5 + 2000*u0**3*v0**4 + 380*u0**3*v0**3 - 864*u0**3*v0**2 + 144*u0**3*v0 + 125*u0**2*v0**6 + 2000*u0**2*v0**5 - 3865*u0**2*v0**4 + 1412*u0**2*v0**3 + 216*u0**2*v0**2 - 72*u0**2*v0 + 1500*u0*v0**7 - 3125*u0*v0**6 + 1120*u0*v0**5 + 1149*u0*v0**4 - 792*u0*v0**3 + 108*u0*v0**2 + 500*v0**8 - 1750*v0**7 + 1540*v0**6 + 118*v0**5 - 432*v0**4 + 72*v0**3",
+      "8*u0**5 - 100*u0**4*v0**3 + 180*u0**4*v0**2 - 112*u0**4*v0 - 8*u0**4 + 300*u0**3*v0**4 - 340*u0**3*v0**3 - 94*u0**3*v0**2 + 188*u0**3*v0 - 8*u0**3 - 25*u0**2*v0**5 - 405*u0**2*v0**4 + 712*u0**2*v0**3 - 216*u0**2*v0**2 - 64*u0**2*v0 + 8*u0**2 - 300*u0*v0**6 + 565*u0*v0**5 - 151*u0*v0**4 - 236*u0*v0**3 + 122*u0*v0**2 - 12*u0*v0 - 100*v0**7 + 330*v0**6 - 258*v0**5 - 40*v0**4 + 76*v0**3 - 8*v0**2"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [
+    {
+     "parameters": [
+      "-1/10",
+      "1/5"
+     ],
+     "programs": [
+      [
+       3,
+       4,
+       -1,
+       2,
+       10
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        3,
+        8
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "DEI",
+      "FGI"
+     ]
+    },
+    {
+     "parameters": [
+      "9/10",
+      "1/5"
+     ],
+     "programs": [
+      [
+       3,
+       4,
+       9,
+       2,
+       10
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        4,
+        8
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "DEI",
+      "FGI"
+     ]
+    },
+    {
+     "parameters": [
+      "7/5",
+      "1/5"
+     ],
+     "programs": [
+      [
+       3,
+       4,
+       7,
+       1,
+       5
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        8
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "DEI"
+     ]
+    },
+    {
+     "parameters": [
+      "-3/10",
+      "3/5"
+     ],
+     "programs": [
+      [
+       3,
+       4,
+       -3,
+       6,
+       10
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        3,
+        8
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "DEI",
+      "FGI"
+     ]
+    },
+    {
+     "parameters": [
+      "1/5",
+      "3/5"
+     ],
+     "programs": [
+      [
+       3,
+       4,
+       1,
+       3,
+       5
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        4
+       ],
+       [
+        5,
+        8
+       ]
+      ],
+      [
+       [
+        0,
+        4
+       ],
+       [
+        3,
+        8
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "EFI",
+      "DEI"
+     ]
+    },
+    {
+     "parameters": [
+      "7/10",
+      "3/5"
+     ],
+     "programs": [
+      [
+       3,
+       4,
+       7,
+       6,
+       10
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        4,
+        8
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "DEI",
+      "FGI"
+     ]
+    },
+    {
+     "parameters": [
+      "6/5",
+      "3/5"
+     ],
+     "programs": [
+      [
+       3,
+       4,
+       6,
+       3,
+       5
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        4
+       ],
+       [
+        3,
+        8
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "DEI"
+     ]
+    },
+    {
+     "parameters": [
+      "11/5",
+      "3/5"
+     ],
+     "programs": [
+      [
+       3,
+       4,
+       11,
+       3,
+       5
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        8
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "DEI"
+     ]
+    },
+    {
+     "parameters": [
+      "-3/5",
+      "6/5"
+     ],
+     "programs": [
+      [
+       3,
+       4,
+       -3,
+       6,
+       5
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        3,
+        8
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "DEI",
+      "FGI"
+     ]
+    },
+    {
+     "parameters": [
+      "2/5",
+      "6/5"
+     ],
+     "programs": [
+      [
+       3,
+       4,
+       2,
+       6,
+       5
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        4,
+        8
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "DEI",
+      "FGI"
+     ]
+    },
+    {
+     "parameters": [
+      "7/5",
+      "6/5"
+     ],
+     "programs": [
+      [
+       3,
+       4,
+       7,
+       6,
+       5
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        4
+       ],
+       [
+        5,
+        8
+       ]
+      ],
+      [
+       [
+        0,
+        4
+       ],
+       [
+        4,
+        8
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "EFI",
+      "DEI"
+     ]
+    },
+    {
+     "parameters": [
+      "12/5",
+      "6/5"
+     ],
+     "programs": [
+      [
+       3,
+       4,
+       12,
+       6,
+       5
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        4
+       ],
+       [
+        3,
+        8
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "DEI"
+     ]
+    },
+    {
+     "parameters": [
+      "17/5",
+      "6/5"
+     ],
+     "programs": [
+      [
+       3,
+       4,
+       17,
+       6,
+       5
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        8
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "DEI"
+     ]
+    }
+   ],
+   "unresolved_branches": 4,
+   "seconds": 603.706
+  },
+  {
+   "id": "p50",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     3,
+     5,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 405,
+   "edges": 16403,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "4*v0**4 - 4*v0**3 - v0**2 + v0",
+      "3*u0*v0 + 2*v0**3 - 3*v0**2 - 2*v0",
+      "u0**3 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [
+    {
+     "parameters": [
+      "0",
+      "-1/2"
+     ],
+     "programs": [
+      [
+       3,
+       5,
+       0,
+       -1,
+       2
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        4
+       ],
+       [
+        5,
+        8
+       ]
+      ],
+      [
+       [
+        3,
+        4
+       ],
+       [
+        3,
+        8
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "DEI",
+      "FI"
+     ]
+    },
+    {
+     "parameters": [
+      "1",
+      "1/2"
+     ],
+     "programs": [
+      [
+       3,
+       5,
+       2,
+       1,
+       2
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        4
+       ],
+       [
+        3,
+        8
+       ]
+      ],
+      [
+       [
+        3,
+        4
+       ],
+       [
+        5,
+        8
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "DEI",
+      "FI"
+     ]
+    }
+   ],
+   "unresolved_branches": 0,
+   "seconds": 401.006
+  },
+  {
+   "id": "p50",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     3,
+     6,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 405,
+   "edges": 16030,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "64*v0**5 - 20*v0**3 + v0",
+      "3*u0*v0 + 8*v0**3 + 3*v0**2 - 2*v0",
+      "3*u0**2 - 3*u0 - 64*v0**4 - 16*v0**3 + 13*v0**2 + v0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [
+    {
+     "parameters": [
+      "1/4",
+      "1/4"
+     ],
+     "programs": [
+      [
+       3,
+       6,
+       1,
+       1,
+       4
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        4
+       ],
+       [
+        6,
+        8
+       ]
+      ],
+      [
+       [
+        3,
+        4
+       ],
+       [
+        3,
+        8
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "DEI",
+      "FGI"
+     ]
+    },
+    {
+     "parameters": [
+      "3/4",
+      "-1/4"
+     ],
+     "programs": [
+      [
+       3,
+       6,
+       3,
+       -1,
+       4
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        4
+       ],
+       [
+        3,
+        8
+       ]
+      ],
+      [
+       [
+        3,
+        4
+       ],
+       [
+        6,
+        8
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "DEI",
+      "FGI"
+     ]
+    }
+   ],
+   "unresolved_branches": 0,
+   "seconds": 488.035
+  },
+  {
+   "id": "p50",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     3,
+     7,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 227,
+   "edges": 10228,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**3 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 177.261
+  },
+  {
+   "id": "p50",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     4,
+     0,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 405,
+   "edges": 16061,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "256*v0**7 - 656*v0**5 + 184*v0**3 - 9*v0",
+      "336*u0*v0 + 128*v0**6 + 448*v0**5 - 40*v0**4 - 1036*v0**3 - 334*v0**2 - 105*v0",
+      "168*u0**2 - 168*u0 + 1664*v0**6 + 448*v0**5 - 4104*v0**4 - 1036*v0**3 + 754*v0**2 + 63*v0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [
+    {
+     "parameters": [
+      "-1/2",
+      "3/2"
+     ],
+     "programs": [
+      [
+       4,
+       0,
+       -1,
+       3,
+       2
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        0,
+        8
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        4,
+        8
+       ],
+       [
+        3,
+        4
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "EI",
+      "FGI",
+      "DEI"
+     ]
+    },
+    {
+     "parameters": [
+      "1/4",
+      "-1/4"
+     ],
+     "programs": [
+      [
+       4,
+       0,
+       1,
+       -1,
+       4
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        4,
+        8
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        0,
+        8
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      [
+       [
+        3,
+        4
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "EI",
+      "FGI",
+      "DEI",
+      "FG"
+     ]
+    },
+    {
+     "parameters": [
+      "3/4",
+      "1/4"
+     ],
+     "programs": [
+      [
+       4,
+       0,
+       3,
+       1,
+       4
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        0,
+        8
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        4,
+        8
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      [
+       [
+        3,
+        4
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "EI",
+      "FGI",
+      "DEI",
+      "FG"
+     ]
+    },
+    {
+     "parameters": [
+      "3/2",
+      "-3/2"
+     ],
+     "programs": [
+      [
+       4,
+       0,
+       3,
+       -3,
+       2
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        4,
+        8
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        0,
+        8
+       ],
+       [
+        3,
+        4
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "EI",
+      "FGI",
+      "DEI"
+     ]
+    }
+   ],
+   "unresolved_branches": 0,
+   "seconds": 336.388
+  },
+  {
+   "id": "p50",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     4,
+     1,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 181,
+   "edges": 7666,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 186.791
+  },
+  {
+   "id": "p50",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     4,
+     2,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 405,
+   "edges": 16033,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "100*u0**4*v0**3 - 200*u0**4*v0**2 + 124*u0**4*v0 - 24*u0**4 + 300*u0**3*v0**4 - 800*u0**3*v0**3 + 772*u0**3*v0**2 - 320*u0**3*v0 + 48*u0**3 + 25*u0**2*v0**5 - 500*u0**2*v0**4 + 1031*u0**2*v0**3 - 764*u0**2*v0**2 + 232*u0**2*v0 - 24*u0**2 - 300*u0*v0**6 + 575*u0*v0**5 - 172*u0*v0**4 - 259*u0*v0**3 + 192*u0*v0**2 - 36*u0*v0 + 100*v0**7 - 50*v0**6 - 276*v0**5 + 362*v0**4 - 160*v0**3 + 24*v0**2",
+      "4*u0**5 + 20*u0**4*v0 - 20*u0**4 + 25*u0**3*v0**2 - 70*u0**3*v0 + 28*u0**3 - 10*u0**2*v0**3 - 40*u0**2*v0**2 + 68*u0**2*v0 - 12*u0**2 - 20*u0*v0**4 + 40*u0*v0**3 + 11*u0*v0**2 - 18*u0*v0 + 8*v0**5 - 26*v0**3 + 12*v0**2"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [
+    {
+     "parameters": [
+      "-4/5",
+      "2/5"
+     ],
+     "programs": [
+      [
+       4,
+       2,
+       -4,
+       2,
+       5
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        4,
+        8
+       ],
+       [
+        3,
+        4
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "DEI"
+     ]
+    },
+    {
+     "parameters": [
+      "1/5",
+      "2/5"
+     ],
+     "programs": [
+      [
+       4,
+       2,
+       1,
+       2,
+       5
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        8
+       ],
+       [
+        3,
+        4
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "DEI"
+     ]
+    },
+    {
+     "parameters": [
+      "6/5",
+      "2/5"
+     ],
+     "programs": [
+      [
+       4,
+       2,
+       6,
+       2,
+       5
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        8
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      [
+       [
+        3,
+        4
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "DEI",
+      "FG"
+     ]
+    },
+    {
+     "parameters": [
+      "11/5",
+      "2/5"
+     ],
+     "programs": [
+      [
+       4,
+       2,
+       11,
+       2,
+       5
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        8
+       ],
+       [
+        3,
+        6
+       ]
+      ],
+      [
+       [
+        0,
+        8
+       ],
+       [
+        3,
+        5
+       ]
+      ],
+      [
+       [
+        0,
+        8
+       ],
+       [
+        3,
+        4
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "EGI",
+      "F",
+      "DEI"
+     ]
+    },
+    {
+     "parameters": [
+      "-6/5",
+      "3/5"
+     ],
+     "programs": [
+      [
+       4,
+       2,
+       -6,
+       3,
+       5
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        4,
+        8
+       ],
+       [
+        3,
+        4
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "DEI"
+     ]
+    },
+    {
+     "parameters": [
+      "-1/5",
+      "3/5"
+     ],
+     "programs": [
+      [
+       4,
+       2,
+       -1,
+       3,
+       5
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        8
+       ],
+       [
+        3,
+        4
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "DEI"
+     ]
+    },
+    {
+     "parameters": [
+      "3/10",
+      "3/5"
+     ],
+     "programs": [
+      [
+       4,
+       2,
+       3,
+       6,
+       10
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        4,
+        8
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      [
+       [
+        3,
+        4
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "DEI",
+      "FG"
+     ]
+    },
+    {
+     "parameters": [
+      "13/10",
+      "3/5"
+     ],
+     "programs": [
+      [
+       4,
+       2,
+       13,
+       6,
+       10
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        8
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      [
+       [
+        3,
+        4
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "DEI",
+      "FG"
+     ]
+    },
+    {
+     "parameters": [
+      "9/5",
+      "3/5"
+     ],
+     "programs": [
+      [
+       4,
+       2,
+       9,
+       3,
+       5
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        4,
+        8
+       ],
+       [
+        3,
+        6
+       ]
+      ],
+      [
+       [
+        0,
+        8
+       ],
+       [
+        3,
+        5
+       ]
+      ],
+      [
+       [
+        0,
+        8
+       ],
+       [
+        3,
+        4
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "EGI",
+      "F",
+      "DEI"
+     ]
+    },
+    {
+     "parameters": [
+      "-2",
+      "1"
+     ],
+     "programs": [
+      [
+       4,
+       2,
+       -2,
+       1,
+       1
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        4,
+        8
+       ],
+       [
+        3,
+        4
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "DEI"
+     ]
+    },
+    {
+     "parameters": [
+      "-1",
+      "1"
+     ],
+     "programs": [
+      [
+       4,
+       2,
+       -1,
+       1,
+       1
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        8
+       ],
+       [
+        3,
+        4
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "DEI"
+     ]
+    },
+    {
+     "parameters": [
+      "1/2",
+      "1"
+     ],
+     "programs": [
+      [
+       4,
+       2,
+       1,
+       2,
+       2
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        4,
+        8
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      [
+       [
+        3,
+        4
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "DEI",
+      "FG"
+     ]
+    },
+    {
+     "parameters": [
+      "3/2",
+      "1"
+     ],
+     "programs": [
+      [
+       4,
+       2,
+       3,
+       2,
+       2
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        8
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      [
+       [
+        3,
+        4
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "DEI",
+      "FG"
+     ]
+    }
+   ],
+   "unresolved_branches": 4,
+   "seconds": 433.626
+  },
+  {
+   "id": "p50",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     4,
+     3,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 405,
+   "edges": 23449,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "500*u0**4*v0**4 + 1000*u0**4*v0**3 + 540*u0**4*v0**2 + 72*u0**4*v0 - 1500*u0**3*v0**5 - 4000*u0**3*v0**4 - 3620*u0**3*v0**3 - 1296*u0**3*v0**2 - 144*u0**3*v0 + 125*u0**2*v0**6 + 2500*u0**2*v0**5 + 5135*u0**2*v0**4 + 3448*u0**2*v0**3 + 864*u0**2*v0**2 + 72*u0**2*v0 + 1500*u0*v0**7 + 2875*u0*v0**6 + 620*u0*v0**5 - 1419*u0*v0**4 - 828*u0*v0**3 - 108*u0*v0**2 + 500*v0**8 + 250*v0**7 - 1460*v0**6 - 1738*v0**5 - 648*v0**4 - 72*v0**3",
+      "8*u0**5 - 100*u0**4*v0**3 - 180*u0**4*v0**2 - 112*u0**4*v0 - 32*u0**4 + 300*u0**3*v0**4 + 740*u0**3*v0**3 + 626*u0**3*v0**2 + 260*u0**3*v0 + 40*u0**3 - 25*u0**2*v0**5 - 495*u0**2*v0**4 - 908*u0**2*v0**3 - 582*u0**2*v0**2 - 172*u0**2*v0 - 16*u0**2 - 300*u0*v0**6 - 515*u0*v0**5 - 61*u0*v0**4 + 232*u0*v0**3 + 128*u0*v0**2 + 24*u0*v0 - 100*v0**7 - 30*v0**6 + 282*v0**5 + 296*v0**4 + 112*v0**3 + 16*v0**2"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [
+    {
+     "parameters": [
+      "-12/5",
+      "-6/5"
+     ],
+     "programs": [
+      [
+       4,
+       3,
+       -12,
+       -6,
+       5
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        8
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "DEI"
+     ]
+    },
+    {
+     "parameters": [
+      "-7/5",
+      "-6/5"
+     ],
+     "programs": [
+      [
+       4,
+       3,
+       -7,
+       -6,
+       5
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        4
+       ],
+       [
+        3,
+        8
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "DEI"
+     ]
+    },
+    {
+     "parameters": [
+      "-2/5",
+      "-6/5"
+     ],
+     "programs": [
+      [
+       4,
+       3,
+       -2,
+       -6,
+       5
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        4
+       ],
+       [
+        5,
+        8
+       ]
+      ],
+      [
+       [
+        0,
+        4
+       ],
+       [
+        4,
+        8
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "EFI",
+      "DEI"
+     ]
+    },
+    {
+     "parameters": [
+      "3/5",
+      "-6/5"
+     ],
+     "programs": [
+      [
+       4,
+       3,
+       3,
+       -6,
+       5
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        4,
+        8
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "DEI",
+      "FGI"
+     ]
+    },
+    {
+     "parameters": [
+      "8/5",
+      "-6/5"
+     ],
+     "programs": [
+      [
+       4,
+       3,
+       8,
+       -6,
+       5
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        3,
+        8
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "DEI",
+      "FGI"
+     ]
+    },
+    {
+     "parameters": [
+      "-6/5",
+      "-3/5"
+     ],
+     "programs": [
+      [
+       4,
+       3,
+       -6,
+       -3,
+       5
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        8
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "DEI"
+     ]
+    },
+    {
+     "parameters": [
+      "-1/5",
+      "-3/5"
+     ],
+     "programs": [
+      [
+       4,
+       3,
+       -1,
+       -3,
+       5
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        4
+       ],
+       [
+        3,
+        8
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "DEI"
+     ]
+    },
+    {
+     "parameters": [
+      "3/10",
+      "-3/5"
+     ],
+     "programs": [
+      [
+       4,
+       3,
+       3,
+       -6,
+       10
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        4,
+        8
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "DEI",
+      "FGI"
+     ]
+    },
+    {
+     "parameters": [
+      "4/5",
+      "-3/5"
+     ],
+     "programs": [
+      [
+       4,
+       3,
+       4,
+       -3,
+       5
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        4
+       ],
+       [
+        5,
+        8
+       ]
+      ],
+      [
+       [
+        0,
+        4
+       ],
+       [
+        3,
+        8
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "EFI",
+      "DEI"
+     ]
+    },
+    {
+     "parameters": [
+      "13/10",
+      "-3/5"
+     ],
+     "programs": [
+      [
+       4,
+       3,
+       13,
+       -6,
+       10
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        3,
+        8
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "DEI",
+      "FGI"
+     ]
+    },
+    {
+     "parameters": [
+      "-2/5",
+      "-1/5"
+     ],
+     "programs": [
+      [
+       4,
+       3,
+       -2,
+       -1,
+       5
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        8
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "DEI"
+     ]
+    },
+    {
+     "parameters": [
+      "1/10",
+      "-1/5"
+     ],
+     "programs": [
+      [
+       4,
+       3,
+       1,
+       -2,
+       10
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        4,
+        8
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "DEI",
+      "FGI"
+     ]
+    },
+    {
+     "parameters": [
+      "11/10",
+      "-1/5"
+     ],
+     "programs": [
+      [
+       4,
+       3,
+       11,
+       -2,
+       10
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        3,
+        8
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "DEI",
+      "FGI"
+     ]
+    }
+   ],
+   "unresolved_branches": 4,
+   "seconds": 699.055
+  },
+  {
+   "id": "p50",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     4,
+     5,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 405,
+   "edges": 16275,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "4*v0**3 - v0",
+      "2*u0*v0 - 2*v0**2 - v0",
+      "2*u0**3 - 3*u0**2 + u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [
+    {
+     "parameters": [
+      "0",
+      "-1/2"
+     ],
+     "programs": [
+      [
+       4,
+       5,
+       0,
+       -1,
+       2
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        4
+       ],
+       [
+        5,
+        8
+       ]
+      ],
+      [
+       [
+        3,
+        4
+       ],
+       [
+        4,
+        8
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "DEI",
+      "FI"
+     ]
+    }
+   ],
+   "unresolved_branches": 0,
+   "seconds": 498.346
+  },
+  {
+   "id": "p50",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     4,
+     6,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 405,
+   "edges": 16037,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "20*u0**2*v0 + 4*u0**2 - 20*u0*v0**2 - 24*u0*v0 - 4*u0 + 5*v0**3 + 11*v0**2 + 2*v0",
+      "20*u0**3 - 24*u0**2 - 15*u0*v0**2 - 6*u0*v0 + 4*u0 + 5*v0**3 + 9*v0**2 - 2*v0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [
+    {
+     "parameters": [
+      "-1/10",
+      "-1/5"
+     ],
+     "programs": [
+      [
+       4,
+       6,
+       -1,
+       -2,
+       10
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        3,
+        4
+       ],
+       [
+        4,
+        8
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "DEI",
+      "FGI"
+     ]
+    },
+    {
+     "parameters": [
+      "9/10",
+      "-1/5"
+     ],
+     "programs": [
+      [
+       4,
+       6,
+       9,
+       -2,
+       10
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        3,
+        4
+       ],
+       [
+        6,
+        8
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "DEI",
+      "FGI"
+     ]
+    }
+   ],
+   "unresolved_branches": 2,
+   "seconds": 554.516
+  },
+  {
+   "id": "p50",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     4,
+     7,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 181,
+   "edges": 7666,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 235.851
+  },
+  {
+   "id": "p50",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     5,
+     0,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 405,
+   "edges": 9220,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 452.092
+  },
+  {
+   "id": "p50",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     5,
+     1,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 187,
+   "edges": 8076,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 271.574
+  },
+  {
+   "id": "p50",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     5,
+     2,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 405,
+   "edges": 10199,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 424.692
+  },
+  {
+   "id": "p50",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     5,
+     3,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 405,
+   "edges": 16403,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "4*v0**4 + 4*v0**3 - v0**2 - v0",
+      "3*u0*v0 - 2*v0**3 - 3*v0**2 - v0",
+      "u0**3 - 3*u0**2 + 2*u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [
+    {
+     "parameters": [
+      "0",
+      "-1/2"
+     ],
+     "programs": [
+      [
+       5,
+       3,
+       0,
+       -1,
+       2
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        4
+       ],
+       [
+        3,
+        8
+       ]
+      ],
+      [
+       [
+        3,
+        4
+       ],
+       [
+        5,
+        8
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "DEI",
+      "FI"
+     ]
+    },
+    {
+     "parameters": [
+      "1",
+      "1/2"
+     ],
+     "programs": [
+      [
+       5,
+       3,
+       2,
+       1,
+       2
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        4
+       ],
+       [
+        5,
+        8
+       ]
+      ],
+      [
+       [
+        3,
+        4
+       ],
+       [
+        3,
+        8
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "DEI",
+      "FI"
+     ]
+    }
+   ],
+   "unresolved_branches": 0,
+   "seconds": 434.69
+  },
+  {
+   "id": "p50",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     5,
+     4,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 405,
+   "edges": 16275,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "4*v0**3 - v0",
+      "2*u0*v0 - 2*v0**2 - v0",
+      "2*u0**3 - 3*u0**2 + u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [
+    {
+     "parameters": [
+      "1",
+      "1/2"
+     ],
+     "programs": [
+      [
+       5,
+       4,
+       2,
+       1,
+       2
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        4
+       ],
+       [
+        5,
+        8
+       ]
+      ],
+      [
+       [
+        3,
+        4
+       ],
+       [
+        4,
+        8
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "DEI",
+      "FI"
+     ]
+    }
+   ],
+   "unresolved_branches": 0,
+   "seconds": 483.899
+  },
+  {
+   "id": "p50",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     5,
+     6,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 405,
+   "edges": 15746,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "100*u0**2*v0**3 - 100*u0**2*v0**2 - 4*u0**2*v0 + 4*u0**2 + 100*u0*v0**4 - 200*u0*v0**3 + 96*u0*v0**2 + 8*u0*v0 - 4*u0 + 25*v0**5 - 75*v0**4 + 49*v0**3 + 3*v0**2 - 2*v0",
+      "8*u0**3 + 12*u0**2*v0 - 12*u0**2 + 6*u0*v0**2 - 12*u0*v0 + 4*u0 + v0**3 - 3*v0**2 + 2*v0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [
+    {
+     "parameters": [
+      "1/10",
+      "-1/5"
+     ],
+     "programs": [
+      [
+       5,
+       6,
+       1,
+       -2,
+       10
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        4
+       ],
+       [
+        5,
+        8
+       ]
+      ],
+      [
+       [
+        3,
+        4
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "DEI",
+      "FG"
+     ]
+    },
+    {
+     "parameters": [
+      "3/5",
+      "-1/5"
+     ],
+     "programs": [
+      [
+       5,
+       6,
+       3,
+       -1,
+       5
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        4
+       ],
+       [
+        3,
+        8
+       ]
+      ],
+      [
+       [
+        0,
+        2
+       ],
+       [
+        6,
+        8
+       ]
+      ],
+      [
+       [
+        3,
+        4
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "EGI",
+      "DEI",
+      "FG"
+     ]
+    },
+    {
+     "parameters": [
+      "11/10",
+      "-1/5"
+     ],
+     "programs": [
+      [
+       5,
+       6,
+       11,
+       -2,
+       10
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        4
+       ],
+       [
+        6,
+        8
+       ]
+      ],
+      [
+       [
+        3,
+        4
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "DEI",
+      "FG"
+     ]
+    },
+    {
+     "parameters": [
+      "-1/10",
+      "1/5"
+     ],
+     "programs": [
+      [
+       5,
+       6,
+       -1,
+       2,
+       10
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        4
+       ],
+       [
+        5,
+        8
+       ]
+      ],
+      [
+       [
+        3,
+        4
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "DEI",
+      "FG"
+     ]
+    },
+    {
+     "parameters": [
+      "2/5",
+      "1/5"
+     ],
+     "programs": [
+      [
+       5,
+       6,
+       2,
+       1,
+       5
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        4
+       ],
+       [
+        3,
+        8
+       ]
+      ],
+      [
+       [
+        0,
+        2
+       ],
+       [
+        5,
+        8
+       ]
+      ],
+      [
+       [
+        3,
+        4
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "EGI",
+      "DEI",
+      "FG"
+     ]
+    },
+    {
+     "parameters": [
+      "9/10",
+      "1/5"
+     ],
+     "programs": [
+      [
+       5,
+       6,
+       9,
+       2,
+       10
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        4
+       ],
+       [
+        6,
+        8
+       ]
+      ],
+      [
+       [
+        3,
+        4
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "DEI",
+      "FG"
+     ]
+    },
+    {
+     "parameters": [
+      "-1/2",
+      "1"
+     ],
+     "programs": [
+      [
+       5,
+       6,
+       -1,
+       2,
+       2
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        4
+       ],
+       [
+        5,
+        8
+       ]
+      ],
+      [
+       [
+        3,
+        4
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "DEI",
+      "FG"
+     ]
+    },
+    {
+     "parameters": [
+      "1/2",
+      "1"
+     ],
+     "programs": [
+      [
+       5,
+       6,
+       1,
+       2,
+       2
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        4
+       ],
+       [
+        6,
+        8
+       ]
+      ],
+      [
+       [
+        3,
+        4
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "DEI",
+      "FG"
+     ]
+    }
+   ],
+   "unresolved_branches": 2,
+   "seconds": 524.354
+  },
+  {
+   "id": "p50",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     5,
+     7,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 187,
+   "edges": 8076,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 201.953
+  },
+  {
+   "id": "p50",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     6,
+     0,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 405,
+   "edges": 8292,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 578.614
+  },
+  {
+   "id": "p50",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     6,
+     1,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 161,
+   "edges": 7252,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 292.123
+  },
+  {
+   "id": "p50",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     6,
+     2,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 405,
+   "edges": 9303,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 532.203
+  },
+  {
+   "id": "p50",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     6,
+     3,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 405,
+   "edges": 16030,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "64*v0**5 - 20*v0**3 + v0",
+      "3*u0*v0 - 8*v0**3 + 3*v0**2 - v0",
+      "3*u0**2 - 3*u0 - 64*v0**4 + 16*v0**3 + 13*v0**2 - v0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [
+    {
+     "parameters": [
+      "1/4",
+      "1/4"
+     ],
+     "programs": [
+      [
+       6,
+       3,
+       1,
+       1,
+       4
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        4
+       ],
+       [
+        3,
+        8
+       ]
+      ],
+      [
+       [
+        3,
+        4
+       ],
+       [
+        6,
+        8
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "DEI",
+      "FGI"
+     ]
+    },
+    {
+     "parameters": [
+      "3/4",
+      "-1/4"
+     ],
+     "programs": [
+      [
+       6,
+       3,
+       3,
+       -1,
+       4
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        4
+       ],
+       [
+        6,
+        8
+       ]
+      ],
+      [
+       [
+        3,
+        4
+       ],
+       [
+        3,
+        8
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "DEI",
+      "FGI"
+     ]
+    }
+   ],
+   "unresolved_branches": 0,
+   "seconds": 534.679
+  },
+  {
+   "id": "p50",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     6,
+     4,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 405,
+   "edges": 16037,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "20*u0**2*v0 - 4*u0**2 - 20*u0*v0**2 - 16*u0*v0 + 4*u0 + 5*v0**3 + 9*v0**2 - 2*v0",
+      "20*u0**3 - 36*u0**2 - 15*u0*v0**2 + 6*u0*v0 + 16*u0 + 5*v0**3 + 6*v0**2 - 8*v0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [
+    {
+     "parameters": [
+      "1/10",
+      "1/5"
+     ],
+     "programs": [
+      [
+       6,
+       4,
+       1,
+       2,
+       10
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        3,
+        4
+       ],
+       [
+        6,
+        8
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "DEI",
+      "FGI"
+     ]
+    },
+    {
+     "parameters": [
+      "11/10",
+      "1/5"
+     ],
+     "programs": [
+      [
+       6,
+       4,
+       11,
+       2,
+       10
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        3,
+        4
+       ],
+       [
+        4,
+        8
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "DEI",
+      "FGI"
+     ]
+    }
+   ],
+   "unresolved_branches": 2,
+   "seconds": 527.146
+  },
+  {
+   "id": "p50",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     6,
+     5,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 405,
+   "edges": 15746,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "100*u0**2*v0**3 + 100*u0**2*v0**2 - 4*u0**2*v0 - 4*u0**2 + 100*u0*v0**4 - 104*u0*v0**2 + 4*u0 + 25*v0**5 - 25*v0**4 - 51*v0**3 + v0**2 + 2*v0",
+      "8*u0**3 + 12*u0**2*v0 - 12*u0**2 + 6*u0*v0**2 - 12*u0*v0 + 4*u0 + v0**3 - 3*v0**2 + 2*v0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [
+    {
+     "parameters": [
+      "1/10",
+      "-1/5"
+     ],
+     "programs": [
+      [
+       6,
+       5,
+       1,
+       -2,
+       10
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        4
+       ],
+       [
+        6,
+        8
+       ]
+      ],
+      [
+       [
+        3,
+        4
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "DEI",
+      "FG"
+     ]
+    },
+    {
+     "parameters": [
+      "3/5",
+      "-1/5"
+     ],
+     "programs": [
+      [
+       6,
+       5,
+       3,
+       -1,
+       5
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        4
+       ],
+       [
+        3,
+        8
+       ]
+      ],
+      [
+       [
+        0,
+        2
+       ],
+       [
+        5,
+        8
+       ]
+      ],
+      [
+       [
+        3,
+        4
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "EGI",
+      "DEI",
+      "FG"
+     ]
+    },
+    {
+     "parameters": [
+      "11/10",
+      "-1/5"
+     ],
+     "programs": [
+      [
+       6,
+       5,
+       11,
+       -2,
+       10
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        4
+       ],
+       [
+        5,
+        8
+       ]
+      ],
+      [
+       [
+        3,
+        4
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "DEI",
+      "FG"
+     ]
+    },
+    {
+     "parameters": [
+      "-1/10",
+      "1/5"
+     ],
+     "programs": [
+      [
+       6,
+       5,
+       -1,
+       2,
+       10
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        4
+       ],
+       [
+        6,
+        8
+       ]
+      ],
+      [
+       [
+        3,
+        4
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "DEI",
+      "FG"
+     ]
+    },
+    {
+     "parameters": [
+      "2/5",
+      "1/5"
+     ],
+     "programs": [
+      [
+       6,
+       5,
+       2,
+       1,
+       5
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        4
+       ],
+       [
+        3,
+        8
+       ]
+      ],
+      [
+       [
+        0,
+        2
+       ],
+       [
+        6,
+        8
+       ]
+      ],
+      [
+       [
+        3,
+        4
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "EGI",
+      "DEI",
+      "FG"
+     ]
+    },
+    {
+     "parameters": [
+      "9/10",
+      "1/5"
+     ],
+     "programs": [
+      [
+       6,
+       5,
+       9,
+       2,
+       10
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        4
+       ],
+       [
+        5,
+        8
+       ]
+      ],
+      [
+       [
+        3,
+        4
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "DEI",
+      "FG"
+     ]
+    },
+    {
+     "parameters": [
+      "1/2",
+      "-1"
+     ],
+     "programs": [
+      [
+       6,
+       5,
+       1,
+       -2,
+       2
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        4
+       ],
+       [
+        6,
+        8
+       ]
+      ],
+      [
+       [
+        3,
+        4
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "DEI",
+      "FG"
+     ]
+    },
+    {
+     "parameters": [
+      "3/2",
+      "-1"
+     ],
+     "programs": [
+      [
+       6,
+       5,
+       3,
+       -2,
+       2
+      ]
+     ],
+     "path": [
+      [
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      [
+       [
+        2,
+        4
+       ],
+       [
+        5,
+        8
+       ]
+      ],
+      [
+       [
+        3,
+        4
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      null
+     ],
+     "defs": [
+      "FGI",
+      "DEI",
+      "FG"
+     ]
+    }
+   ],
+   "unresolved_branches": 2,
+   "seconds": 470.152
+  },
+  {
+   "id": "p50",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     6,
+     7,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 161,
+   "edges": 7252,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 231.5
+  },
+  {
+   "id": "p50",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     7,
+     0,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 159,
+   "edges": 7063,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 190.135
+  },
+  {
+   "id": "p50",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     7,
+     1,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 227,
+   "edges": 9833,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "2*u0**3 - 3*u0**2 + u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 211.716
+  },
+  {
+   "id": "p50",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     7,
+     2,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 197,
+   "edges": 8054,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 195.758
+  },
+  {
+   "id": "p50",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     7,
+     3,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 227,
+   "edges": 10228,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**3 - 3*u0**2 + 2*u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 181.932
+  },
+  {
+   "id": "p50",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     7,
+     4,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 181,
+   "edges": 7666,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 229.812
+  },
+  {
+   "id": "p50",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     7,
+     5,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 187,
+   "edges": 8076,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 166.892
+  },
+  {
+   "id": "p50",
+   "mode": "perp",
+   "kind": "multi",
+   "templates": [
+    [
+     7,
+     6,
+     "plane"
+    ]
+   ],
+   "backend": "MapleRing",
+   "parameters": [
+    "u0",
+    "v0"
+   ],
+   "relations": [],
+   "through_new": false,
+   "vertices": 161,
+   "edges": 7252,
+   "proof_completeness": "zero-dimensional ideals found by exact factor splitting; unresolved positive-dimensional branches may hide further isolated points",
+   "closed": [
+    {
+     "zero": [
+      "v0",
+      "u0**2 - u0"
+     ],
+     "nonzero": "1"
+    }
+   ],
+   "proofs": [],
+   "unresolved_branches": 0,
+   "seconds": 215.67
+  }
+ ],
+ "templates": 56,
+ "proofs": 112,
+ "skipped": 0,
+ "seconds": 18413.485,
+ "wall_seconds": 4896.418
+}

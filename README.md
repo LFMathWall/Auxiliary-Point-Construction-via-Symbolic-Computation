@@ -91,7 +91,7 @@ python3 render_batch_proof.py ../results/angle_circle_plane_results/a4.json
 └── LICENSE
 ```
 
-当前快照包括 `results/plane_batch_results/`、`results/plane_extended_results/`、`results/angle_circle_plane_results/` 和 `results/angle_circle_extended_results/`。最终统计以逐题有效结果 JSON、状态文件和独立审计重算为准；基础预算、延长预算和最终覆盖口径见 [实验报告](docs/experiment_report.md)。
+当前快照包括 `results/plane_batch_results/`、`results/plane_extended_results/`、`results/angle_circle_plane_results/`、`results/angle_circle_extended_results/` 和 `results/perpendicular_multi_plane_results/`。最终统计以逐题有效结果 JSON、状态文件和独立审计重算为准；基础预算、延长预算和最终覆盖口径见 [实验报告](docs/experiment_report.md)。
 
 单点与旧双点求解器的回归：
 
