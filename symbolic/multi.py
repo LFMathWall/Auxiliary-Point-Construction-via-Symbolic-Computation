@@ -165,7 +165,8 @@ def zero_dimensional_bases(ring, basis):
     return solved, unresolved
 
 
-def solve(row, templates, ring_class=Ring, verbose=False, relations=(), through_new=False):
+def solve(row, templates, ring_class=Ring, verbose=False, relations=(), through_new=False,
+          construction=None):
     started = perf_counter()
 
     def stage(message):
@@ -177,12 +178,22 @@ def solve(row, templates, ring_class=Ring, verbose=False, relations=(), through_
     if (row['mode'] == 'perp') != (row['goal'][1] is None):
         raise ValueError('inconsistent goal mode')
     old_count = 3 + len(row['ds'])
-    for n, (i, j, _) in enumerate(templates):
-        if not (0 <= i < old_count+n and 0 <= j < old_count+n and i != j):
-            raise ValueError('anchors must be distinct and precede the new point')
-    x, variables = build_points(row, templates)
+    if construction is None:
+        for n, (i, j, _) in enumerate(templates):
+            if not (0 <= i < old_count+n and 0 <= j < old_count+n and i != j):
+                raise ValueError('anchors must be distinct and precede the new point')
+        x, variables = build_points(row, templates)
+        equations = ()
+        program_builder = lambda solution: construction_programs(templates, solution)
+        kind = 'multi'
+    else:
+        x = construction['x']
+        variables = construction['variables']
+        equations = tuple(construction.get('equations', ()))
+        program_builder = construction['programs']
+        kind = construction.get('kind', 'multi')
     ring = ring_class(*variables)
-    domain = ring.label(relations)
+    domain = ring.label(tuple(relations) + equations)
     lines = {s: [a - b for a, b in zip(x[s[0]], x[s[1]])]
              for s in combinations(range(len(x)), 2)}
     norm = {s: sp.expand(sum(z * sp.conjugate(z) for z in vec[:3]))
@@ -270,10 +281,13 @@ def solve(row, templates, ring_class=Ring, verbose=False, relations=(), through_
                 for polynomial in basis:
                     assert (a & ring.label(nonzero=[polynomial])) == ring.empty
     stage('propagation complete')
-    report = dict(id=row['id'], mode=row['mode'], kind='multi',
+    report = dict(id=row['id'], mode=row['mode'], kind=kind,
                   templates=[list(template) for template in templates],
                   backend=ring_class.__name__, parameters=list(map(str, variables)),
-                  relations=list(map(str, relations)), through_new=through_new,
+                  relations=list(map(str, relations)),
+                  construction_equations=list(map(str, equations)),
+                  construction_support=(None if construction is None
+                                        else construction.get('support')), through_new=through_new,
                   vertices=len(graph), edges=sum(map(len, graph.values())) // 2,
                   proof_completeness=('zero-dimensional ideals found by exact factor splitting; '
                                       'unresolved positive-dimensional branches may hide further isolated points'),
@@ -287,7 +301,7 @@ def solve(row, templates, ring_class=Ring, verbose=False, relations=(), through_
         unresolved.extend(skipped)
         for zero_basis in bases:
             for solution in sp.solve_poly_system(zero_basis, *variables) or []:
-                programs = construction_programs(templates, solution)
+                programs = program_builder(solution)
                 if programs is None:
                     continue
                 point = dict(zip(variables, solution))

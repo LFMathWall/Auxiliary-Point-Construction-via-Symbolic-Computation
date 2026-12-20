@@ -1,4 +1,4 @@
-"""Run isolated sparse-affine experiments with per-task timeouts and resume."""
+"""Run isolated affine or complex-affine experiments with timeouts and resume."""
 import argparse
 from concurrent.futures import ThreadPoolExecutor, as_completed
 import json
@@ -31,7 +31,8 @@ def run_task(row, args):
     if existing is not None:
         return dict(id=task_id, status='existing', proofs=len(existing['proofs']),
                     vertices=existing.get('vertices'), edges=existing.get('edges'))
-    command = [sys.executable, str(Path(__file__).with_name('affine.py')),
+    solver = 'affine.py' if args.solver == 'affine' else 'planar_affine.py'
+    command = [sys.executable, str(Path(__file__).with_name(solver)),
                '--tasks', str(args.tasks), '--id', task_id,
                '--engine', args.engine, '--verbose']
     started = time.perf_counter()
@@ -65,6 +66,9 @@ def run_task(row, args):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--tasks', type=Path, default=ROOT / 'data/tasks.json')
+    parser.add_argument('--solver', choices=('affine', 'complex'), default='affine')
+    parser.add_argument('--modes', nargs='+', choices=('perp', 'angle', 'circle'),
+                        default=['perp'])
     parser.add_argument('--ids', nargs='+')
     parser.add_argument('--engine', choices=('sympy', 'singular', 'maple'), default='singular')
     parser.add_argument('--jobs', type=int, default=1)
@@ -74,13 +78,16 @@ def main():
     args = parser.parse_args()
     if args.jobs < 1 or args.timeout <= 0:
         parser.error('jobs and timeout must be positive')
+    if args.solver == 'affine' and args.modes != ['perp']:
+        parser.error('the real-affine solver only supports perpendicular tasks')
     rows = json.loads(args.tasks.read_text())
-    rows = [row for row in rows if row['mode'] == 'perp' and row['goal'][1] is None]
+    rows = [row for row in rows if row['mode'] in args.modes and
+            (row['mode'] != 'perp' or row['goal'][1] is None)]
     if args.ids is not None:
         selected = set(args.ids)
         rows = [row for row in rows if row['id'] in selected]
         if len(rows) != len(selected):
-            parser.error('unknown or non-perpendicular task id')
+            parser.error('unknown task id or task outside selected modes')
     args.output.mkdir(parents=True, exist_ok=True)
     started = time.perf_counter()
     records_by_id = {}

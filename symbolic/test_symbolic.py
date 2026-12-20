@@ -124,6 +124,21 @@ class Multivariate(unittest.TestCase):
         self.assertEqual(program['d'], [1,2,2,0,3])
         self.assertIsNone(affine_program((1,0,0,0)))
 
+    def test_complex_affine_support_and_program(self):
+        from planar_affine import construction
+        built = construction(dict(ds=[]))
+        self.assertEqual(len(built['variables']), 4)
+        solution = (0, sp.Rational(1, 2), 0, sp.Rational(1, 3))
+        substitutions = dict(zip(built['variables'], solution))
+        self.assertTrue(all(sp.expand(p.subs(substitutions)) == 0
+                            for p in built['equations']))
+        self.assertEqual(built['programs'](solution), [[0, 2, 3, 2, 6]])
+        dense = dict(zip(built['variables'],
+                         (sp.Rational(1, 3), sp.Rational(1, 3), 0, 0)))
+        self.assertFalse(all(sp.expand(p.subs(dense)) == 0
+                             for p in built['equations']))
+        self.assertIsNone(built['programs']((0, 0, 0, 0)))
+
     def test_mixed_dimensional_factor_splitting(self):
         from multi import zero_dimensional_bases
         u, v = self.u, self.v

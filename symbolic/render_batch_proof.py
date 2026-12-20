@@ -107,7 +107,7 @@ def normalize_result(result):
 
 def replay_report(result, row, reference):
     if result['kind'] == 'plane' or (
-            reference is not None and
+            result['kind'] == 'multi' and reference is not None and
             all(len(record['templates']) == 1 for record in result['records'])):
         report = audit(result, row, reference)
         report['reference_checked'] = True
@@ -156,16 +156,22 @@ def render(result, row, report):
                      f'局部支撑为 {points}（`{support}`）。')
     lines += ['', '这些等式给出一条从原题目标到目标常角或目标有向角的完整证明链；'
               '每一步均已由独立多项式恒等式重放器检查。', '',
-              '## 独立核验与搜索范围', '',
-              f'- 本结果共有 {len(result["records"])} 个模板，'
-              f'{sum(bool(item["proofs"]) for item in result["records"])} 个模板产生证明，'
-              f'共 {result["proofs"]} 份证书。',
-              f'- 独立重放成功 {report["verified_proofs"]} 份证书，'
-              f'共检查 {report["replayed_edges"]} 条证明边；本文展示其中最短的一份。']
+              '## 独立核验与搜索范围', '']
+    if result['kind'] == 'complex_affine':
+        lines.append(f'- 本结果包含 {len(result["records"])} 次复仿射参数化求解，'
+                     f'共 {result["proofs"]} 份证书。')
+    else:
+        lines.append(f'- 本结果共有 {len(result["records"])} 个模板，'
+                     f'{sum(bool(item["proofs"]) for item in result["records"])} 个模板产生证明，'
+                     f'共 {result["proofs"]} 份证书。')
+    lines.append(f'- 独立重放成功 {report["verified_proofs"]} 份证书，'
+                 f'共检查 {report["replayed_edges"]} 条证明边；本文展示其中最短的一份。')
     if report['reference_checked']:
         lines.append(f'- 旧参考缺失 {len(report["missing"])} 个构造，'
                      f'新增锚点反转等价类 {len(report["new_classes"])} 个；'
                      '缺失数不为零时不声称完全覆盖旧参考。')
+    elif result['kind'] == 'complex_affine':
+        lines.append('- 本结果只报告独立重放，不把固定模板参考表当作未知支撑搜索的完备对照。')
     else:
         lines.append('- 本题没有可比的旧单点参考表，或使用了顺序多点模板；'
                      '此处只报告独立重放，不虚构参考差分。')
@@ -174,12 +180,24 @@ def render(result, row, report):
     unresolved = sum(item.get('unresolved_branches', 0) for item in result['records'])
     if unresolved:
         lines.append(f'- 尚有 {unresolved} 个未分解正维分支，不能排除其中隐藏其他孤立构造。')
-    solver = '旧 `plane` 求解器' if result['kind'] == 'plane' else '统一 `multi` 求解器'
-    kinds = ('plane' if result['kind'] == 'plane' else
-             '、'.join(template[2] for template in record['templates']))
-    lines += [f'- 搜索使用{solver}、{len(programs)} 个顺序构造点，模板为 {kinds}，'
-              f'每步最多展开 {row["k"]} 个点定义；结果不外推为任意辅助点的全集结论。',
-              '- 参数、证明路径和局部支撑由纯符号搜索产生；已知构造只在求解后用于差分审计。', '']
+    if result['kind'] == 'complex_affine':
+        support = record.get('construction_support')
+        scope = ('固定两点支撑 ' + ''.join(point_name(index) for index in support)
+                 if support is not None else '未知两点支撑、复仿射系数')
+        lines.append(f'- 搜索使用平面一般复数参数化，{scope}，一个辅助点，'
+                     f'每步最多展开 {row["k"]} 个点定义；只抽取零维有理解，'
+                     '结果不外推为任意辅助点的全集结论。')
+    else:
+        solver = '旧 `plane` 求解器' if result['kind'] == 'plane' else '统一 `multi` 求解器'
+        kinds = ('plane' if result['kind'] == 'plane' else
+                 '、'.join(template[2] for template in record['templates']))
+        lines.append(f'- 搜索使用{solver}、{len(programs)} 个顺序构造点，模板为 {kinds}，'
+                     f'每步最多展开 {row["k"]} 个点定义；结果不外推为任意辅助点的全集结论。')
+    lines.append('- 参数、证明路径和局部支撑由纯符号搜索产生；'
+                 + ('固定支撑回归的已知解不参与未知支撑批量搜索。'
+                    if result['kind'] == 'complex_affine'
+                    else '已知构造只在求解后用于差分审计。'))
+    lines.append('')
     return '\n'.join(lines)
 
 
